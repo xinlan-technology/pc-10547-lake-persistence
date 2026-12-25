@@ -1,0 +1,29 @@
+season,first_year,group,lakes,window,rise_2010_2020,largest_earlier_10_year_rise,it_ended_in,share_of_earlier_10_year_changes_as_large,value_2020,value_2023,highest_before_2010
+July to September,1965,"natural, any permafrost",7,9,0.20977,0.25398,1990,0.10714,0.13648,-0.08127,0.24666
+July to September,1965,"natural, any permafrost",7,15,0.09713,0.16744,1994,0.09091,0.15378,0.13148,0.25330
+July to September,1965,"natural or regulated, any permafrost",29,9,-0.03704,0.18430,1997,0.48148,0.08242,0.00777,0.29862
+July to September,1965,"natural or regulated, any permafrost",29,15,-0.07541,0.06189,1994,0.59091,0.19857,0.16658,0.42454
+July to September,1980,"natural, any permafrost",12,9,0.06201,0.05089,1999,0.00000,0.04095,0.00066,0.33155
+July to September,1980,"natural, any permafrost",12,15,0.01778,-0.07171,2006,0.00000,0.16998,0.15683,0.32310
+July to September,1980,"natural or regulated, any permafrost",38,9,-0.10469,0.12928,2004,0.92308,0.06906,0.00369,0.30894
+July to September,1980,"natural or regulated, any permafrost",38,15,-0.12785,0.00313,2010,1.00000,0.16744,0.16610,0.39016
+June to October,1965,"natural, any permafrost",7,9,0.34440,0.28916,1990,0.00000,0.22396,-0.00061,0.31116
+June to October,1965,"natural, any permafrost",7,15,0.11023,0.15992,1993,0.18182,0.16845,0.15165,0.29153
+June to October,1965,"natural or regulated, any permafrost",32,9,0.01788,0.15702,1994,0.37037,0.14827,0.08757,0.34636
+June to October,1965,"natural or regulated, any permafrost",32,15,-0.07539,0.08082,1994,0.72727,0.20928,0.19164,0.42558
+June to October,1980,"natural, continuous or discontinuous permafrost",3,9,0.30445,0.42877,2004,0.30769,0.29684,0.28963,0.50197
+June to October,1980,"natural, continuous or discontinuous permafrost",3,15,-0.05436,0.22535,2005,1.00000,0.31824,0.39911,0.44487
+June to October,1980,"natural, any permafrost",13,9,0.11740,0.09218,2006,0.00000,0.11662,0.08581,0.35006
+June to October,1980,"natural, any permafrost",13,15,-0.01741,-0.05919,2006,0.00000,0.18857,0.17127,0.38242
+June to October,1980,"natural or regulated, any permafrost",41,9,-0.07446,0.16191,2004,0.76923,0.10408,0.07670,0.36895
+June to October,1980,"natural or regulated, any permafrost",41,15,-0.13941,0.02274,2010,1.00000,0.18212,0.18363,0.41645
+all months,1965,"natural, any permafrost",7,9,0.38087,0.25788,1997,0.00000,0.36274,0.24926,0.41631
+all months,1965,"natural, any permafrost",7,15,0.18280,0.11431,1994,0.00000,0.35328,0.30674,0.39696
+all months,1965,"natural or regulated, any permafrost",32,9,-0.06628,0.14963,1997,0.66667,0.17170,0.19558,0.41611
+all months,1965,"natural or regulated, any permafrost",32,15,-0.08689,0.06465,1994,0.72727,0.27640,0.28262,0.50668
+all months,1980,"natural, continuous or discontinuous permafrost",3,9,0.29386,0.36945,1999,0.23077,0.35326,0.33727,0.54876
+all months,1980,"natural, continuous or discontinuous permafrost",3,15,-0.07547,0.19916,2005,1.00000,0.35732,0.42647,0.51223
+all months,1980,"natural, any permafrost",13,9,0.17080,0.09307,2005,0.00000,0.21083,0.24438,0.43016
+all months,1980,"natural, any permafrost",13,15,0.04822,-0.06646,2010,0.00000,0.31148,0.29375,0.46047
+all months,1980,"natural or regulated, any permafrost",42,9,-0.09767,0.12983,2004,0.84615,0.16959,0.23807,0.46142
+all months,1980,"natural or regulated, any permafrost",42,15,-0.11768,-0.01407,2010,1.00000,0.27568,0.30143,0.53985

@@ -1,0 +1,8 @@
+item,share
+at least one of the three gauge based data sets has P below 0.05,0.13130
+ERA5 and MERRA-2 not corrected have P below 0.05,0.01770
+"the whole reading is passed, with MERRA-2 not corrected",0.00405
+at least one gauge based data set passes if ERA5 and MERRA-2 not corrected pass,0.22881
+ERA5 and MERRA-2 corrected have P below 0.05,0.01830
+"the whole reading is passed, with MERRA-2 corrected",0.00415
+at least one gauge based data set passes if ERA5 and MERRA-2 corrected pass,0.22678

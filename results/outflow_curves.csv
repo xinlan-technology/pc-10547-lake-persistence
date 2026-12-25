@@ -1,0 +1,866 @@
+series,lakes,window,end_year,ac1
+"outflow to 2024, permafrost",14,9,2001,0.17056
+"outflow to 2024, permafrost",14,9,2002,0.29965
+"outflow to 2024, permafrost",14,9,2003,0.26526
+"outflow to 2024, permafrost",14,9,2004,0.09757
+"outflow to 2024, permafrost",14,9,2005,0.04802
+"outflow to 2024, permafrost",14,9,2006,-0.15043
+"outflow to 2024, permafrost",14,9,2007,-0.12122
+"outflow to 2024, permafrost",14,9,2008,-0.10707
+"outflow to 2024, permafrost",14,9,2009,-0.14291
+"outflow to 2024, permafrost",14,9,2010,-0.12726
+"outflow to 2024, permafrost",14,9,2011,-0.12092
+"outflow to 2024, permafrost",14,9,2012,-0.10193
+"outflow to 2024, permafrost",14,9,2013,-0.11119
+"outflow to 2024, permafrost",14,9,2014,0.06408
+"outflow to 2024, permafrost",14,9,2015,0.09413
+"outflow to 2024, permafrost",14,9,2016,0.07683
+"outflow to 2024, permafrost",14,9,2017,0.15479
+"outflow to 2024, permafrost",14,9,2018,0.19176
+"outflow to 2024, permafrost",14,9,2019,0.25144
+"outflow to 2024, permafrost",14,9,2020,0.28972
+"outflow to 2024, permafrost",14,9,2021,0.43292
+"outflow to 2024, permafrost",14,9,2022,0.30991
+"outflow to 2024, permafrost",14,9,2023,0.30241
+"outflow to 2024, permafrost",14,9,2024,0.37823
+"outflow, permafrost",14,8,2000,0.07433
+"outflow, permafrost",14,8,2001,0.26125
+"outflow, permafrost",14,8,2002,0.20644
+"outflow, permafrost",14,8,2003,0.11636
+"outflow, permafrost",14,8,2004,0.10048
+"outflow, permafrost",14,8,2005,-0.01713
+"outflow, permafrost",14,8,2006,-0.20016
+"outflow, permafrost",14,8,2007,-0.21145
+"outflow, permafrost",14,8,2008,-0.13060
+"outflow, permafrost",14,8,2009,-0.13224
+"outflow, permafrost",14,8,2010,-0.20040
+"outflow, permafrost",14,8,2011,-0.12698
+"outflow, permafrost",14,8,2012,-0.09143
+"outflow, permafrost",14,8,2013,-0.10502
+"outflow, permafrost",14,8,2014,0.00779
+"outflow, permafrost",14,8,2015,0.10756
+"outflow, permafrost",14,8,2016,0.08533
+"outflow, permafrost",14,8,2017,0.15293
+"outflow, permafrost",14,8,2018,0.19738
+"outflow, permafrost",14,8,2019,0.23673
+"outflow, permafrost",14,8,2020,0.28647
+"outflow, permafrost",14,9,2001,0.14713
+"outflow, permafrost",14,9,2002,0.27344
+"outflow, permafrost",14,9,2003,0.25615
+"outflow, permafrost",14,9,2004,0.09965
+"outflow, permafrost",14,9,2005,0.06337
+"outflow, permafrost",14,9,2006,-0.13668
+"outflow, permafrost",14,9,2007,-0.12543
+"outflow, permafrost",14,9,2008,-0.10373
+"outflow, permafrost",14,9,2009,-0.13185
+"outflow, permafrost",14,9,2010,-0.13417
+"outflow, permafrost",14,9,2011,-0.12710
+"outflow, permafrost",14,9,2012,-0.09463
+"outflow, permafrost",14,9,2013,-0.09847
+"outflow, permafrost",14,9,2014,0.08375
+"outflow, permafrost",14,9,2015,0.11053
+"outflow, permafrost",14,9,2016,0.08857
+"outflow, permafrost",14,9,2017,0.16311
+"outflow, permafrost",14,9,2018,0.19595
+"outflow, permafrost",14,9,2019,0.24391
+"outflow, permafrost",14,9,2020,0.27895
+"constant persistence from 2010, 5 percent, permafrost",14,9,2001,-0.44830
+"constant persistence from 2010, 5 percent, permafrost",14,9,2002,-0.45002
+"constant persistence from 2010, 5 percent, permafrost",14,9,2003,-0.42605
+"constant persistence from 2010, 5 percent, permafrost",14,9,2004,-0.41087
+"constant persistence from 2010, 5 percent, permafrost",14,9,2005,-0.39354
+"constant persistence from 2010, 5 percent, permafrost",14,9,2006,-0.37815
+"constant persistence from 2010, 5 percent, permafrost",14,9,2007,-0.35775
+"constant persistence from 2010, 5 percent, permafrost",14,9,2008,-0.33157
+"constant persistence from 2010, 5 percent, permafrost",14,9,2009,-0.28518
+"constant persistence from 2010, 5 percent, permafrost",14,9,2010,-0.13417
+"constant persistence from 2010, 5 percent, permafrost",14,9,2011,-0.28163
+"constant persistence from 2010, 5 percent, permafrost",14,9,2012,-0.32800
+"constant persistence from 2010, 5 percent, permafrost",14,9,2013,-0.35654
+"constant persistence from 2010, 5 percent, permafrost",14,9,2014,-0.37643
+"constant persistence from 2010, 5 percent, permafrost",14,9,2015,-0.38858
+"constant persistence from 2010, 5 percent, permafrost",14,9,2016,-0.38762
+"constant persistence from 2010, 5 percent, permafrost",14,9,2017,-0.40050
+"constant persistence from 2010, 5 percent, permafrost",14,9,2018,-0.42180
+"constant persistence from 2010, 5 percent, permafrost",14,9,2019,-0.42634
+"constant persistence from 2010, 5 percent, permafrost",14,9,2020,-0.42872
+"constant persistence from 2010, 95 percent, permafrost",14,9,2001,0.15585
+"constant persistence from 2010, 95 percent, permafrost",14,9,2002,0.15293
+"constant persistence from 2010, 95 percent, permafrost",14,9,2003,0.13290
+"constant persistence from 2010, 95 percent, permafrost",14,9,2004,0.12414
+"constant persistence from 2010, 95 percent, permafrost",14,9,2005,0.12224
+"constant persistence from 2010, 95 percent, permafrost",14,9,2006,0.10934
+"constant persistence from 2010, 95 percent, permafrost",14,9,2007,0.08885
+"constant persistence from 2010, 95 percent, permafrost",14,9,2008,0.05813
+"constant persistence from 2010, 95 percent, permafrost",14,9,2009,0.01071
+"constant persistence from 2010, 95 percent, permafrost",14,9,2010,-0.13417
+"constant persistence from 2010, 95 percent, permafrost",14,9,2011,0.01471
+"constant persistence from 2010, 95 percent, permafrost",14,9,2012,0.06513
+"constant persistence from 2010, 95 percent, permafrost",14,9,2013,0.08871
+"constant persistence from 2010, 95 percent, permafrost",14,9,2014,0.11100
+"constant persistence from 2010, 95 percent, permafrost",14,9,2015,0.12766
+"constant persistence from 2010, 95 percent, permafrost",14,9,2016,0.14027
+"constant persistence from 2010, 95 percent, permafrost",14,9,2017,0.16052
+"constant persistence from 2010, 95 percent, permafrost",14,9,2018,0.17778
+"constant persistence from 2010, 95 percent, permafrost",14,9,2019,0.18197
+"constant persistence from 2010, 95 percent, permafrost",14,9,2020,0.17945
+"outflow, permafrost",14,10,2002,0.16941
+"outflow, permafrost",14,10,2003,0.30866
+"outflow, permafrost",14,10,2004,0.22528
+"outflow, permafrost",14,10,2005,0.05474
+"outflow, permafrost",14,10,2006,-0.04110
+"outflow, permafrost",14,10,2007,-0.09408
+"outflow, permafrost",14,10,2008,-0.04891
+"outflow, permafrost",14,10,2009,-0.09280
+"outflow, permafrost",14,10,2010,-0.13609
+"outflow, permafrost",14,10,2011,-0.06476
+"outflow, permafrost",14,10,2012,-0.10132
+"outflow, permafrost",14,10,2013,-0.08785
+"outflow, permafrost",14,10,2014,0.07676
+"outflow, permafrost",14,10,2015,0.16131
+"outflow, permafrost",14,10,2016,0.08342
+"outflow, permafrost",14,10,2017,0.14923
+"outflow, permafrost",14,10,2018,0.18546
+"outflow, permafrost",14,10,2019,0.23249
+"outflow, permafrost",14,10,2020,0.29319
+"outflow, permafrost",14,11,2003,0.21124
+"outflow, permafrost",14,11,2004,0.27515
+"outflow, permafrost",14,11,2005,0.15968
+"outflow, permafrost",14,11,2006,-0.02305
+"outflow, permafrost",14,11,2007,-0.01258
+"outflow, permafrost",14,11,2008,-0.03827
+"outflow, permafrost",14,11,2009,-0.05724
+"outflow, permafrost",14,11,2010,-0.10039
+"outflow, permafrost",14,11,2011,-0.05909
+"outflow, permafrost",14,11,2012,-0.04731
+"outflow, permafrost",14,11,2013,-0.08947
+"outflow, permafrost",14,11,2014,0.06568
+"outflow, permafrost",14,11,2015,0.15485
+"outflow, permafrost",14,11,2016,0.11533
+"outflow, permafrost",14,11,2017,0.14428
+"outflow, permafrost",14,11,2018,0.16691
+"outflow, permafrost",14,11,2019,0.21368
+"outflow, permafrost",14,11,2020,0.28117
+"outflow, permafrost",14,12,2004,0.19359
+"outflow, permafrost",14,12,2005,0.22102
+"outflow, permafrost",14,12,2006,0.08558
+"outflow, permafrost",14,12,2007,0.00800
+"outflow, permafrost",14,12,2008,0.02977
+"outflow, permafrost",14,12,2009,-0.05789
+"outflow, permafrost",14,12,2010,-0.06998
+"outflow, permafrost",14,12,2011,-0.03717
+"outflow, permafrost",14,12,2012,-0.04636
+"outflow, permafrost",14,12,2013,-0.03844
+"outflow, permafrost",14,12,2014,0.06037
+"outflow, permafrost",14,12,2015,0.15790
+"outflow, permafrost",14,12,2016,0.11413
+"outflow, permafrost",14,12,2017,0.16517
+"outflow, permafrost",14,12,2018,0.16915
+"outflow, permafrost",14,12,2019,0.18660
+"outflow, permafrost",14,12,2020,0.25300
+"outflow, permafrost",14,13,2005,0.14387
+"outflow, permafrost",14,13,2006,0.15298
+"outflow, permafrost",14,13,2007,0.10774
+"outflow, permafrost",14,13,2008,0.04582
+"outflow, permafrost",14,13,2009,0.00311
+"outflow, permafrost",14,13,2010,-0.07759
+"outflow, permafrost",14,13,2011,-0.00859
+"outflow, permafrost",14,13,2012,-0.03348
+"outflow, permafrost",14,13,2013,-0.03953
+"outflow, permafrost",14,13,2014,0.09887
+"outflow, permafrost",14,13,2015,0.15617
+"outflow, permafrost",14,13,2016,0.12660
+"outflow, permafrost",14,13,2017,0.14750
+"outflow, permafrost",14,13,2018,0.18749
+"outflow, permafrost",14,13,2019,0.19014
+"outflow, permafrost",14,13,2020,0.22855
+"outflow, permafrost",14,14,2006,0.08959
+"outflow, permafrost",14,14,2007,0.17666
+"outflow, permafrost",14,14,2008,0.12762
+"outflow, permafrost",14,14,2009,0.02486
+"outflow, permafrost",14,14,2010,-0.02129
+"outflow, permafrost",14,14,2011,-0.02673
+"outflow, permafrost",14,14,2012,-0.01005
+"outflow, permafrost",14,14,2013,-0.03226
+"outflow, permafrost",14,14,2014,0.10418
+"outflow, permafrost",14,14,2015,0.19025
+"outflow, permafrost",14,14,2016,0.12407
+"outflow, permafrost",14,14,2017,0.14801
+"outflow, permafrost",14,14,2018,0.16839
+"outflow, permafrost",14,14,2019,0.20606
+"outflow, permafrost",14,14,2020,0.22901
+"outflow, permafrost",14,15,2007,0.11842
+"outflow, permafrost",14,15,2008,0.19141
+"outflow, permafrost",14,15,2009,0.10350
+"outflow, permafrost",14,15,2010,0.00121
+"outflow, permafrost",14,15,2011,0.01478
+"outflow, permafrost",14,15,2012,-0.02146
+"outflow, permafrost",14,15,2013,-0.01459
+"outflow, permafrost",14,15,2014,0.10373
+"outflow, permafrost",14,15,2015,0.19333
+"outflow, permafrost",14,15,2016,0.16120
+"outflow, permafrost",14,15,2017,0.14283
+"outflow, permafrost",14,15,2018,0.15800
+"outflow, permafrost",14,15,2019,0.18486
+"outflow, permafrost",14,15,2020,0.24400
+"outflow, little or no permafrost",19,8,2000,-0.06377
+"outflow, little or no permafrost",19,8,2001,-0.00133
+"outflow, little or no permafrost",19,8,2002,0.01750
+"outflow, little or no permafrost",19,8,2003,-0.09154
+"outflow, little or no permafrost",19,8,2004,-0.15382
+"outflow, little or no permafrost",19,8,2005,-0.01369
+"outflow, little or no permafrost",19,8,2006,-0.00561
+"outflow, little or no permafrost",19,8,2007,-0.19538
+"outflow, little or no permafrost",19,8,2008,-0.18860
+"outflow, little or no permafrost",19,8,2009,-0.14181
+"outflow, little or no permafrost",19,8,2010,-0.11296
+"outflow, little or no permafrost",19,8,2011,-0.05462
+"outflow, little or no permafrost",19,8,2012,-0.09030
+"outflow, little or no permafrost",19,8,2013,-0.17532
+"outflow, little or no permafrost",19,8,2014,-0.10241
+"outflow, little or no permafrost",19,8,2015,-0.05756
+"outflow, little or no permafrost",19,8,2016,-0.00562
+"outflow, little or no permafrost",19,8,2017,-0.07148
+"outflow, little or no permafrost",19,8,2018,0.04821
+"outflow, little or no permafrost",19,8,2019,0.07660
+"outflow, little or no permafrost",19,8,2020,0.05582
+"outflow, little or no permafrost",19,9,2001,-0.00620
+"outflow, little or no permafrost",19,9,2002,-0.02309
+"outflow, little or no permafrost",19,9,2003,-0.03767
+"outflow, little or no permafrost",19,9,2004,-0.05850
+"outflow, little or no permafrost",19,9,2005,-0.08673
+"outflow, little or no permafrost",19,9,2006,0.00990
+"outflow, little or no permafrost",19,9,2007,-0.08696
+"outflow, little or no permafrost",19,9,2008,-0.16343
+"outflow, little or no permafrost",19,9,2009,-0.14083
+"outflow, little or no permafrost",19,9,2010,-0.14436
+"outflow, little or no permafrost",19,9,2011,-0.06748
+"outflow, little or no permafrost",19,9,2012,-0.01254
+"outflow, little or no permafrost",19,9,2013,-0.10099
+"outflow, little or no permafrost",19,9,2014,-0.13296
+"outflow, little or no permafrost",19,9,2015,-0.05896
+"outflow, little or no permafrost",19,9,2016,0.03809
+"outflow, little or no permafrost",19,9,2017,-0.03022
+"outflow, little or no permafrost",19,9,2018,0.03066
+"outflow, little or no permafrost",19,9,2019,0.14966
+"outflow, little or no permafrost",19,9,2020,0.12275
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2001,-0.38796
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2002,-0.38759
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2003,-0.37575
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2004,-0.36728
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2005,-0.36092
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2006,-0.34449
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2007,-0.31958
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2008,-0.29812
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2009,-0.26271
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2010,-0.14436
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2011,-0.26251
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2012,-0.30574
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2013,-0.33379
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2014,-0.36148
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2015,-0.37474
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2016,-0.38192
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2017,-0.38514
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2018,-0.39420
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2019,-0.39033
+"constant persistence from 2010, 5 percent, little or no permafrost",19,9,2020,-0.38831
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2001,0.10122
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2002,0.10700
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2003,0.09516
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2004,0.08911
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2005,0.08516
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2006,0.06876
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2007,0.04585
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2008,0.01813
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2009,-0.02577
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2010,-0.14436
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2011,-0.02879
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2012,0.00953
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2013,0.03097
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2014,0.05197
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2015,0.06755
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2016,0.07763
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2017,0.08224
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2018,0.09499
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2019,0.09485
+"constant persistence from 2010, 95 percent, little or no permafrost",19,9,2020,0.09539
+"outflow, little or no permafrost",19,10,2002,-0.02875
+"outflow, little or no permafrost",19,10,2003,-0.06082
+"outflow, little or no permafrost",19,10,2004,-0.03053
+"outflow, little or no permafrost",19,10,2005,-0.01292
+"outflow, little or no permafrost",19,10,2006,-0.04745
+"outflow, little or no permafrost",19,10,2007,-0.03693
+"outflow, little or no permafrost",19,10,2008,-0.06115
+"outflow, little or no permafrost",19,10,2009,-0.12471
+"outflow, little or no permafrost",19,10,2010,-0.13969
+"outflow, little or no permafrost",19,10,2011,-0.09330
+"outflow, little or no permafrost",19,10,2012,-0.02445
+"outflow, little or no permafrost",19,10,2013,-0.01957
+"outflow, little or no permafrost",19,10,2014,-0.08321
+"outflow, little or no permafrost",19,10,2015,-0.09415
+"outflow, little or no permafrost",19,10,2016,0.03048
+"outflow, little or no permafrost",19,10,2017,0.01752
+"outflow, little or no permafrost",19,10,2018,0.02977
+"outflow, little or no permafrost",19,10,2019,0.13027
+"outflow, little or no permafrost",19,10,2020,0.19643
+"outflow, little or no permafrost",19,11,2003,-0.06155
+"outflow, little or no permafrost",19,11,2004,-0.05774
+"outflow, little or no permafrost",19,11,2005,-0.00072
+"outflow, little or no permafrost",19,11,2006,0.01078
+"outflow, little or no permafrost",19,11,2007,-0.08989
+"outflow, little or no permafrost",19,11,2008,-0.01028
+"outflow, little or no permafrost",19,11,2009,-0.03703
+"outflow, little or no permafrost",19,11,2010,-0.12671
+"outflow, little or no permafrost",19,11,2011,-0.09767
+"outflow, little or no permafrost",19,11,2012,-0.05081
+"outflow, little or no permafrost",19,11,2013,-0.02513
+"outflow, little or no permafrost",19,11,2014,-0.00262
+"outflow, little or no permafrost",19,11,2015,-0.03375
+"outflow, little or no permafrost",19,11,2016,-0.01300
+"outflow, little or no permafrost",19,11,2017,0.00903
+"outflow, little or no permafrost",19,11,2018,0.06404
+"outflow, little or no permafrost",19,11,2019,0.11581
+"outflow, little or no permafrost",19,11,2020,0.18048
+"outflow, little or no permafrost",19,12,2004,-0.05928
+"outflow, little or no permafrost",19,12,2005,-0.02565
+"outflow, little or no permafrost",19,12,2006,0.01025
+"outflow, little or no permafrost",19,12,2007,-0.03481
+"outflow, little or no permafrost",19,12,2008,-0.06042
+"outflow, little or no permafrost",19,12,2009,0.01359
+"outflow, little or no permafrost",19,12,2010,-0.05711
+"outflow, little or no permafrost",19,12,2011,-0.09230
+"outflow, little or no permafrost",19,12,2012,-0.06020
+"outflow, little or no permafrost",19,12,2013,-0.04946
+"outflow, little or no permafrost",19,12,2014,-0.00713
+"outflow, little or no permafrost",19,12,2015,0.02665
+"outflow, little or no permafrost",19,12,2016,0.01349
+"outflow, little or no permafrost",19,12,2017,-0.03751
+"outflow, little or no permafrost",19,12,2018,0.06405
+"outflow, little or no permafrost",19,12,2019,0.13697
+"outflow, little or no permafrost",19,12,2020,0.15243
+"outflow, little or no permafrost",19,13,2005,-0.02864
+"outflow, little or no permafrost",19,13,2006,-0.02227
+"outflow, little or no permafrost",19,13,2007,-0.02638
+"outflow, little or no permafrost",19,13,2008,-0.00608
+"outflow, little or no permafrost",19,13,2009,-0.03456
+"outflow, little or no permafrost",19,13,2010,-0.01229
+"outflow, little or no permafrost",19,13,2011,-0.04134
+"outflow, little or no permafrost",19,13,2012,-0.06176
+"outflow, little or no permafrost",19,13,2013,-0.05880
+"outflow, little or no permafrost",19,13,2014,-0.02962
+"outflow, little or no permafrost",19,13,2015,0.02590
+"outflow, little or no permafrost",19,13,2016,0.05681
+"outflow, little or no permafrost",19,13,2017,-0.00895
+"outflow, little or no permafrost",19,13,2018,0.00092
+"outflow, little or no permafrost",19,13,2019,0.13362
+"outflow, little or no permafrost",19,13,2020,0.16143
+"outflow, little or no permafrost",19,14,2006,-0.03313
+"outflow, little or no permafrost",19,14,2007,-0.05623
+"outflow, little or no permafrost",19,14,2008,-0.00211
+"outflow, little or no permafrost",19,14,2009,0.01604
+"outflow, little or no permafrost",19,14,2010,-0.05034
+"outflow, little or no permafrost",19,14,2011,-0.00161
+"outflow, little or no permafrost",19,14,2012,-0.01822
+"outflow, little or no permafrost",19,14,2013,-0.06150
+"outflow, little or no permafrost",19,14,2014,-0.03948
+"outflow, little or no permafrost",19,14,2015,0.00097
+"outflow, little or no permafrost",19,14,2016,0.05924
+"outflow, little or no permafrost",19,14,2017,0.03060
+"outflow, little or no permafrost",19,14,2018,0.01997
+"outflow, little or no permafrost",19,14,2019,0.07628
+"outflow, little or no permafrost",19,14,2020,0.15739
+"outflow, little or no permafrost",19,15,2007,-0.06124
+"outflow, little or no permafrost",19,15,2008,-0.02817
+"outflow, little or no permafrost",19,15,2009,0.01481
+"outflow, little or no permafrost",19,15,2010,-0.00054
+"outflow, little or no permafrost",19,15,2011,-0.03902
+"outflow, little or no permafrost",19,15,2012,0.01726
+"outflow, little or no permafrost",19,15,2013,-0.02275
+"outflow, little or no permafrost",19,15,2014,-0.04380
+"outflow, little or no permafrost",19,15,2015,-0.00502
+"outflow, little or no permafrost",19,15,2016,0.03003
+"outflow, little or no permafrost",19,15,2017,0.03234
+"outflow, little or no permafrost",19,15,2018,0.06176
+"outflow, little or no permafrost",19,15,2019,0.08074
+"outflow, little or no permafrost",19,15,2020,0.11098
+"yearly input, permafrost",14,9,2002,0.08616
+"yearly input, permafrost",14,9,2003,0.01901
+"yearly input, permafrost",14,9,2004,-0.09558
+"yearly input, permafrost",14,9,2005,-0.17251
+"yearly input, permafrost",14,9,2006,-0.36019
+"yearly input, permafrost",14,9,2007,-0.29105
+"yearly input, permafrost",14,9,2008,-0.22675
+"yearly input, permafrost",14,9,2009,-0.30757
+"yearly input, permafrost",14,9,2010,-0.31342
+"yearly input, permafrost",14,9,2011,-0.31843
+"yearly input, permafrost",14,9,2012,-0.26815
+"yearly input, permafrost",14,9,2013,-0.24883
+"yearly input, permafrost",14,9,2014,-0.03887
+"yearly input, permafrost",14,9,2015,-0.03215
+"yearly input, permafrost",14,9,2016,0.01299
+"yearly input, permafrost",14,9,2017,0.04024
+"yearly input, permafrost",14,9,2018,0.07338
+"yearly input, permafrost",14,9,2019,0.09372
+"yearly input, permafrost",14,9,2020,0.13198
+"outflow from 1970, permafrost",10,9,1978,0.16355
+"outflow from 1970, permafrost",10,9,1979,0.15349
+"outflow from 1970, permafrost",10,9,1980,0.10821
+"outflow from 1970, permafrost",10,9,1981,0.17526
+"outflow from 1970, permafrost",10,9,1982,0.15878
+"outflow from 1970, permafrost",10,9,1983,0.19926
+"outflow from 1970, permafrost",10,9,1984,0.33651
+"outflow from 1970, permafrost",10,9,1985,0.52029
+"outflow from 1970, permafrost",10,9,1986,0.54826
+"outflow from 1970, permafrost",10,9,1987,0.40122
+"outflow from 1970, permafrost",10,9,1988,0.42128
+"outflow from 1970, permafrost",10,9,1989,0.23627
+"outflow from 1970, permafrost",10,9,1990,0.06712
+"outflow from 1970, permafrost",10,9,1991,0.00108
+"outflow from 1970, permafrost",10,9,1992,0.11169
+"outflow from 1970, permafrost",10,9,1993,0.05052
+"outflow from 1970, permafrost",10,9,1994,-0.01805
+"outflow from 1970, permafrost",10,9,1995,0.23242
+"outflow from 1970, permafrost",10,9,1996,0.29379
+"outflow from 1970, permafrost",10,9,1997,0.22894
+"outflow from 1970, permafrost",10,9,1998,0.28637
+"outflow from 1970, permafrost",10,9,1999,0.28460
+"outflow from 1970, permafrost",10,9,2000,0.25291
+"outflow from 1970, permafrost",10,9,2001,0.23076
+"outflow from 1970, permafrost",10,9,2002,0.35232
+"outflow from 1970, permafrost",10,9,2003,0.30588
+"outflow from 1970, permafrost",10,9,2004,0.09676
+"outflow from 1970, permafrost",10,9,2005,0.11700
+"outflow from 1970, permafrost",10,9,2006,-0.09356
+"outflow from 1970, permafrost",10,9,2007,-0.05820
+"outflow from 1970, permafrost",10,9,2008,-0.05993
+"outflow from 1970, permafrost",10,9,2009,-0.06453
+"outflow from 1970, permafrost",10,9,2010,-0.09611
+"outflow from 1970, permafrost",10,9,2011,-0.07372
+"outflow from 1970, permafrost",10,9,2012,-0.07588
+"outflow from 1970, permafrost",10,9,2013,-0.09766
+"outflow from 1970, permafrost",10,9,2014,0.06561
+"outflow from 1970, permafrost",10,9,2015,0.07467
+"outflow from 1970, permafrost",10,9,2016,0.03879
+"outflow from 1970, permafrost",10,9,2017,0.11866
+"outflow from 1970, permafrost",10,9,2018,0.20075
+"outflow from 1970, permafrost",10,9,2019,0.24951
+"outflow from 1970, permafrost",10,9,2020,0.31858
+"outflow from 1970, permafrost",10,9,2021,0.44710
+"outflow from 1970, permafrost",10,9,2022,0.36082
+"outflow from 1970, permafrost",10,9,2023,0.37570
+"outflow from 1970, permafrost",10,12,1981,0.25917
+"outflow from 1970, permafrost",10,12,1982,0.25624
+"outflow from 1970, permafrost",10,12,1983,0.26162
+"outflow from 1970, permafrost",10,12,1984,0.34981
+"outflow from 1970, permafrost",10,12,1985,0.42273
+"outflow from 1970, permafrost",10,12,1986,0.48167
+"outflow from 1970, permafrost",10,12,1987,0.46742
+"outflow from 1970, permafrost",10,12,1988,0.45876
+"outflow from 1970, permafrost",10,12,1989,0.41475
+"outflow from 1970, permafrost",10,12,1990,0.35948
+"outflow from 1970, permafrost",10,12,1991,0.34286
+"outflow from 1970, permafrost",10,12,1992,0.22694
+"outflow from 1970, permafrost",10,12,1993,0.14505
+"outflow from 1970, permafrost",10,12,1994,0.05411
+"outflow from 1970, permafrost",10,12,1995,0.24165
+"outflow from 1970, permafrost",10,12,1996,0.23595
+"outflow from 1970, permafrost",10,12,1997,0.18692
+"outflow from 1970, permafrost",10,12,1998,0.26492
+"outflow from 1970, permafrost",10,12,1999,0.29166
+"outflow from 1970, permafrost",10,12,2000,0.31771
+"outflow from 1970, permafrost",10,12,2001,0.31370
+"outflow from 1970, permafrost",10,12,2002,0.32685
+"outflow from 1970, permafrost",10,12,2003,0.31208
+"outflow from 1970, permafrost",10,12,2004,0.28336
+"outflow from 1970, permafrost",10,12,2005,0.33056
+"outflow from 1970, permafrost",10,12,2006,0.19160
+"outflow from 1970, permafrost",10,12,2007,0.05151
+"outflow from 1970, permafrost",10,12,2008,0.09772
+"outflow from 1970, permafrost",10,12,2009,0.00363
+"outflow from 1970, permafrost",10,12,2010,-0.01613
+"outflow from 1970, permafrost",10,12,2011,-0.00477
+"outflow from 1970, permafrost",10,12,2012,-0.02464
+"outflow from 1970, permafrost",10,12,2013,-0.02676
+"outflow from 1970, permafrost",10,12,2014,0.05401
+"outflow from 1970, permafrost",10,12,2015,0.17652
+"outflow from 1970, permafrost",10,12,2016,0.10054
+"outflow from 1970, permafrost",10,12,2017,0.15528
+"outflow from 1970, permafrost",10,12,2018,0.14994
+"outflow from 1970, permafrost",10,12,2019,0.20098
+"outflow from 1970, permafrost",10,12,2020,0.27718
+"outflow from 1970, permafrost",10,12,2021,0.42181
+"outflow from 1970, permafrost",10,12,2022,0.35729
+"outflow from 1970, permafrost",10,12,2023,0.42895
+"outflow from 1970, permafrost",10,15,1984,0.37250
+"outflow from 1970, permafrost",10,15,1985,0.42628
+"outflow from 1970, permafrost",10,15,1986,0.47398
+"outflow from 1970, permafrost",10,15,1987,0.46278
+"outflow from 1970, permafrost",10,15,1988,0.43559
+"outflow from 1970, permafrost",10,15,1989,0.42168
+"outflow from 1970, permafrost",10,15,1990,0.43317
+"outflow from 1970, permafrost",10,15,1991,0.41783
+"outflow from 1970, permafrost",10,15,1992,0.39245
+"outflow from 1970, permafrost",10,15,1993,0.36321
+"outflow from 1970, permafrost",10,15,1994,0.24426
+"outflow from 1970, permafrost",10,15,1995,0.24389
+"outflow from 1970, permafrost",10,15,1996,0.24392
+"outflow from 1970, permafrost",10,15,1997,0.23203
+"outflow from 1970, permafrost",10,15,1998,0.27151
+"outflow from 1970, permafrost",10,15,1999,0.27199
+"outflow from 1970, permafrost",10,15,2000,0.23849
+"outflow from 1970, permafrost",10,15,2001,0.29288
+"outflow from 1970, permafrost",10,15,2002,0.31335
+"outflow from 1970, permafrost",10,15,2003,0.32720
+"outflow from 1970, permafrost",10,15,2004,0.31349
+"outflow from 1970, permafrost",10,15,2005,0.30527
+"outflow from 1970, permafrost",10,15,2006,0.22187
+"outflow from 1970, permafrost",10,15,2007,0.22444
+"outflow from 1970, permafrost",10,15,2008,0.28609
+"outflow from 1970, permafrost",10,15,2009,0.17988
+"outflow from 1970, permafrost",10,15,2010,0.04013
+"outflow from 1970, permafrost",10,15,2011,0.08143
+"outflow from 1970, permafrost",10,15,2012,0.03737
+"outflow from 1970, permafrost",10,15,2013,0.05268
+"outflow from 1970, permafrost",10,15,2014,0.10830
+"outflow from 1970, permafrost",10,15,2015,0.21726
+"outflow from 1970, permafrost",10,15,2016,0.16125
+"outflow from 1970, permafrost",10,15,2017,0.15157
+"outflow from 1970, permafrost",10,15,2018,0.17300
+"outflow from 1970, permafrost",10,15,2019,0.20483
+"outflow from 1970, permafrost",10,15,2020,0.28022
+"outflow from 1970, permafrost",10,15,2021,0.36550
+"outflow from 1970, permafrost",10,15,2022,0.32192
+"outflow from 1970, permafrost",10,15,2023,0.40189
+"outflow from 1979, permafrost",14,9,1987,0.39779
+"outflow from 1979, permafrost",14,9,1988,0.37311
+"outflow from 1979, permafrost",14,9,1989,0.20477
+"outflow from 1979, permafrost",14,9,1990,-0.00775
+"outflow from 1979, permafrost",14,9,1991,-0.05955
+"outflow from 1979, permafrost",14,9,1992,0.03529
+"outflow from 1979, permafrost",14,9,1993,-0.01582
+"outflow from 1979, permafrost",14,9,1994,-0.07285
+"outflow from 1979, permafrost",14,9,1995,0.19157
+"outflow from 1979, permafrost",14,9,1996,0.25660
+"outflow from 1979, permafrost",14,9,1997,0.20935
+"outflow from 1979, permafrost",14,9,1998,0.24605
+"outflow from 1979, permafrost",14,9,1999,0.20827
+"outflow from 1979, permafrost",14,9,2000,0.19130
+"outflow from 1979, permafrost",14,9,2001,0.19030
+"outflow from 1979, permafrost",14,9,2002,0.33278
+"outflow from 1979, permafrost",14,9,2003,0.27963
+"outflow from 1979, permafrost",14,9,2004,0.14106
+"outflow from 1979, permafrost",14,9,2005,0.09814
+"outflow from 1979, permafrost",14,9,2006,-0.10140
+"outflow from 1979, permafrost",14,9,2007,-0.09484
+"outflow from 1979, permafrost",14,9,2008,-0.10076
+"outflow from 1979, permafrost",14,9,2009,-0.14132
+"outflow from 1979, permafrost",14,9,2010,-0.16728
+"outflow from 1979, permafrost",14,9,2011,-0.13134
+"outflow from 1979, permafrost",14,9,2012,-0.09883
+"outflow from 1979, permafrost",14,9,2013,-0.10361
+"outflow from 1979, permafrost",14,9,2014,0.06866
+"outflow from 1979, permafrost",14,9,2015,0.08717
+"outflow from 1979, permafrost",14,9,2016,0.06490
+"outflow from 1979, permafrost",14,9,2017,0.11845
+"outflow from 1979, permafrost",14,9,2018,0.18326
+"outflow from 1979, permafrost",14,9,2019,0.20457
+"outflow from 1979, permafrost",14,9,2020,0.21813
+"outflow from 1979, permafrost",14,9,2021,0.40496
+"outflow from 1979, permafrost",14,9,2022,0.32013
+"outflow from 1979, permafrost",14,9,2023,0.29015
+"outflow from 1979, permafrost",14,12,1990,0.32927
+"outflow from 1979, permafrost",14,12,1991,0.28511
+"outflow from 1979, permafrost",14,12,1992,0.18953
+"outflow from 1979, permafrost",14,12,1993,0.07039
+"outflow from 1979, permafrost",14,12,1994,-0.02313
+"outflow from 1979, permafrost",14,12,1995,0.19415
+"outflow from 1979, permafrost",14,12,1996,0.19999
+"outflow from 1979, permafrost",14,12,1997,0.17809
+"outflow from 1979, permafrost",14,12,1998,0.24783
+"outflow from 1979, permafrost",14,12,1999,0.25131
+"outflow from 1979, permafrost",14,12,2000,0.24280
+"outflow from 1979, permafrost",14,12,2001,0.25644
+"outflow from 1979, permafrost",14,12,2002,0.26999
+"outflow from 1979, permafrost",14,12,2003,0.24165
+"outflow from 1979, permafrost",14,12,2004,0.24729
+"outflow from 1979, permafrost",14,12,2005,0.27889
+"outflow from 1979, permafrost",14,12,2006,0.13722
+"outflow from 1979, permafrost",14,12,2007,0.02890
+"outflow from 1979, permafrost",14,12,2008,0.06144
+"outflow from 1979, permafrost",14,12,2009,-0.04551
+"outflow from 1979, permafrost",14,12,2010,-0.08683
+"outflow from 1979, permafrost",14,12,2011,-0.05015
+"outflow from 1979, permafrost",14,12,2012,-0.04651
+"outflow from 1979, permafrost",14,12,2013,-0.04524
+"outflow from 1979, permafrost",14,12,2014,0.04639
+"outflow from 1979, permafrost",14,12,2015,0.15093
+"outflow from 1979, permafrost",14,12,2016,0.09229
+"outflow from 1979, permafrost",14,12,2017,0.15263
+"outflow from 1979, permafrost",14,12,2018,0.15024
+"outflow from 1979, permafrost",14,12,2019,0.16935
+"outflow from 1979, permafrost",14,12,2020,0.20430
+"outflow from 1979, permafrost",14,12,2021,0.39268
+"outflow from 1979, permafrost",14,12,2022,0.34583
+"outflow from 1979, permafrost",14,12,2023,0.37881
+"outflow from 1979, permafrost",14,15,1993,0.34458
+"outflow from 1979, permafrost",14,15,1994,0.21430
+"outflow from 1979, permafrost",14,15,1995,0.19877
+"outflow from 1979, permafrost",14,15,1996,0.19779
+"outflow from 1979, permafrost",14,15,1997,0.20072
+"outflow from 1979, permafrost",14,15,1998,0.24203
+"outflow from 1979, permafrost",14,15,1999,0.24165
+"outflow from 1979, permafrost",14,15,2000,0.21608
+"outflow from 1979, permafrost",14,15,2001,0.26109
+"outflow from 1979, permafrost",14,15,2002,0.26513
+"outflow from 1979, permafrost",14,15,2003,0.25633
+"outflow from 1979, permafrost",14,15,2004,0.27778
+"outflow from 1979, permafrost",14,15,2005,0.24399
+"outflow from 1979, permafrost",14,15,2006,0.15313
+"outflow from 1979, permafrost",14,15,2007,0.15779
+"outflow from 1979, permafrost",14,15,2008,0.23192
+"outflow from 1979, permafrost",14,15,2009,0.12997
+"outflow from 1979, permafrost",14,15,2010,0.00673
+"outflow from 1979, permafrost",14,15,2011,0.04234
+"outflow from 1979, permafrost",14,15,2012,-0.00219
+"outflow from 1979, permafrost",14,15,2013,-0.00873
+"outflow from 1979, permafrost",14,15,2014,0.09693
+"outflow from 1979, permafrost",14,15,2015,0.19361
+"outflow from 1979, permafrost",14,15,2016,0.15291
+"outflow from 1979, permafrost",14,15,2017,0.13637
+"outflow from 1979, permafrost",14,15,2018,0.14891
+"outflow from 1979, permafrost",14,15,2019,0.17659
+"outflow from 1979, permafrost",14,15,2020,0.24064
+"outflow from 1979, permafrost",14,15,2021,0.34311
+"outflow from 1979, permafrost",14,15,2022,0.30845
+"outflow from 1979, permafrost",14,15,2023,0.36513
+"outflow from 1970, permafrost, June to October",8,9,1978,0.20913
+"outflow from 1970, permafrost, June to October",8,9,1979,0.19879
+"outflow from 1970, permafrost, June to October",8,9,1980,0.16491
+"outflow from 1970, permafrost, June to October",8,9,1981,0.23313
+"outflow from 1970, permafrost, June to October",8,9,1982,0.19168
+"outflow from 1970, permafrost, June to October",8,9,1983,0.28997
+"outflow from 1970, permafrost, June to October",8,9,1984,0.48064
+"outflow from 1970, permafrost, June to October",8,9,1985,0.57812
+"outflow from 1970, permafrost, June to October",8,9,1986,0.59349
+"outflow from 1970, permafrost, June to October",8,9,1987,0.39074
+"outflow from 1970, permafrost, June to October",8,9,1988,0.39399
+"outflow from 1970, permafrost, June to October",8,9,1989,0.17617
+"outflow from 1970, permafrost, June to October",8,9,1990,0.09930
+"outflow from 1970, permafrost, June to October",8,9,1991,0.00412
+"outflow from 1970, permafrost, June to October",8,9,1992,0.11725
+"outflow from 1970, permafrost, June to October",8,9,1993,0.06917
+"outflow from 1970, permafrost, June to October",8,9,1994,-0.00454
+"outflow from 1970, permafrost, June to October",8,9,1995,0.18522
+"outflow from 1970, permafrost, June to October",8,9,1996,0.27395
+"outflow from 1970, permafrost, June to October",8,9,1997,0.22694
+"outflow from 1970, permafrost, June to October",8,9,1998,0.29336
+"outflow from 1970, permafrost, June to October",8,9,1999,0.40195
+"outflow from 1970, permafrost, June to October",8,9,2000,0.35721
+"outflow from 1970, permafrost, June to October",8,9,2001,0.32497
+"outflow from 1970, permafrost, June to October",8,9,2002,0.39407
+"outflow from 1970, permafrost, June to October",8,9,2003,0.36712
+"outflow from 1970, permafrost, June to October",8,9,2004,0.07974
+"outflow from 1970, permafrost, June to October",8,9,2005,0.10474
+"outflow from 1970, permafrost, June to October",8,9,2006,-0.06757
+"outflow from 1970, permafrost, June to October",8,9,2007,-0.05492
+"outflow from 1970, permafrost, June to October",8,9,2008,-0.05921
+"outflow from 1970, permafrost, June to October",8,9,2009,-0.07161
+"outflow from 1970, permafrost, June to October",8,9,2010,-0.06942
+"outflow from 1970, permafrost, June to October",8,9,2011,-0.01150
+"outflow from 1970, permafrost, June to October",8,9,2012,-0.01478
+"outflow from 1970, permafrost, June to October",8,9,2013,-0.06630
+"outflow from 1970, permafrost, June to October",8,9,2014,0.03948
+"outflow from 1970, permafrost, June to October",8,9,2015,0.07504
+"outflow from 1970, permafrost, June to October",8,9,2016,0.04161
+"outflow from 1970, permafrost, June to October",8,9,2017,0.12745
+"outflow from 1970, permafrost, June to October",8,9,2018,0.20673
+"outflow from 1970, permafrost, June to October",8,9,2019,0.25818
+"outflow from 1970, permafrost, June to October",8,9,2020,0.27445
+"outflow from 1970, permafrost, June to October",8,9,2021,0.42745
+"outflow from 1970, permafrost, June to October",8,9,2022,0.36755
+"outflow from 1970, permafrost, June to October",8,9,2023,0.39806
+"outflow from 1970, permafrost, June to October",8,12,1981,0.33134
+"outflow from 1970, permafrost, June to October",8,12,1982,0.30998
+"outflow from 1970, permafrost, June to October",8,12,1983,0.31210
+"outflow from 1970, permafrost, June to October",8,12,1984,0.33002
+"outflow from 1970, permafrost, June to October",8,12,1985,0.43708
+"outflow from 1970, permafrost, June to October",8,12,1986,0.53189
+"outflow from 1970, permafrost, June to October",8,12,1987,0.51328
+"outflow from 1970, permafrost, June to October",8,12,1988,0.48818
+"outflow from 1970, permafrost, June to October",8,12,1989,0.40900
+"outflow from 1970, permafrost, June to October",8,12,1990,0.35212
+"outflow from 1970, permafrost, June to October",8,12,1991,0.29861
+"outflow from 1970, permafrost, June to October",8,12,1992,0.20778
+"outflow from 1970, permafrost, June to October",8,12,1993,0.08978
+"outflow from 1970, permafrost, June to October",8,12,1994,0.02313
+"outflow from 1970, permafrost, June to October",8,12,1995,0.22484
+"outflow from 1970, permafrost, June to October",8,12,1996,0.22862
+"outflow from 1970, permafrost, June to October",8,12,1997,0.16409
+"outflow from 1970, permafrost, June to October",8,12,1998,0.25331
+"outflow from 1970, permafrost, June to October",8,12,1999,0.35301
+"outflow from 1970, permafrost, June to October",8,12,2000,0.38735
+"outflow from 1970, permafrost, June to October",8,12,2001,0.37387
+"outflow from 1970, permafrost, June to October",8,12,2002,0.39625
+"outflow from 1970, permafrost, June to October",8,12,2003,0.39019
+"outflow from 1970, permafrost, June to October",8,12,2004,0.36304
+"outflow from 1970, permafrost, June to October",8,12,2005,0.38313
+"outflow from 1970, permafrost, June to October",8,12,2006,0.23160
+"outflow from 1970, permafrost, June to October",8,12,2007,0.03554
+"outflow from 1970, permafrost, June to October",8,12,2008,0.06421
+"outflow from 1970, permafrost, June to October",8,12,2009,0.00014
+"outflow from 1970, permafrost, June to October",8,12,2010,-0.03744
+"outflow from 1970, permafrost, June to October",8,12,2011,-0.00117
+"outflow from 1970, permafrost, June to October",8,12,2012,-0.00729
+"outflow from 1970, permafrost, June to October",8,12,2013,-0.00191
+"outflow from 1970, permafrost, June to October",8,12,2014,0.04622
+"outflow from 1970, permafrost, June to October",8,12,2015,0.20783
+"outflow from 1970, permafrost, June to October",8,12,2016,0.14616
+"outflow from 1970, permafrost, June to October",8,12,2017,0.15217
+"outflow from 1970, permafrost, June to October",8,12,2018,0.15141
+"outflow from 1970, permafrost, June to October",8,12,2019,0.24654
+"outflow from 1970, permafrost, June to October",8,12,2020,0.25550
+"outflow from 1970, permafrost, June to October",8,12,2021,0.41935
+"outflow from 1970, permafrost, June to October",8,12,2022,0.34799
+"outflow from 1970, permafrost, June to October",8,12,2023,0.43303
+"outflow from 1970, permafrost, June to October",8,15,1984,0.34441
+"outflow from 1970, permafrost, June to October",8,15,1985,0.39213
+"outflow from 1970, permafrost, June to October",8,15,1986,0.47397
+"outflow from 1970, permafrost, June to October",8,15,1987,0.45898
+"outflow from 1970, permafrost, June to October",8,15,1988,0.42634
+"outflow from 1970, permafrost, June to October",8,15,1989,0.45182
+"outflow from 1970, permafrost, June to October",8,15,1990,0.47361
+"outflow from 1970, permafrost, June to October",8,15,1991,0.42898
+"outflow from 1970, permafrost, June to October",8,15,1992,0.40293
+"outflow from 1970, permafrost, June to October",8,15,1993,0.35391
+"outflow from 1970, permafrost, June to October",8,15,1994,0.26205
+"outflow from 1970, permafrost, June to October",8,15,1995,0.23070
+"outflow from 1970, permafrost, June to October",8,15,1996,0.20082
+"outflow from 1970, permafrost, June to October",8,15,1997,0.16348
+"outflow from 1970, permafrost, June to October",8,15,1998,0.26451
+"outflow from 1970, permafrost, June to October",8,15,1999,0.31269
+"outflow from 1970, permafrost, June to October",8,15,2000,0.26923
+"outflow from 1970, permafrost, June to October",8,15,2001,0.33642
+"outflow from 1970, permafrost, June to October",8,15,2002,0.35973
+"outflow from 1970, permafrost, June to October",8,15,2003,0.38721
+"outflow from 1970, permafrost, June to October",8,15,2004,0.37309
+"outflow from 1970, permafrost, June to October",8,15,2005,0.37803
+"outflow from 1970, permafrost, June to October",8,15,2006,0.27601
+"outflow from 1970, permafrost, June to October",8,15,2007,0.30704
+"outflow from 1970, permafrost, June to October",8,15,2008,0.34827
+"outflow from 1970, permafrost, June to October",8,15,2009,0.24967
+"outflow from 1970, permafrost, June to October",8,15,2010,0.08027
+"outflow from 1970, permafrost, June to October",8,15,2011,0.09609
+"outflow from 1970, permafrost, June to October",8,15,2012,0.05503
+"outflow from 1970, permafrost, June to October",8,15,2013,0.04904
+"outflow from 1970, permafrost, June to October",8,15,2014,0.07491
+"outflow from 1970, permafrost, June to October",8,15,2015,0.22919
+"outflow from 1970, permafrost, June to October",8,15,2016,0.19516
+"outflow from 1970, permafrost, June to October",8,15,2017,0.17611
+"outflow from 1970, permafrost, June to October",8,15,2018,0.20468
+"outflow from 1970, permafrost, June to October",8,15,2019,0.24742
+"outflow from 1970, permafrost, June to October",8,15,2020,0.24020
+"outflow from 1970, permafrost, June to October",8,15,2021,0.35275
+"outflow from 1970, permafrost, June to October",8,15,2022,0.33354
+"outflow from 1970, permafrost, June to October",8,15,2023,0.41587
+"outflow from 1979, permafrost, June to October",12,9,1987,0.46140
+"outflow from 1979, permafrost, June to October",12,9,1988,0.49751
+"outflow from 1979, permafrost, June to October",12,9,1989,0.25887
+"outflow from 1979, permafrost, June to October",12,9,1990,0.13855
+"outflow from 1979, permafrost, June to October",12,9,1991,0.01204
+"outflow from 1979, permafrost, June to October",12,9,1992,0.16495
+"outflow from 1979, permafrost, June to October",12,9,1993,0.06120
+"outflow from 1979, permafrost, June to October",12,9,1994,0.01685
+"outflow from 1979, permafrost, June to October",12,9,1995,0.21198
+"outflow from 1979, permafrost, June to October",12,9,1996,0.29939
+"outflow from 1979, permafrost, June to October",12,9,1997,0.26263
+"outflow from 1979, permafrost, June to October",12,9,1998,0.26362
+"outflow from 1979, permafrost, June to October",12,9,1999,0.28718
+"outflow from 1979, permafrost, June to October",12,9,2000,0.24431
+"outflow from 1979, permafrost, June to October",12,9,2001,0.23516
+"outflow from 1979, permafrost, June to October",12,9,2002,0.33727
+"outflow from 1979, permafrost, June to October",12,9,2003,0.34608
+"outflow from 1979, permafrost, June to October",12,9,2004,0.08336
+"outflow from 1979, permafrost, June to October",12,9,2005,0.07268
+"outflow from 1979, permafrost, June to October",12,9,2006,-0.06598
+"outflow from 1979, permafrost, June to October",12,9,2007,-0.06714
+"outflow from 1979, permafrost, June to October",12,9,2008,-0.12151
+"outflow from 1979, permafrost, June to October",12,9,2009,-0.13436
+"outflow from 1979, permafrost, June to October",12,9,2010,-0.11686
+"outflow from 1979, permafrost, June to October",12,9,2011,-0.08291
+"outflow from 1979, permafrost, June to October",12,9,2012,-0.03119
+"outflow from 1979, permafrost, June to October",12,9,2013,-0.02775
+"outflow from 1979, permafrost, June to October",12,9,2014,0.06162
+"outflow from 1979, permafrost, June to October",12,9,2015,0.08684
+"outflow from 1979, permafrost, June to October",12,9,2016,0.08434
+"outflow from 1979, permafrost, June to October",12,9,2017,0.16533
+"outflow from 1979, permafrost, June to October",12,9,2018,0.19107
+"outflow from 1979, permafrost, June to October",12,9,2019,0.22815
+"outflow from 1979, permafrost, June to October",12,9,2020,0.18975
+"outflow from 1979, permafrost, June to October",12,9,2021,0.35739
+"outflow from 1979, permafrost, June to October",12,9,2022,0.31318
+"outflow from 1979, permafrost, June to October",12,9,2023,0.30241
+"outflow from 1979, permafrost, June to October",12,12,1990,0.42553
+"outflow from 1979, permafrost, June to October",12,12,1991,0.34236
+"outflow from 1979, permafrost, June to October",12,12,1992,0.27033
+"outflow from 1979, permafrost, June to October",12,12,1993,0.09380
+"outflow from 1979, permafrost, June to October",12,12,1994,0.05179
+"outflow from 1979, permafrost, June to October",12,12,1995,0.25505
+"outflow from 1979, permafrost, June to October",12,12,1996,0.25408
+"outflow from 1979, permafrost, June to October",12,12,1997,0.21063
+"outflow from 1979, permafrost, June to October",12,12,1998,0.24198
+"outflow from 1979, permafrost, June to October",12,12,1999,0.29536
+"outflow from 1979, permafrost, June to October",12,12,2000,0.31316
+"outflow from 1979, permafrost, June to October",12,12,2001,0.30103
+"outflow from 1979, permafrost, June to October",12,12,2002,0.30765
+"outflow from 1979, permafrost, June to October",12,12,2003,0.30311
+"outflow from 1979, permafrost, June to October",12,12,2004,0.26726
+"outflow from 1979, permafrost, June to October",12,12,2005,0.24479
+"outflow from 1979, permafrost, June to October",12,12,2006,0.12063
+"outflow from 1979, permafrost, June to October",12,12,2007,-0.03553
+"outflow from 1979, permafrost, June to October",12,12,2008,0.01951
+"outflow from 1979, permafrost, June to October",12,12,2009,-0.03992
+"outflow from 1979, permafrost, June to October",12,12,2010,-0.06105
+"outflow from 1979, permafrost, June to October",12,12,2011,-0.04184
+"outflow from 1979, permafrost, June to October",12,12,2012,-0.01446
+"outflow from 1979, permafrost, June to October",12,12,2013,-0.00052
+"outflow from 1979, permafrost, June to October",12,12,2014,0.04096
+"outflow from 1979, permafrost, June to October",12,12,2015,0.13494
+"outflow from 1979, permafrost, June to October",12,12,2016,0.12829
+"outflow from 1979, permafrost, June to October",12,12,2017,0.15814
+"outflow from 1979, permafrost, June to October",12,12,2018,0.14830
+"outflow from 1979, permafrost, June to October",12,12,2019,0.21297
+"outflow from 1979, permafrost, June to October",12,12,2020,0.19584
+"outflow from 1979, permafrost, June to October",12,12,2021,0.35845
+"outflow from 1979, permafrost, June to October",12,12,2022,0.32982
+"outflow from 1979, permafrost, June to October",12,12,2023,0.35762
+"outflow from 1979, permafrost, June to October",12,15,1993,0.42619
+"outflow from 1979, permafrost, June to October",12,15,1994,0.31328
+"outflow from 1979, permafrost, June to October",12,15,1995,0.24444
+"outflow from 1979, permafrost, June to October",12,15,1996,0.20473
+"outflow from 1979, permafrost, June to October",12,15,1997,0.21073
+"outflow from 1979, permafrost, June to October",12,15,1998,0.25474
+"outflow from 1979, permafrost, June to October",12,15,1999,0.28162
+"outflow from 1979, permafrost, June to October",12,15,2000,0.26229
+"outflow from 1979, permafrost, June to October",12,15,2001,0.30214
+"outflow from 1979, permafrost, June to October",12,15,2002,0.30111
+"outflow from 1979, permafrost, June to October",12,15,2003,0.32753
+"outflow from 1979, permafrost, June to October",12,15,2004,0.29371
+"outflow from 1979, permafrost, June to October",12,15,2005,0.24173
+"outflow from 1979, permafrost, June to October",12,15,2006,0.15375
+"outflow from 1979, permafrost, June to October",12,15,2007,0.16943
+"outflow from 1979, permafrost, June to October",12,15,2008,0.21949
+"outflow from 1979, permafrost, June to October",12,15,2009,0.13434
+"outflow from 1979, permafrost, June to October",12,15,2010,-0.00031
+"outflow from 1979, permafrost, June to October",12,15,2011,0.00344
+"outflow from 1979, permafrost, June to October",12,15,2012,0.02898
+"outflow from 1979, permafrost, June to October",12,15,2013,0.02170
+"outflow from 1979, permafrost, June to October",12,15,2014,0.07524
+"outflow from 1979, permafrost, June to October",12,15,2015,0.16306
+"outflow from 1979, permafrost, June to October",12,15,2016,0.14467
+"outflow from 1979, permafrost, June to October",12,15,2017,0.13135
+"outflow from 1979, permafrost, June to October",12,15,2018,0.14136
+"outflow from 1979, permafrost, June to October",12,15,2019,0.18667
+"outflow from 1979, permafrost, June to October",12,15,2020,0.16586
+"outflow from 1979, permafrost, June to October",12,15,2021,0.30166
+"outflow from 1979, permafrost, June to October",12,15,2022,0.30767
+"outflow from 1979, permafrost, June to October",12,15,2023,0.35436

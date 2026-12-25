@@ -1,0 +1,550 @@
+source,what,left_out,rise,p_one_sided
+GPCC V2022,one basin left out,06HB002,-0.01261,0.52817
+GPCC V2022,one basin left out,06KC003,-0.02293,0.55562
+GPCC V2022,one basin left out,06LA001,-0.03612,0.58552
+GPCC V2022,one basin left out,06MA006,-0.01560,0.53827
+GPCC V2022,one basin left out,07LE002,-0.07466,0.66382
+GPCC V2022,one basin left out,07RD001,0.00662,0.48363
+GPCC V2022,one basin left out,07SB010,-0.03735,0.58417
+GPCC V2022,one basin left out,07TA001,0.06898,0.32838
+GPCC V2022,one basin left out,08AA008,-0.01787,0.53697
+GPCC V2022,one basin left out,10JA002,0.07447,0.32293
+GPCC V2022,one basin left out,10JC003,-0.00313,0.50977
+GPCC V2022,one basin left out,10PB001,-0.00879,0.51857
+GPCC V2022,one basin left out,10PC005,-0.07919,0.67437
+GPCC V2022,one basin left out,10RA001,-0.00393,0.50667
+GPCC V2022,one year left out,1993,-0.01083,0.52472
+GPCC V2022,one year left out,1994,0.01542,0.46133
+GPCC V2022,one year left out,1995,-0.01864,0.54412
+GPCC V2022,one year left out,1996,0.04853,0.39428
+GPCC V2022,one year left out,1997,0.01554,0.46503
+GPCC V2022,one year left out,1998,-0.01501,0.53132
+GPCC V2022,one year left out,1999,-0.00496,0.50932
+GPCC V2022,one year left out,2000,-0.00422,0.51132
+GPCC V2022,one year left out,2001,-0.01384,0.53112
+GPCC V2022,one year left out,2002,-0.10816,0.73741
+GPCC V2022,one year left out,2003,-0.33032,0.96520
+GPCC V2022,one year left out,2004,-0.07394,0.64732
+GPCC V2022,one year left out,2005,-0.09918,0.72046
+GPCC V2022,one year left out,2006,0.02688,0.43403
+GPCC V2022,one year left out,2007,-0.01872,0.54522
+GPCC V2022,one year left out,2008,-0.06685,0.65337
+GPCC V2022,one year left out,2009,-0.07610,0.66252
+GPCC V2022,one year left out,2010,-0.04232,0.59512
+GPCC V2022,one year left out,2011,-0.01536,0.53487
+GPCC V2022,one year left out,2012,0.02351,0.44753
+GPCC V2022,one year left out,2013,0.03180,0.42593
+GPCC V2022,one year left out,2014,-0.06312,0.64157
+GPCC V2022,one year left out,2015,0.06296,0.35283
+GPCC V2022,one year left out,2016,0.07239,0.34623
+GPCC V2022,one year left out,2017,0.23947,0.07210
+GPCC V2022,one year left out,2018,0.21297,0.10064
+GPCC V2022,one year left out,2019,0.10731,0.25684
+GPCC V2022,one year left out,2020,0.03323,0.41808
+GPCC V2022,"one year left out, its pairs of years dropped",2002,-0.08343,0.72146
+GPCC V2022,"one year left out, its pairs of years dropped",2003,-0.10253,0.79306
+GPCC V2022,"one year left out, its pairs of years dropped",2004,-0.10562,0.72276
+GPCC V2022,"one year left out, its pairs of years dropped",2005,-0.07721,0.65452
+GPCC V2022,"one year left out, its pairs of years dropped",2006,0.09452,0.30608
+GPCC V2022,"one year left out, its pairs of years dropped",2007,0.06607,0.36663
+GPCC V2022,"one year left out, its pairs of years dropped",2008,0.03646,0.43358
+GPCC V2022,"one year left out, its pairs of years dropped",2009,0.10941,0.34708
+GPCC V2022,"one year left out, its pairs of years dropped",2010,0.02663,0.48223
+GPCC V2022,"one year left out, its pairs of years dropped",2011,-0.01158,0.52807
+GPCC V2022,"one year left out, its pairs of years dropped",2012,-0.06120,0.59562
+GPCC V2022,"one year left out, its pairs of years dropped",2013,-0.18590,0.78916
+GPCC V2022,"one year left out, its pairs of years dropped",2014,-0.17110,0.81096
+GPCC V2022,"one year left out, its pairs of years dropped",2015,0.03000,0.43478
+GPCC V2022,"one year left out, its pairs of years dropped",2016,-0.06986,0.63712
+GPCC V2022,"one year left out, its pairs of years dropped",2017,0.08229,0.32613
+GPCC V2022,"one year left out, its pairs of years dropped",2018,0.09009,0.30298
+GPCC V2022,"one year left out, its pairs of years dropped",2019,0.00660,0.38988
+GPCC V2022,"one year left out, its pairs of years dropped",2020,-0.01797,0.49973
+PREC/L,one basin left out,06HB002,0.60333,0.05370
+PREC/L,one basin left out,06KC003,0.62475,0.04385
+PREC/L,one basin left out,06LA001,0.62378,0.04530
+PREC/L,one basin left out,06MA006,0.63577,0.04030
+PREC/L,one basin left out,07LE002,0.60515,0.05300
+PREC/L,one basin left out,07RD001,0.62741,0.04215
+PREC/L,one basin left out,07SB010,0.61798,0.04165
+PREC/L,one basin left out,07TA001,0.63248,0.04080
+PREC/L,one basin left out,08AA008,0.67360,0.03985
+PREC/L,one basin left out,10JA002,0.57108,0.05710
+PREC/L,one basin left out,10JC003,0.55032,0.07040
+PREC/L,one basin left out,10PB001,0.56846,0.06085
+PREC/L,one basin left out,10PC005,0.54662,0.07065
+PREC/L,one basin left out,10RA001,0.57407,0.05965
+PREC/L,one year left out,1993,0.61776,0.04815
+PREC/L,one year left out,1994,0.59710,0.05310
+PREC/L,one year left out,1995,0.58786,0.05230
+PREC/L,one year left out,1996,0.62468,0.04145
+PREC/L,one year left out,1997,0.59275,0.05170
+PREC/L,one year left out,1998,0.59989,0.05225
+PREC/L,one year left out,1999,0.60962,0.04900
+PREC/L,one year left out,2000,0.61681,0.05040
+PREC/L,one year left out,2001,0.60633,0.03840
+PREC/L,one year left out,2002,0.41457,0.12159
+PREC/L,one year left out,2003,0.24723,0.22889
+PREC/L,one year left out,2004,0.19060,0.30133
+PREC/L,one year left out,2005,0.20426,0.30018
+PREC/L,one year left out,2006,0.55596,0.05805
+PREC/L,one year left out,2007,0.56899,0.06595
+PREC/L,one year left out,2008,0.58875,0.05310
+PREC/L,one year left out,2009,0.57876,0.06060
+PREC/L,one year left out,2010,0.55130,0.06970
+PREC/L,one year left out,2011,0.59773,0.05675
+PREC/L,one year left out,2012,0.66164,0.03315
+PREC/L,one year left out,2013,0.63139,0.04180
+PREC/L,one year left out,2014,0.62393,0.04295
+PREC/L,one year left out,2015,0.58802,0.05740
+PREC/L,one year left out,2016,0.66950,0.03260
+PREC/L,one year left out,2017,0.72391,0.02165
+PREC/L,one year left out,2018,0.66432,0.03095
+PREC/L,one year left out,2019,0.68549,0.02970
+PREC/L,one year left out,2020,0.73759,0.01845
+PREC/L,"one year left out, its pairs of years dropped",2002,0.79797,0.01660
+PREC/L,"one year left out, its pairs of years dropped",2003,0.80639,0.02125
+PREC/L,"one year left out, its pairs of years dropped",2004,0.31494,0.21569
+PREC/L,"one year left out, its pairs of years dropped",2005,0.50080,0.10379
+PREC/L,"one year left out, its pairs of years dropped",2006,0.60262,0.05765
+PREC/L,"one year left out, its pairs of years dropped",2007,0.64170,0.04845
+PREC/L,"one year left out, its pairs of years dropped",2008,0.63300,0.05190
+PREC/L,"one year left out, its pairs of years dropped",2009,0.67790,0.05685
+PREC/L,"one year left out, its pairs of years dropped",2010,0.63983,0.05205
+PREC/L,"one year left out, its pairs of years dropped",2011,0.60392,0.05005
+PREC/L,"one year left out, its pairs of years dropped",2012,0.59138,0.04945
+PREC/L,"one year left out, its pairs of years dropped",2013,0.54925,0.05510
+PREC/L,"one year left out, its pairs of years dropped",2014,0.57566,0.07180
+PREC/L,"one year left out, its pairs of years dropped",2015,0.43390,0.14889
+PREC/L,"one year left out, its pairs of years dropped",2016,0.70434,0.03510
+PREC/L,"one year left out, its pairs of years dropped",2017,0.80960,0.01440
+PREC/L,"one year left out, its pairs of years dropped",2018,0.46423,0.12349
+PREC/L,"one year left out, its pairs of years dropped",2019,0.55248,0.05465
+PREC/L,"one year left out, its pairs of years dropped",2020,0.62695,0.03680
+GPCP v2.3,one basin left out,06HB002,0.23456,0.15549
+GPCP v2.3,one basin left out,06KC003,0.21940,0.16774
+GPCP v2.3,one basin left out,06LA001,0.22731,0.15494
+GPCP v2.3,one basin left out,06MA006,0.21153,0.18104
+GPCP v2.3,one basin left out,07LE002,0.25246,0.13934
+GPCP v2.3,one basin left out,07RD001,0.21279,0.18159
+GPCP v2.3,one basin left out,07SB010,0.29400,0.10664
+GPCP v2.3,one basin left out,07TA001,0.27066,0.12334
+GPCP v2.3,one basin left out,08AA008,0.25233,0.15354
+GPCP v2.3,one basin left out,10JA002,0.25368,0.13659
+GPCP v2.3,one basin left out,10JC003,0.23016,0.16609
+GPCP v2.3,one basin left out,10PB001,0.22268,0.17279
+GPCP v2.3,one basin left out,10PC005,0.21459,0.18424
+GPCP v2.3,one basin left out,10RA001,0.20666,0.19354
+GPCP v2.3,one year left out,1993,0.23106,0.18759
+GPCP v2.3,one year left out,1994,0.20657,0.16324
+GPCP v2.3,one year left out,1995,0.22760,0.16904
+GPCP v2.3,one year left out,1996,0.24511,0.16054
+GPCP v2.3,one year left out,1997,0.22858,0.16889
+GPCP v2.3,one year left out,1998,0.23688,0.16404
+GPCP v2.3,one year left out,1999,0.24629,0.13284
+GPCP v2.3,one year left out,2000,0.23713,0.15259
+GPCP v2.3,one year left out,2001,0.23993,0.14634
+GPCP v2.3,one year left out,2002,0.22216,0.17339
+GPCP v2.3,one year left out,2003,0.14804,0.25594
+GPCP v2.3,one year left out,2004,0.11521,0.31303
+GPCP v2.3,one year left out,2005,-0.23120,0.78726
+GPCP v2.3,one year left out,2006,0.14877,0.26524
+GPCP v2.3,one year left out,2007,0.19504,0.19889
+GPCP v2.3,one year left out,2008,0.25458,0.13324
+GPCP v2.3,one year left out,2009,0.28040,0.09150
+GPCP v2.3,one year left out,2010,0.12835,0.30678
+GPCP v2.3,one year left out,2011,0.23496,0.17354
+GPCP v2.3,one year left out,2012,0.37285,0.06455
+GPCP v2.3,one year left out,2013,0.38404,0.05155
+GPCP v2.3,one year left out,2014,0.25641,0.13599
+GPCP v2.3,one year left out,2015,0.23574,0.15159
+GPCP v2.3,one year left out,2016,0.13998,0.26989
+GPCP v2.3,one year left out,2017,0.31905,0.08385
+GPCP v2.3,one year left out,2018,0.29772,0.10229
+GPCP v2.3,one year left out,2019,0.29800,0.09805
+GPCP v2.3,one year left out,2020,0.40199,0.06135
+GPCP v2.3,"one year left out, its pairs of years dropped",2002,0.23556,0.18449
+GPCP v2.3,"one year left out, its pairs of years dropped",2003,0.37121,0.09080
+GPCP v2.3,"one year left out, its pairs of years dropped",2004,0.17058,0.26049
+GPCP v2.3,"one year left out, its pairs of years dropped",2005,-0.05853,0.58347
+GPCP v2.3,"one year left out, its pairs of years dropped",2006,0.25509,0.17114
+GPCP v2.3,"one year left out, its pairs of years dropped",2007,0.31248,0.11434
+GPCP v2.3,"one year left out, its pairs of years dropped",2008,0.41359,0.05385
+GPCP v2.3,"one year left out, its pairs of years dropped",2009,0.37389,0.08435
+GPCP v2.3,"one year left out, its pairs of years dropped",2010,0.19758,0.22989
+GPCP v2.3,"one year left out, its pairs of years dropped",2011,0.23591,0.15349
+GPCP v2.3,"one year left out, its pairs of years dropped",2012,0.32905,0.06985
+GPCP v2.3,"one year left out, its pairs of years dropped",2013,0.28337,0.08650
+GPCP v2.3,"one year left out, its pairs of years dropped",2014,0.19521,0.21674
+GPCP v2.3,"one year left out, its pairs of years dropped",2015,0.05351,0.42013
+GPCP v2.3,"one year left out, its pairs of years dropped",2016,0.12546,0.31673
+GPCP v2.3,"one year left out, its pairs of years dropped",2017,0.21264,0.21554
+GPCP v2.3,"one year left out, its pairs of years dropped",2018,0.10399,0.33403
+GPCP v2.3,"one year left out, its pairs of years dropped",2019,0.24948,0.11874
+GPCP v2.3,"one year left out, its pairs of years dropped",2020,0.30676,0.08490
+ERA5,one basin left out,06HB002,0.58263,0.00125
+ERA5,one basin left out,06KC003,0.59177,0.00085
+ERA5,one basin left out,06LA001,0.55463,0.00130
+ERA5,one basin left out,06MA006,0.60623,0.00075
+ERA5,one basin left out,07LE002,0.59596,0.00155
+ERA5,one basin left out,07RD001,0.61783,0.00075
+ERA5,one basin left out,07SB010,0.59656,0.00130
+ERA5,one basin left out,07TA001,0.57661,0.00155
+ERA5,one basin left out,08AA008,0.57987,0.00195
+ERA5,one basin left out,10JA002,0.57448,0.00170
+ERA5,one basin left out,10JC003,0.57111,0.00145
+ERA5,one basin left out,10PB001,0.55133,0.00180
+ERA5,one basin left out,10PC005,0.57267,0.00175
+ERA5,one basin left out,10RA001,0.56252,0.00170
+ERA5,one year left out,1993,0.58194,0.00215
+ERA5,one year left out,1994,0.60272,0.00030
+ERA5,one year left out,1995,0.57126,0.00260
+ERA5,one year left out,1996,0.58066,0.00130
+ERA5,one year left out,1997,0.58264,0.00145
+ERA5,one year left out,1998,0.58318,0.00150
+ERA5,one year left out,1999,0.57337,0.00120
+ERA5,one year left out,2000,0.57728,0.00250
+ERA5,one year left out,2001,0.57896,0.00160
+ERA5,one year left out,2002,0.56941,0.00145
+ERA5,one year left out,2003,0.51879,0.00265
+ERA5,one year left out,2004,0.33653,0.03590
+ERA5,one year left out,2005,0.35230,0.01620
+ERA5,one year left out,2006,0.34305,0.01590
+ERA5,one year left out,2007,0.24592,0.06570
+ERA5,one year left out,2008,0.37080,0.02705
+ERA5,one year left out,2009,0.44051,0.00690
+ERA5,one year left out,2010,0.59128,0.00130
+ERA5,one year left out,2011,0.57919,0.00150
+ERA5,one year left out,2012,0.79234,0.00010
+ERA5,one year left out,2013,0.53716,0.00170
+ERA5,one year left out,2014,0.56676,0.00135
+ERA5,one year left out,2015,0.64620,0.00070
+ERA5,one year left out,2016,0.60174,0.00170
+ERA5,one year left out,2017,0.68507,0.00060
+ERA5,one year left out,2018,0.62756,0.00075
+ERA5,one year left out,2019,0.65307,0.00050
+ERA5,one year left out,2020,0.57554,0.00140
+ERA5,"one year left out, its pairs of years dropped",2002,0.62548,0.00065
+ERA5,"one year left out, its pairs of years dropped",2003,0.63761,0.00090
+ERA5,"one year left out, its pairs of years dropped",2004,0.47214,0.01680
+ERA5,"one year left out, its pairs of years dropped",2005,0.45532,0.01765
+ERA5,"one year left out, its pairs of years dropped",2006,0.57034,0.00320
+ERA5,"one year left out, its pairs of years dropped",2007,0.54918,0.00515
+ERA5,"one year left out, its pairs of years dropped",2008,0.52941,0.00850
+ERA5,"one year left out, its pairs of years dropped",2009,0.71919,0.00025
+ERA5,"one year left out, its pairs of years dropped",2010,0.69860,0.00015
+ERA5,"one year left out, its pairs of years dropped",2011,0.58101,0.00130
+ERA5,"one year left out, its pairs of years dropped",2012,0.74433,0.00005
+ERA5,"one year left out, its pairs of years dropped",2013,0.53184,0.00315
+ERA5,"one year left out, its pairs of years dropped",2014,0.38972,0.04190
+ERA5,"one year left out, its pairs of years dropped",2015,0.65029,0.00240
+ERA5,"one year left out, its pairs of years dropped",2016,0.51808,0.01090
+ERA5,"one year left out, its pairs of years dropped",2017,0.61697,0.00210
+ERA5,"one year left out, its pairs of years dropped",2018,0.64610,0.00160
+ERA5,"one year left out, its pairs of years dropped",2019,0.48353,0.00590
+ERA5,"one year left out, its pairs of years dropped",2020,0.48850,0.00550
+MERRA-2 not corrected,one basin left out,06HB002,0.55577,0.00410
+MERRA-2 not corrected,one basin left out,06KC003,0.55584,0.00275
+MERRA-2 not corrected,one basin left out,06LA001,0.53351,0.00315
+MERRA-2 not corrected,one basin left out,06MA006,0.57464,0.00260
+MERRA-2 not corrected,one basin left out,07LE002,0.55623,0.00325
+MERRA-2 not corrected,one basin left out,07RD001,0.59465,0.00210
+MERRA-2 not corrected,one basin left out,07SB010,0.59216,0.00230
+MERRA-2 not corrected,one basin left out,07TA001,0.54983,0.00310
+MERRA-2 not corrected,one basin left out,08AA008,0.58257,0.00310
+MERRA-2 not corrected,one basin left out,10JA002,0.52840,0.00340
+MERRA-2 not corrected,one basin left out,10JC003,0.53784,0.00370
+MERRA-2 not corrected,one basin left out,10PB001,0.55387,0.00305
+MERRA-2 not corrected,one basin left out,10PC005,0.50437,0.00575
+MERRA-2 not corrected,one basin left out,10RA001,0.54855,0.00415
+MERRA-2 not corrected,one year left out,1993,0.55116,0.00335
+MERRA-2 not corrected,one year left out,1994,0.57860,0.00155
+MERRA-2 not corrected,one year left out,1995,0.54498,0.00350
+MERRA-2 not corrected,one year left out,1996,0.54726,0.00445
+MERRA-2 not corrected,one year left out,1997,0.54760,0.00250
+MERRA-2 not corrected,one year left out,1998,0.56322,0.00410
+MERRA-2 not corrected,one year left out,1999,0.55204,0.00375
+MERRA-2 not corrected,one year left out,2000,0.55521,0.00310
+MERRA-2 not corrected,one year left out,2001,0.55625,0.00335
+MERRA-2 not corrected,one year left out,2002,0.51603,0.00445
+MERRA-2 not corrected,one year left out,2003,0.48679,0.00785
+MERRA-2 not corrected,one year left out,2004,0.13308,0.25274
+MERRA-2 not corrected,one year left out,2005,0.38997,0.01940
+MERRA-2 not corrected,one year left out,2006,0.45986,0.00910
+MERRA-2 not corrected,one year left out,2007,0.33365,0.05040
+MERRA-2 not corrected,one year left out,2008,0.39257,0.02020
+MERRA-2 not corrected,one year left out,2009,0.51765,0.00390
+MERRA-2 not corrected,one year left out,2010,0.58744,0.00250
+MERRA-2 not corrected,one year left out,2011,0.55171,0.00395
+MERRA-2 not corrected,one year left out,2012,0.64801,0.00200
+MERRA-2 not corrected,one year left out,2013,0.56834,0.00175
+MERRA-2 not corrected,one year left out,2014,0.54384,0.00260
+MERRA-2 not corrected,one year left out,2015,0.59053,0.00220
+MERRA-2 not corrected,one year left out,2016,0.62439,0.00135
+MERRA-2 not corrected,one year left out,2017,0.63967,0.00160
+MERRA-2 not corrected,one year left out,2018,0.56415,0.00335
+MERRA-2 not corrected,one year left out,2019,0.64021,0.00100
+MERRA-2 not corrected,one year left out,2020,0.60679,0.00230
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2002,0.56956,0.00375
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2003,0.58088,0.00650
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2004,0.36155,0.05985
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2005,0.38746,0.04680
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2006,0.67690,0.00105
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2007,0.52730,0.00975
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2008,0.48096,0.01685
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2009,0.70928,0.00090
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2010,0.71165,0.00040
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2011,0.55487,0.00285
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2012,0.61694,0.00100
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2013,0.54375,0.00245
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2014,0.35815,0.05610
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2015,0.63059,0.00340
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2016,0.56679,0.00845
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2017,0.60520,0.00440
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2018,0.52883,0.01055
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2019,0.48213,0.00730
+MERRA-2 not corrected,"one year left out, its pairs of years dropped",2020,0.53795,0.00420
+MERRA-2 corrected,one basin left out,06HB002,0.53939,0.00510
+MERRA-2 corrected,one basin left out,06KC003,0.52755,0.00405
+MERRA-2 corrected,one basin left out,06LA001,0.51941,0.00410
+MERRA-2 corrected,one basin left out,06MA006,0.54447,0.00425
+MERRA-2 corrected,one basin left out,07LE002,0.51682,0.00515
+MERRA-2 corrected,one basin left out,07RD001,0.55694,0.00365
+MERRA-2 corrected,one basin left out,07SB010,0.55733,0.00375
+MERRA-2 corrected,one basin left out,07TA001,0.51604,0.00550
+MERRA-2 corrected,one basin left out,08AA008,0.55440,0.00440
+MERRA-2 corrected,one basin left out,10JA002,0.49612,0.00560
+MERRA-2 corrected,one basin left out,10JC003,0.50567,0.00555
+MERRA-2 corrected,one basin left out,10PB001,0.51670,0.00510
+MERRA-2 corrected,one basin left out,10PC005,0.46899,0.00965
+MERRA-2 corrected,one basin left out,10RA001,0.50421,0.00755
+MERRA-2 corrected,one year left out,1993,0.52218,0.00620
+MERRA-2 corrected,one year left out,1994,0.54714,0.00235
+MERRA-2 corrected,one year left out,1995,0.51650,0.00490
+MERRA-2 corrected,one year left out,1996,0.51796,0.00660
+MERRA-2 corrected,one year left out,1997,0.51713,0.00400
+MERRA-2 corrected,one year left out,1998,0.53072,0.00540
+MERRA-2 corrected,one year left out,1999,0.52048,0.00620
+MERRA-2 corrected,one year left out,2000,0.52260,0.00455
+MERRA-2 corrected,one year left out,2001,0.52350,0.00510
+MERRA-2 corrected,one year left out,2002,0.52060,0.00460
+MERRA-2 corrected,one year left out,2003,0.47408,0.00925
+MERRA-2 corrected,one year left out,2004,0.13504,0.25659
+MERRA-2 corrected,one year left out,2005,0.29908,0.05660
+MERRA-2 corrected,one year left out,2006,0.44631,0.01085
+MERRA-2 corrected,one year left out,2007,0.30751,0.06415
+MERRA-2 corrected,one year left out,2008,0.34954,0.03530
+MERRA-2 corrected,one year left out,2009,0.48258,0.00650
+MERRA-2 corrected,one year left out,2010,0.55371,0.00420
+MERRA-2 corrected,one year left out,2011,0.52047,0.00585
+MERRA-2 corrected,one year left out,2012,0.61831,0.00325
+MERRA-2 corrected,one year left out,2013,0.53398,0.00280
+MERRA-2 corrected,one year left out,2014,0.51287,0.00490
+MERRA-2 corrected,one year left out,2015,0.56704,0.00290
+MERRA-2 corrected,one year left out,2016,0.59730,0.00225
+MERRA-2 corrected,one year left out,2017,0.60171,0.00235
+MERRA-2 corrected,one year left out,2018,0.53160,0.00530
+MERRA-2 corrected,one year left out,2019,0.59327,0.00200
+MERRA-2 corrected,one year left out,2020,0.57721,0.00290
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2002,0.57406,0.00380
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2003,0.58436,0.00600
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2004,0.28580,0.11294
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2005,0.26137,0.13394
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2006,0.61465,0.00255
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2007,0.50043,0.01285
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2008,0.45706,0.02240
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2009,0.67304,0.00165
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2010,0.66908,0.00085
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2011,0.52315,0.00475
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2012,0.58373,0.00155
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2013,0.48315,0.00735
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2014,0.32820,0.07580
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2015,0.61061,0.00415
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2016,0.53789,0.01110
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2017,0.57408,0.00635
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2018,0.48854,0.01665
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2019,0.45671,0.01095
+MERRA-2 corrected,"one year left out, its pairs of years dropped",2020,0.51213,0.00575
+NCEP/DOE,one basin left out,06HB002,0.35510,0.03500
+NCEP/DOE,one basin left out,06KC003,0.35589,0.03160
+NCEP/DOE,one basin left out,06LA001,0.35993,0.03015
+NCEP/DOE,one basin left out,06MA006,0.36178,0.03195
+NCEP/DOE,one basin left out,07LE002,0.37776,0.02640
+NCEP/DOE,one basin left out,07RD001,0.33165,0.04150
+NCEP/DOE,one basin left out,07SB010,0.34589,0.03530
+NCEP/DOE,one basin left out,07TA001,0.35455,0.03190
+NCEP/DOE,one basin left out,08AA008,0.37553,0.03015
+NCEP/DOE,one basin left out,10JA002,0.31401,0.04225
+NCEP/DOE,one basin left out,10JC003,0.31156,0.04735
+NCEP/DOE,one basin left out,10PB001,0.31511,0.04380
+NCEP/DOE,one basin left out,10PC005,0.31717,0.04320
+NCEP/DOE,one basin left out,10RA001,0.33395,0.03810
+NCEP/DOE,one year left out,1993,0.34032,0.04255
+NCEP/DOE,one year left out,1994,0.33787,0.02745
+NCEP/DOE,one year left out,1995,0.33592,0.03225
+NCEP/DOE,one year left out,1996,0.35477,0.04995
+NCEP/DOE,one year left out,1997,0.33402,0.05980
+NCEP/DOE,one year left out,1998,0.34526,0.03820
+NCEP/DOE,one year left out,1999,0.34288,0.03825
+NCEP/DOE,one year left out,2000,0.34703,0.03220
+NCEP/DOE,one year left out,2001,0.34565,0.04175
+NCEP/DOE,one year left out,2002,0.39581,0.02330
+NCEP/DOE,one year left out,2003,0.36116,0.02700
+NCEP/DOE,one year left out,2004,0.20104,0.16734
+NCEP/DOE,one year left out,2005,0.23946,0.09920
+NCEP/DOE,one year left out,2006,0.13227,0.26444
+NCEP/DOE,one year left out,2007,0.00737,0.48433
+NCEP/DOE,one year left out,2008,0.12175,0.26899
+NCEP/DOE,one year left out,2009,0.21378,0.12599
+NCEP/DOE,one year left out,2010,0.38350,0.02285
+NCEP/DOE,one year left out,2011,0.34234,0.03950
+NCEP/DOE,one year left out,2012,0.39943,0.02200
+NCEP/DOE,one year left out,2013,0.46355,0.00785
+NCEP/DOE,one year left out,2014,0.33243,0.04970
+NCEP/DOE,one year left out,2015,0.44398,0.01405
+NCEP/DOE,one year left out,2016,0.41317,0.02505
+NCEP/DOE,one year left out,2017,0.51486,0.00955
+NCEP/DOE,one year left out,2018,0.42097,0.02045
+NCEP/DOE,one year left out,2019,0.33910,0.04585
+NCEP/DOE,one year left out,2020,0.40962,0.02000
+NCEP/DOE,"one year left out, its pairs of years dropped",2002,0.47368,0.00900
+NCEP/DOE,"one year left out, its pairs of years dropped",2003,0.43777,0.02390
+NCEP/DOE,"one year left out, its pairs of years dropped",2004,0.33111,0.06690
+NCEP/DOE,"one year left out, its pairs of years dropped",2005,0.29993,0.09125
+NCEP/DOE,"one year left out, its pairs of years dropped",2006,0.26777,0.11544
+NCEP/DOE,"one year left out, its pairs of years dropped",2007,0.19837,0.19309
+NCEP/DOE,"one year left out, its pairs of years dropped",2008,0.21115,0.18169
+NCEP/DOE,"one year left out, its pairs of years dropped",2009,0.47886,0.01640
+NCEP/DOE,"one year left out, its pairs of years dropped",2010,0.48506,0.00655
+NCEP/DOE,"one year left out, its pairs of years dropped",2011,0.34356,0.03480
+NCEP/DOE,"one year left out, its pairs of years dropped",2012,0.39479,0.01630
+NCEP/DOE,"one year left out, its pairs of years dropped",2013,0.40342,0.01770
+NCEP/DOE,"one year left out, its pairs of years dropped",2014,0.32521,0.07215
+NCEP/DOE,"one year left out, its pairs of years dropped",2015,0.27715,0.10679
+NCEP/DOE,"one year left out, its pairs of years dropped",2016,0.37369,0.05190
+NCEP/DOE,"one year left out, its pairs of years dropped",2017,0.52104,0.00860
+NCEP/DOE,"one year left out, its pairs of years dropped",2018,0.27142,0.10429
+NCEP/DOE,"one year left out, its pairs of years dropped",2019,0.11709,0.23434
+NCEP/DOE,"one year left out, its pairs of years dropped",2020,0.26869,0.07795
+GPCC V2025,one basin left out,06HB002,0.04002,0.41443
+GPCC V2025,one basin left out,06KC003,0.01564,0.46908
+GPCC V2025,one basin left out,06LA001,0.01430,0.47283
+GPCC V2025,one basin left out,06MA006,0.01465,0.46993
+GPCC V2025,one basin left out,07LE002,-0.02050,0.54357
+GPCC V2025,one basin left out,07RD001,0.04328,0.40858
+GPCC V2025,one basin left out,07SB010,0.00930,0.48373
+GPCC V2025,one basin left out,07TA001,0.04285,0.40018
+GPCC V2025,one basin left out,08AA008,0.03191,0.43533
+GPCC V2025,one basin left out,10JA002,0.01202,0.47553
+GPCC V2025,one basin left out,10JC003,0.01952,0.46283
+GPCC V2025,one basin left out,10PB001,0.08106,0.32588
+GPCC V2025,one basin left out,10PC005,0.05313,0.38508
+GPCC V2025,one basin left out,10RA001,0.06174,0.36133
+GPCC V2025,one year left out,1993,0.03349,0.41983
+GPCC V2025,one year left out,1994,0.04043,0.41328
+GPCC V2025,one year left out,1995,0.02464,0.44473
+GPCC V2025,one year left out,1996,0.03397,0.42658
+GPCC V2025,one year left out,1997,0.03626,0.41113
+GPCC V2025,one year left out,1998,0.02572,0.44508
+GPCC V2025,one year left out,1999,0.02406,0.44893
+GPCC V2025,one year left out,2000,0.03397,0.42428
+GPCC V2025,one year left out,2001,0.02821,0.43478
+GPCC V2025,one year left out,2002,-0.01957,0.54792
+GPCC V2025,one year left out,2003,-0.17590,0.82441
+GPCC V2025,one year left out,2004,-0.02487,0.55102
+GPCC V2025,one year left out,2005,-0.05012,0.61812
+GPCC V2025,one year left out,2006,-0.02151,0.54617
+GPCC V2025,one year left out,2007,-0.03916,0.59057
+GPCC V2025,one year left out,2008,-0.05500,0.61212
+GPCC V2025,one year left out,2009,0.05273,0.37978
+GPCC V2025,one year left out,2010,0.07484,0.34453
+GPCC V2025,one year left out,2011,0.02763,0.44893
+GPCC V2025,one year left out,2012,0.10044,0.28734
+GPCC V2025,one year left out,2013,0.13255,0.22859
+GPCC V2025,one year left out,2014,0.11938,0.25604
+GPCC V2025,one year left out,2015,0.07717,0.32953
+GPCC V2025,one year left out,2016,0.04621,0.39878
+GPCC V2025,one year left out,2017,0.08839,0.31103
+GPCC V2025,one year left out,2018,0.08082,0.32608
+GPCC V2025,one year left out,2019,0.16914,0.17119
+GPCC V2025,one year left out,2020,0.07885,0.32483
+GPCC V2025,"one year left out, its pairs of years dropped",2002,-0.00639,0.56032
+GPCC V2025,"one year left out, its pairs of years dropped",2003,0.02260,0.55492
+GPCC V2025,"one year left out, its pairs of years dropped",2004,-0.06156,0.63637
+GPCC V2025,"one year left out, its pairs of years dropped",2005,-0.02640,0.54927
+GPCC V2025,"one year left out, its pairs of years dropped",2006,0.01423,0.46418
+GPCC V2025,"one year left out, its pairs of years dropped",2007,-0.00376,0.49938
+GPCC V2025,"one year left out, its pairs of years dropped",2008,0.10094,0.30768
+GPCC V2025,"one year left out, its pairs of years dropped",2009,0.25287,0.12159
+GPCC V2025,"one year left out, its pairs of years dropped",2010,0.16126,0.21824
+GPCC V2025,"one year left out, its pairs of years dropped",2011,0.02992,0.43428
+GPCC V2025,"one year left out, its pairs of years dropped",2012,0.04090,0.36568
+GPCC V2025,"one year left out, its pairs of years dropped",2013,-0.06260,0.53727
+GPCC V2025,"one year left out, its pairs of years dropped",2014,-0.00841,0.50582
+GPCC V2025,"one year left out, its pairs of years dropped",2015,0.03656,0.43353
+GPCC V2025,"one year left out, its pairs of years dropped",2016,-0.04452,0.59702
+GPCC V2025,"one year left out, its pairs of years dropped",2017,0.02964,0.44618
+GPCC V2025,"one year left out, its pairs of years dropped",2018,0.02265,0.44528
+GPCC V2025,"one year left out, its pairs of years dropped",2019,0.05801,0.28164
+GPCC V2025,"one year left out, its pairs of years dropped",2020,0.01222,0.42993
+CRU TS 4.10,one basin left out,06HB002,0.19992,0.17189
+CRU TS 4.10,one basin left out,06KC003,0.16032,0.22639
+CRU TS 4.10,one basin left out,06LA001,0.19685,0.17559
+CRU TS 4.10,one basin left out,06MA006,0.19575,0.16244
+CRU TS 4.10,one basin left out,07LE002,0.13606,0.26484
+CRU TS 4.10,one basin left out,07RD001,0.10773,0.28754
+CRU TS 4.10,one basin left out,07SB010,0.20058,0.16824
+CRU TS 4.10,one basin left out,07TA001,0.17182,0.20859
+CRU TS 4.10,one basin left out,08AA008,0.17445,0.21249
+CRU TS 4.10,one basin left out,10JA002,0.22005,0.13069
+CRU TS 4.10,one basin left out,10JC003,0.18322,0.18579
+CRU TS 4.10,one basin left out,10PB001,0.22550,0.12584
+CRU TS 4.10,one basin left out,10PC005,0.21115,0.14564
+CRU TS 4.10,one basin left out,10RA001,0.18432,0.17794
+CRU TS 4.10,one year left out,1993,0.35054,0.05260
+CRU TS 4.10,one year left out,1994,0.19390,0.16444
+CRU TS 4.10,one year left out,1995,0.17708,0.18384
+CRU TS 4.10,one year left out,1996,0.19697,0.17309
+CRU TS 4.10,one year left out,1997,0.17180,0.19519
+CRU TS 4.10,one year left out,1998,0.18393,0.17639
+CRU TS 4.10,one year left out,1999,0.18247,0.18664
+CRU TS 4.10,one year left out,2000,0.18943,0.16939
+CRU TS 4.10,one year left out,2001,0.19863,0.17159
+CRU TS 4.10,one year left out,2002,0.12634,0.26869
+CRU TS 4.10,one year left out,2003,0.20415,0.15364
+CRU TS 4.10,one year left out,2004,0.13023,0.26194
+CRU TS 4.10,one year left out,2005,-0.12559,0.69442
+CRU TS 4.10,one year left out,2006,0.04890,0.40718
+CRU TS 4.10,one year left out,2007,0.14273,0.25039
+CRU TS 4.10,one year left out,2008,0.14607,0.23544
+CRU TS 4.10,one year left out,2009,0.17547,0.19999
+CRU TS 4.10,one year left out,2010,0.15261,0.23019
+CRU TS 4.10,one year left out,2011,0.18440,0.18589
+CRU TS 4.10,one year left out,2012,0.37333,0.03025
+CRU TS 4.10,one year left out,2013,0.56243,0.00310
+CRU TS 4.10,one year left out,2014,0.36082,0.03790
+CRU TS 4.10,one year left out,2015,0.18760,0.18204
+CRU TS 4.10,one year left out,2016,0.18471,0.18394
+CRU TS 4.10,one year left out,2017,0.19475,0.17249
+CRU TS 4.10,one year left out,2018,0.21525,0.14644
+CRU TS 4.10,one year left out,2019,0.20722,0.15564
+CRU TS 4.10,one year left out,2020,0.21621,0.14159
+CRU TS 4.10,"one year left out, its pairs of years dropped",2002,0.18651,0.21204
+CRU TS 4.10,"one year left out, its pairs of years dropped",2003,0.41066,0.05450
+CRU TS 4.10,"one year left out, its pairs of years dropped",2004,0.12428,0.30418
+CRU TS 4.10,"one year left out, its pairs of years dropped",2005,-0.11630,0.69932
+CRU TS 4.10,"one year left out, its pairs of years dropped",2006,0.18473,0.22759
+CRU TS 4.10,"one year left out, its pairs of years dropped",2007,0.15560,0.26134
+CRU TS 4.10,"one year left out, its pairs of years dropped",2008,0.19680,0.20189
+CRU TS 4.10,"one year left out, its pairs of years dropped",2009,0.30225,0.12014
+CRU TS 4.10,"one year left out, its pairs of years dropped",2010,0.21331,0.17629
+CRU TS 4.10,"one year left out, its pairs of years dropped",2011,0.18341,0.18534
+CRU TS 4.10,"one year left out, its pairs of years dropped",2012,0.30328,0.06470
+CRU TS 4.10,"one year left out, its pairs of years dropped",2013,0.44069,0.01420
+CRU TS 4.10,"one year left out, its pairs of years dropped",2014,0.19936,0.18579
+CRU TS 4.10,"one year left out, its pairs of years dropped",2015,0.10557,0.30998
+CRU TS 4.10,"one year left out, its pairs of years dropped",2016,0.11109,0.30153
+CRU TS 4.10,"one year left out, its pairs of years dropped",2017,0.17072,0.21959
+CRU TS 4.10,"one year left out, its pairs of years dropped",2018,0.20257,0.18679
+CRU TS 4.10,"one year left out, its pairs of years dropped",2019,0.10624,0.25239
+CRU TS 4.10,"one year left out, its pairs of years dropped",2020,0.16204,0.19659

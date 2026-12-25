@@ -1,0 +1,7 @@
+source,cause,best_factor_found,median_best_factor_if_it_had_doubled,share_as_low_as_found,mean_correlation_with_factor_1,draws
+ERA5,outlet carries less,1.05076,1.72395,0.00000,0.67465,200
+ERA5,storage grows,1.05076,1.76770,0.00000,0.67336,200
+MERRA-2 not corrected,outlet carries less,0.95170,1.41421,0.04500,0.68066,200
+MERRA-2 not corrected,storage grows,0.86197,1.41421,0.02500,0.68461,200
+MERRA-2 corrected,outlet carries less,0.90572,1.48599,0.00500,0.67673,200
+MERRA-2 corrected,storage grows,0.86197,1.48599,0.01000,0.68062,200

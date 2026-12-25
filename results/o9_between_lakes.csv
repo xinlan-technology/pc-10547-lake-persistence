@@ -1,0 +1,21 @@
+first_year,last_year,group,lakes,input,shortest_release_time,longest_release_time,correlation_of_expected_memory_and_yearly_autocorrelation,expected_correlation,expected_5,expected_95,share_of_simulations_with_a_correlation_as_low,yearly_autocorrelation_per_doubling_of_the_release_time,low,high,expected_per_doubling
+1979,2023,permafrost,12,one number per month,2.92226,67.69680,0.66185,0.82867,0.64159,0.92964,0.06473,0.08471,-0.02071,0.13513,0.17131
+1979,2023,permafrost,12,"one number per year, May to September",2.92226,67.69680,0.66185,0.85229,0.71074,0.93499,0.01875,0.08471,-0.02071,0.13513,0.18689
+1979,2023,"permafrost, without Great Bear Lake",11,one number per month,2.92226,14.59589,0.21402,0.72089,0.39561,0.89461,0.01200,0.02427,-0.03762,0.14383,0.19400
+1979,2023,"permafrost, without Great Bear Lake",11,"one number per year, May to September",2.92226,14.59589,0.21402,0.78264,0.51882,0.91535,0.00125,0.02427,-0.03762,0.14383,0.22375
+1979,2023,all natural outlets,28,one number per month,2.92226,109.62429,0.16494,0.85304,0.76048,0.91586,0.00025,0.01854,-0.02292,0.07531,0.16029
+1979,2023,all natural outlets,28,"one number per year, May to September",2.92226,109.62429,0.16494,0.87527,0.80110,0.92591,0.00025,0.01854,-0.02292,0.07531,0.17153
+1979,2023,"all natural outlets, without Great Bear Lake",27,one number per month,2.92226,109.62429,-0.03331,0.84127,0.73600,0.90615,0.00025,-0.00419,-0.03012,0.03167,0.16040
+1979,2023,"all natural outlets, without Great Bear Lake",27,"one number per year, May to September",2.92226,109.62429,-0.03331,0.86394,0.78413,0.91937,0.00025,-0.00419,-0.03012,0.03167,0.17272
+1979,2023,lakes of the winter test,10,one number per month,4.62636,67.69680,0.76048,0.84383,0.63635,0.94118,0.20345,0.10125,-0.01968,0.12639,0.17536
+1979,2023,lakes of the winter test,10,"one number per year, May to September",4.62636,67.69680,0.76048,0.86118,0.69495,0.94660,0.13097,0.10125,-0.01968,0.12639,0.18523
+1993,2020,permafrost,12,one number per month,2.92226,67.69680,0.55984,0.74606,0.44339,0.89495,0.13447,0.09887,-0.04945,0.17812,0.15757
+1993,2020,permafrost,12,"one number per year, May to September",2.92226,67.69680,0.55984,0.78752,0.54780,0.91061,0.05874,0.09887,-0.04945,0.17812,0.17475
+1993,2020,"permafrost, without Great Bear Lake",11,one number per month,2.92226,14.59589,0.18431,0.64946,0.22069,0.86551,0.03974,0.03367,-0.09448,0.20960,0.18593
+1993,2020,"permafrost, without Great Bear Lake",11,"one number per year, May to September",2.92226,14.59589,0.18431,0.70417,0.35333,0.88635,0.01375,0.03367,-0.09448,0.20960,0.21267
+1993,2020,all natural outlets,24,one number per month,2.92226,109.62429,0.30726,0.79493,0.63095,0.89311,0.00025,0.03850,-0.01153,0.10108,0.15091
+1993,2020,all natural outlets,24,"one number per year, May to September",2.92226,109.62429,0.30726,0.82968,0.70435,0.90966,0.00025,0.03850,-0.01153,0.10108,0.16452
+1993,2020,"all natural outlets, without Great Bear Lake",23,one number per month,2.92226,109.62429,0.15512,0.78792,0.59370,0.88890,0.00025,0.01776,-0.02298,0.06816,0.15167
+1993,2020,"all natural outlets, without Great Bear Lake",23,"one number per year, May to September",2.92226,109.62429,0.15512,0.82303,0.68310,0.90627,0.00025,0.01776,-0.02298,0.06816,0.16630
+1993,2020,lakes of the winter test,11,one number per month,4.62636,67.69680,0.62464,0.73067,0.37092,0.89070,0.26643,0.13251,-0.06891,0.21322,0.15847
+1993,2020,lakes of the winter test,11,"one number per year, May to September",4.62636,67.69680,0.62464,0.76514,0.48731,0.90214,0.15821,0.13251,-0.06891,0.21322,0.17314

@@ -1,0 +1,23 @@
+id,name,glws_type,years,months_with_level_and_area,different_areas,misfit_of_a_straight_line_relative_to_the_spread
+10,Great Slave,ConstantArea,2002 to 2010,18,18,0.96079
+10,Great Slave,ConstantArea,2012 to 2020,18,18,0.92354
+61,Amadjuak,ConstantArea,2002 to 2010,8,8,0.59481
+61,Amadjuak,ConstantArea,2012 to 2020,8,8,0.67775
+66,Khovsgol,ConstantArea,2002 to 2010,34,34,0.98400
+66,Khovsgol,ConstantArea,2012 to 2020,31,29,0.91619
+93,Nueltin,ConstantArea,2002 to 2010,21,21,0.84428
+93,Nueltin,ConstantArea,2012 to 2020,26,26,0.43261
+112,Martre,ConstantArea,2002 to 2010,15,15,0.92037
+112,Martre,ConstantArea,2012 to 2020,18,18,0.94260
+115,Baker,ConstantArea,2002 to 2010,16,16,0.94756
+115,Baker,ConstantArea,2012 to 2020,18,18,0.76291
+128,Yathkyed,Poly,2002 to 2010,15,15,0.61738
+128,Yathkyed,Poly,2012 to 2020,18,18,0.00005
+318,Kaminuriak,ConstantArea,2002 to 2010,5,5,
+318,Kaminuriak,ConstantArea,2012 to 2020,9,9,0.82725
+771,Ford,Poly,2002 to 2010,25,25,0.47315
+771,Ford,Poly,2012 to 2020,26,26,0.00004
+4878,Schultz,Poly,2002 to 2010,7,7,
+4878,Schultz,Poly,2012 to 2020,9,9,0.41953
+9910003,Aylmer,ConstantArea,2002 to 2010,14,14,0.93906
+9910003,Aylmer,ConstantArea,2012 to 2020,15,15,0.79990

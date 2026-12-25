@@ -1,0 +1,315 @@
+{
+ "t0": {
+  "matched_window": 9,
+  "rmse_by_window": {
+   "6": 0.086,
+   "7": 0.058,
+   "8": 0.035,
+   "9": 0.035,
+   "10": 0.044,
+   "11": 0.053,
+   "12": 0.063,
+   "13": 0.073,
+   "14": 0.083,
+   "15": 0.09
+  },
+  "rise_by_window": {
+   "6": 0.203,
+   "7": 0.202,
+   "8": 0.196,
+   "9": 0.161,
+   "10": 0.123,
+   "11": 0.098,
+   "12": 0.083,
+   "13": 0.103,
+   "14": 0.086,
+   "15": 0.067
+  },
+  "published_rise": 0.225,
+  "published_curve_tau_and_p": {
+   "all_97": [
+    0.855,
+    5e-05
+   ],
+   "arctic_continuous_58": [
+    0.745,
+    0.00076
+   ],
+   "arctic_discontinuous_11": [
+    0.697,
+    0.003
+   ]
+  }
+ },
+ "t1_origin": [
+  {
+   "group": "all natural lakes",
+   "lakes": 1012,
+   "level_is_straight_line_of_area": 893,
+   "altimeter_level": 136,
+   "used": 723,
+   "used_straight_line": 618,
+   "used_altimeter": 121
+  },
+  {
+   "group": "permafrost continuous",
+   "lakes": 210,
+   "level_is_straight_line_of_area": 199,
+   "altimeter_level": 11,
+   "used": 119,
+   "used_straight_line": 109,
+   "used_altimeter": 10
+  },
+  {
+   "group": "permafrost discontinuous",
+   "lakes": 32,
+   "level_is_straight_line_of_area": 31,
+   "altimeter_level": 1,
+   "used": 25,
+   "used_straight_line": 24,
+   "used_altimeter": 1
+  },
+  {
+   "group": "permafrost all",
+   "lakes": 242,
+   "level_is_straight_line_of_area": 230,
+   "altimeter_level": 12,
+   "used": 144,
+   "used_straight_line": 133,
+   "used_altimeter": 11
+  },
+  {
+   "group": "permafrost N America",
+   "lakes": 208,
+   "level_is_straight_line_of_area": 197,
+   "altimeter_level": 11,
+   "used": 136,
+   "used_straight_line": 126,
+   "used_altimeter": 10
+  },
+  {
+   "group": "control N America 45N+",
+   "lakes": 81,
+   "level_is_straight_line_of_area": 77,
+   "altimeter_level": 4,
+   "used": 63,
+   "used_straight_line": 59,
+   "used_altimeter": 4
+  },
+  {
+   "group": "control Eurasia 45N+",
+   "lakes": 115,
+   "level_is_straight_line_of_area": 105,
+   "altimeter_level": 10,
+   "used": 91,
+   "used_straight_line": 84,
+   "used_altimeter": 7
+  },
+  {
+   "group": "control 25N to 45N",
+   "lakes": 117,
+   "level_is_straight_line_of_area": 94,
+   "altimeter_level": 29,
+   "used": 109,
+   "used_straight_line": 86,
+   "used_altimeter": 29
+  },
+  {
+   "group": "control south of 25N",
+   "lakes": 175,
+   "level_is_straight_line_of_area": 141,
+   "altimeter_level": 45,
+   "used": 119,
+   "used_straight_line": 93,
+   "used_altimeter": 36
+  }
+ ],
+ "t1_permafrost_lakes_in_canada": {
+  "lakes": 144,
+  "between_141_and_52_degrees_west": 136
+ },
+ "t1_sampling_permafrost": {
+  "median_months_per_year": 2.0,
+  "share_of_years_with_one_month": 0.23,
+  "share_july_to_september": 0.77,
+  "mean_months_per_year_by_sensor_era": {
+   "1993-1998 Landsat 5": 2.41,
+   "1999-2002 Landsat 5 and 7": 2.63,
+   "2003-2011 Landsat 5 and 7 with stripes": 2.76,
+   "2012 Landsat 7 only": 2.57,
+   "2013-2020 Landsat 7 and 8": 2.74
+  },
+  "r_of_gained_months_with_rise": 0.02,
+  "rise_of_half_with_most_and_least_gain": [
+   0.172,
+   0.168
+  ]
+ },
+ "t1_pairs altimeter": {
+  "lakes": 7,
+  "r_yearly_median": 0.95,
+  "r_yearly_quartiles": [
+   0.93,
+   0.97
+  ],
+  "lakes_with_r_below_half": 1,
+  "sd_ratio_median": 1.14
+ },
+ "t1_pairs Landsat area": {
+  "lakes": 38,
+  "r_yearly_median": 0.52,
+  "r_yearly_quartiles": [
+   0.18,
+   0.78
+  ],
+  "lakes_with_r_below_half": 19,
+  "sd_ratio_median": 1.81
+ },
+ "t1_pairs Landsat area, continuous or discontinuous permafrost": {
+  "lakes": 5,
+  "r_yearly_median": 0.21,
+  "r_yearly_quartiles": [
+   0.13,
+   0.43
+  ],
+  "lakes_with_r_below_half": 4,
+  "sd_ratio_median": 1.64
+ },
+ "t2_published": {
+  "arctic_continuous_58": {
+   "tau_in_text": {
+    "value": 0.636,
+    "p_constant_persistence": 0.0502
+   },
+   "tau_of_curve": {
+    "value": 0.745,
+    "p_constant_persistence": 0.0187
+   },
+   "rise": {
+    "value": 0.225,
+    "p_constant_persistence": 0.0085
+   },
+   "rise_2019": {
+    "value": 0.11,
+    "p_constant_persistence": 0.1137
+   },
+   "rise_low": {
+    "value": 0.232,
+    "p_constant_persistence": 0.0255
+   },
+   "rise_in_random_subsets_of_my_lakes_5_50_95": [
+    0.085,
+    0.161,
+    0.234
+   ]
+  },
+  "arctic_discontinuous_11": {
+   "tau_in_text": {
+    "value": 0.527,
+    "p_constant_persistence": 0.1717
+   },
+   "tau_of_curve": {
+    "value": 0.691,
+    "p_constant_persistence": 0.0657
+   },
+   "rise": {
+    "value": 0.12,
+    "p_constant_persistence": 0.2292
+   },
+   "rise_2019": {
+    "value": 0.115,
+    "p_constant_persistence": 0.2449
+   },
+   "rise_low": {
+    "value": 0.195,
+    "p_constant_persistence": 0.3192
+   },
+   "rise_in_random_subsets_of_my_lakes_5_50_95": [
+    -0.0,
+    0.217,
+    0.434
+   ]
+  }
+ },
+ "t2_single_lakes": {
+  "published": {
+   "lakes": 58,
+   "up": 20,
+   "down": 8
+  },
+  "expected_up": 10.9,
+  "expected_down": 10.8,
+  "expected_share_called_significant": 0.372,
+  "p_at_least_28_significant": 0.06496751624187906,
+  "p_net_excess_at_least_12": 0.030484757621189407
+ },
+ "t2_sampled_lakes, AR(1), observed months, constant noise": {
+  "monthly_ar": 0.869,
+  "signal_share": 0.479,
+  "lagged_correlation": {
+   "1": 0.416,
+   "2": 0.362,
+   "12": 0.051,
+   "24": -0.002
+  },
+  "correlation_near": 0.35,
+  "length_km": 300,
+  "correlation_far": 0.04,
+  "noise_sd_by_sensor_era": {
+   "1993-1998 Landsat 5": 1.08,
+   "1999-2002 Landsat 5 and 7": 1.02,
+   "2003-2011 Landsat 5 and 7 with stripes": 1.0,
+   "2012 Landsat 7 only": 0.9,
+   "2013-2020 Landsat 7 and 8": 0.94
+  },
+  "mean_ac1_simulated": 0.05,
+  "mean_ac1_observed": 0.096
+ },
+ "t2_sampled_lakes, AR(1), observed months, noise by sensor era": {
+  "monthly_ar": 0.869,
+  "signal_share": 0.479,
+  "lagged_correlation": {
+   "1": 0.416,
+   "2": 0.362,
+   "12": 0.051,
+   "24": -0.002
+  },
+  "correlation_near": 0.35,
+  "length_km": 300,
+  "correlation_far": 0.04,
+  "noise_sd_by_sensor_era": {
+   "1993-1998 Landsat 5": 1.08,
+   "1999-2002 Landsat 5 and 7": 1.02,
+   "2003-2011 Landsat 5 and 7 with stripes": 1.0,
+   "2012 Landsat 7 only": 0.9,
+   "2013-2020 Landsat 7 and 8": 0.94
+  },
+  "mean_ac1_simulated": 0.049,
+  "mean_ac1_observed": 0.096
+ },
+ "t4_shared": {
+  "ac1_of_group_mean_2010": -0.06,
+  "ac1_of_group_mean_2020": 0.64,
+  "variance_share_of_group_mean": 0.112,
+  "r_of_mean_series": 0.37,
+  "mean_slope": 0.43
+ },
+ "t5_same_lakes, Landsat area": {
+  "lakes": 25,
+  "mean_rise_satellite": -0.18,
+  "mean_rise_gauge": -0.031,
+  "r_of_rises": 0.14,
+  "lakes_with_same_sign": 13,
+  "mean_ac1_satellite": 0.222,
+  "mean_ac1_gauge": 0.209
+ },
+ "t5_same_lakes, altimeter": {
+  "lakes": 7,
+  "mean_rise_satellite": 0.07,
+  "mean_rise_gauge": 0.082,
+  "r_of_rises": 0.98,
+  "lakes_with_same_sign": 6,
+  "mean_ac1_satellite": 0.329,
+  "mean_ac1_gauge": 0.258
+ }
+}

@@ -1,0 +1,5 @@
+source,kind,cause,measure,value_is,best_factor,low,high,at_the_end_of_the_range,value_at_best,value_at_factor_1,value_at_factor_2,share_of_draws_with_factor_below_1,share_of_draws_with_factor_2_or_more,lakes_with_positive_scale
+JRA-3Q,reanalysis,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.74300,0.50000,1.21901,no,0.47094,0.48895,0.61742,0.77850,0.00050,14
+JRA-3Q,reanalysis,outlet carries less,shape only,mean correlation in 2011 to 2020,1.64067,0.50000,4.41636,no,0.77185,0.76324,0.77001,0.17025,0.32625,14
+JRA-3Q,reanalysis,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.74300,0.50000,1.21901,no,0.47031,0.48895,0.61657,0.79375,0.00075,14
+JRA-3Q,reanalysis,storage grows,shape only,mean correlation in 2011 to 2020,1.34590,0.50000,3.12284,no,0.76808,0.76324,0.75989,0.20775,0.19075,14

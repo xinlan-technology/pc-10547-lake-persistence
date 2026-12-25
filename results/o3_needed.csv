@@ -1,0 +1,77 @@
+input,cause,factor_needed_for_all_lakes,spread_ratio_at_this_factor,factor_needed_for_the_lakes_with_a_release_time,factor_needed_for_half_the_rise_of_these_lakes,rise_at_a_factor_of_1_18_in_the_lakes_with_a_release_time,rise_at_a_factor_of_2,rise_at_a_factor_of_2_in_the_lakes_with_a_release_time,rise_at_a_factor_of_1_5_in_the_lakes_with_a_release_time,factor_between_the_winters_of_the_test_that_belongs_to_it
+one number per month,outlet carries less,13.19412,0.16508,7.02081,2.20086,0.03922,0.14535,0.14474,0.09158,
+one number per month,"outlet suddenly carries less, storage fills up first",2.83186,0.86604,2.38948,1.62571,0.05239,0.22773,0.23414,0.13427,
+one number per month,storage grows,5.41998,0.38297,3.81087,1.97716,0.03454,0.16252,0.16515,0.09146,
+one number per month,sudden change on 2010.5,2.45263,0.45193,1.98666,1.41453,0.07178,0.29899,0.32759,0.19110,
+one number per month,sudden change on 2011.0,2.87668,0.86691,2.45629,1.65570,0.04525,0.22115,0.22791,0.12786,
+one number per month,sudden change on 2011.5,2.61004,0.95379,2.24622,1.57771,0.05315,0.25747,0.26073,0.14123,
+one number per month,sudden change on 2012.0,2.33120,1.08290,2.03250,1.50100,0.05686,0.31357,0.31443,0.16186,
+one number per month,sudden change on 2012.5,2.05592,1.29431,1.82508,1.42983,0.05347,0.39406,0.38703,0.19023,
+one number per month,sudden change on 2013.0,,,,,0.01614,0.06223,0.04676,0.03493,
+one number per month,sudden change on 2013.5,,,,,0.01285,0.03923,0.02210,0.01699,
+"one number per year, May to September",outlet carries less,8.99538,0.17030,4.85080,1.93685,0.03957,0.16755,0.16966,0.10283,
+"one number per year, May to September","outlet suddenly carries less, storage fills up first",2.69334,0.79712,2.29331,1.59164,0.04939,0.24491,0.25159,0.13900,
+"one number per year, May to September",storage grows,4.86421,0.33879,3.43192,1.81381,0.04052,0.18448,0.18813,0.11182,
+"one number per year, May to September",sudden change on 2010.5,2.27813,0.43921,1.87630,1.38223,0.07590,0.33365,0.35813,0.20622,
+"one number per year, May to September",sudden change on 2011.0,2.71986,0.78340,2.32568,1.58749,0.05441,0.24434,0.24894,0.14092,
+"one number per year, May to September",sudden change on 2011.5,2.47964,0.88244,2.13777,1.52375,0.05950,0.28089,0.28555,0.15508,
+"one number per year, May to September",sudden change on 2012.0,2.25974,1.00158,1.98076,1.48793,0.05608,0.32952,0.32993,0.16596,
+"one number per year, May to September",sudden change on 2012.5,1.96922,1.21458,1.74740,1.37516,0.07145,0.42465,0.42038,0.21592,
+"one number per year, May to September",sudden change on 2013.0,,,,,0.01873,0.03625,0.02244,0.03024,
+"one number per year, May to September",sudden change on 2013.5,,,,,0.00308,0.00752,-0.01015,-0.00258,
+one number per month,"release time grows from 2008 to 2011, outlet carries less, storage fills up",,,,3.88476,0.02691,0.08848,0.09460,0.06751,
+one number per month,"release time grows from 2009 to 2012, outlet carries less, storage fills up",4.23279,0.65042,3.25771,1.88751,0.04575,0.16634,0.17621,0.10663,2.90872
+one number per month,"release time grows from 2010 to 2013, outlet carries less, storage fills up",2.50027,0.82782,2.11733,1.54534,0.06387,0.27706,0.29094,0.14734,2.12297
+one number per month,"release time grows from 2011 to 2014, outlet carries less, storage fills up",2.69442,0.91400,2.31119,1.61389,0.05833,0.25239,0.25110,0.13188,2.30956
+one number per month,"release time grows from 2012 to 2015, outlet carries less, storage fills up",3.30961,0.97870,2.78855,1.83213,0.03391,0.20061,0.19389,0.08992,2.61754
+one number per month,"release time grows from 2008 to 2013, outlet carries less, storage fills up",4.85869,0.69857,3.40947,1.97051,0.04254,0.16062,0.16584,0.09544,2.82676
+one number per month,"release time grows from 2009 to 2014, outlet carries less, storage fills up",3.17779,0.74546,2.56338,1.62511,0.05664,0.21296,0.22149,0.13933,2.44056
+one number per month,"release time grows from 2010 to 2015, outlet carries less, storage fills up",2.93925,0.79988,2.42771,1.66433,0.04938,0.23068,0.23585,0.12054,2.36393
+one number per month,"release time grows from 2011 to 2016, outlet carries less, storage fills up",3.65069,0.84210,3.07823,1.89142,0.03744,0.17916,0.17815,0.09600,2.80217
+one number per month,"release time grows from 2012 to 2017, outlet carries less, storage fills up",5.83847,0.89020,4.52200,2.22288,0.02983,0.14281,0.13953,0.08220,3.76386
+one number per month,"release time grows from 2011 to 2021, outlet carries less, storage fills up",,,,4.65741,0.01871,0.08399,0.08362,0.04719,
+one number per month,"release time grows from 2004 to 2014, outlet carries less, storage fills up",7.84663,0.72904,4.69697,2.45836,0.03393,0.11607,0.11726,0.07780,2.29646
+one number per month,"release time grows from 2006 to 2016, outlet carries less, storage fills up",8.34645,0.64586,4.70293,2.27605,0.03261,0.13555,0.13720,0.08338,2.96724
+one number per month,"release time grows from 2008 to 2018, outlet carries less, storage fills up",9.04793,0.55054,5.51281,2.33684,0.03005,0.13276,0.13331,0.06669,3.96051
+one number per month,"release time grows from 2008 to 2011, storage grows",9.93734,0.27125,6.50492,2.45261,0.03387,0.12488,0.12933,0.07394,3.60503
+one number per month,"release time grows from 2009 to 2012, storage grows",8.47126,0.29037,5.44246,2.18876,0.03804,0.14051,0.14438,0.08478,4.39088
+one number per month,"release time grows from 2010 to 2013, storage grows",6.69563,0.32580,4.16468,2.01244,0.03607,0.15687,0.16086,0.09764,4.10547
+one number per month,"release time grows from 2011 to 2014, storage grows",6.39767,0.34767,4.28415,1.96000,0.03538,0.16483,0.16754,0.09157,4.22259
+one number per month,"release time grows from 2012 to 2015, storage grows",7.60863,0.35569,4.75887,2.11489,0.03488,0.14766,0.15003,0.09059,4.42833
+one number per month,"release time grows from 2008 to 2013, storage grows",9.84804,0.26765,6.01821,2.31609,0.03555,0.13542,0.13570,0.08635,4.18234
+one number per month,"release time grows from 2009 to 2014, storage grows",9.03819,0.27563,5.18272,2.15073,0.03625,0.14497,0.14652,0.08699,4.52124
+one number per month,"release time grows from 2010 to 2015, storage grows",7.84079,0.30685,4.81596,2.07380,0.03910,0.15018,0.15400,0.09150,4.57627
+one number per month,"release time grows from 2011 to 2016, storage grows",8.02765,0.33171,4.94409,2.16831,0.03278,0.14364,0.14696,0.07769,4.48900
+one number per month,"release time grows from 2012 to 2017, storage grows",10.53287,0.33516,6.50711,2.53458,0.02899,0.11784,0.11924,0.07394,5.32042
+one number per month,"release time grows from 2011 to 2021, storage grows",13.93375,0.32231,8.08764,2.98946,0.02078,0.10023,0.10199,0.05545,5.15820
+one number per month,"release time grows from 2004 to 2014, storage grows",19.72853,0.25901,10.54301,2.95446,0.02980,0.10122,0.10441,0.06517,2.86025
+one number per month,"release time grows from 2006 to 2016, storage grows",14.97175,0.24772,8.28898,2.56645,0.02916,0.12233,0.12429,0.06910,3.91389
+one number per month,"release time grows from 2008 to 2018, storage grows",13.55752,0.25099,7.62360,2.52636,0.03109,0.12032,0.12309,0.06987,5.05679
+"one number per year, May to September","release time grows from 2008 to 2011, outlet carries less, storage fills up",,,,3.11972,0.03990,0.10715,0.11247,0.08154,
+"one number per year, May to September","release time grows from 2009 to 2012, outlet carries less, storage fills up",3.69076,0.60658,2.87893,1.71235,0.05540,0.18953,0.19970,0.13024,2.61819
+"one number per year, May to September","release time grows from 2010 to 2013, outlet carries less, storage fills up",2.36777,0.76767,2.04984,1.49318,0.06600,0.29923,0.30805,0.16407,2.04526
+"one number per year, May to September","release time grows from 2011 to 2014, outlet carries less, storage fills up",2.57636,0.84296,2.20718,1.57771,0.05454,0.27675,0.27459,0.13827,2.19994
+"one number per year, May to September","release time grows from 2012 to 2015, outlet carries less, storage fills up",3.00149,0.90881,2.57924,1.71223,0.05317,0.22277,0.21320,0.11877,2.44648
+"one number per year, May to September","release time grows from 2008 to 2013, outlet carries less, storage fills up",3.88950,0.64466,2.96696,1.77031,0.04253,0.19097,0.19547,0.11703,2.53369
+"one number per year, May to September","release time grows from 2009 to 2014, outlet carries less, storage fills up",2.91504,0.68823,2.39853,1.60411,0.05917,0.23838,0.24289,0.13766,2.29989
+"one number per year, May to September","release time grows from 2010 to 2015, outlet carries less, storage fills up",2.71723,0.74247,2.27880,1.61670,0.04924,0.25503,0.25952,0.12794,2.22066
+"one number per year, May to September","release time grows from 2011 to 2016, outlet carries less, storage fills up",3.32086,0.77201,2.75391,1.76912,0.04726,0.19750,0.19664,0.11589,2.54293
+"one number per year, May to September","release time grows from 2012 to 2017, outlet carries less, storage fills up",4.86113,0.83329,3.82481,2.07560,0.03906,0.15510,0.15263,0.09191,3.18065
+"one number per year, May to September","release time grows from 2011 to 2021, outlet carries less, storage fills up",,,17.44898,3.13594,0.01876,0.10791,0.10930,0.05226,10.65114
+"one number per year, May to September","release time grows from 2004 to 2014, outlet carries less, storage fills up",5.72009,0.68046,4.15920,2.15907,0.03869,0.14245,0.14358,0.08633,2.19863
+"one number per year, May to September","release time grows from 2006 to 2016, outlet carries less, storage fills up",5.56331,0.60086,3.89770,2.04128,0.03687,0.15649,0.15713,0.09223,2.65767
+"one number per year, May to September","release time grows from 2008 to 2018, outlet carries less, storage fills up",6.19662,0.52570,4.21915,2.10690,0.04095,0.14962,0.15088,0.08890,3.21499
+"one number per year, May to September","release time grows from 2008 to 2011, storage grows",8.30081,0.26547,5.29583,2.25092,0.02995,0.13973,0.13826,0.07682,3.25828
+"one number per year, May to September","release time grows from 2009 to 2012, storage grows",7.10965,0.27547,4.38277,2.04050,0.03678,0.15664,0.15801,0.08911,3.71415
+"one number per year, May to September","release time grows from 2010 to 2013, storage grows",5.70440,0.30742,3.61406,1.82878,0.04746,0.18167,0.18466,0.11249,3.57998
+"one number per year, May to September","release time grows from 2011 to 2014, storage grows",5.07932,0.33719,3.35155,1.80083,0.04937,0.18801,0.19049,0.11293,3.30236
+"one number per year, May to September","release time grows from 2012 to 2015, storage grows",5.65685,0.34373,3.78000,1.87946,0.04204,0.17525,0.17810,0.10455,3.49188
+"one number per year, May to September","release time grows from 2008 to 2013, storage grows",8.00900,0.26826,4.93337,2.00383,0.04415,0.16016,0.16186,0.10286,3.68847
+"one number per year, May to September","release time grows from 2009 to 2014, storage grows",6.88768,0.28090,4.23091,1.91846,0.04424,0.17073,0.17284,0.09937,3.78357
+"one number per year, May to September","release time grows from 2010 to 2015, storage grows",5.96532,0.30971,3.86922,1.90446,0.04132,0.17234,0.17530,0.09838,3.64792
+"one number per year, May to September","release time grows from 2011 to 2016, storage grows",6.16113,0.32218,3.85179,1.86994,0.04581,0.17836,0.17964,0.10507,3.47430
+"one number per year, May to September","release time grows from 2012 to 2017, storage grows",7.56203,0.33129,4.52342,2.01502,0.03666,0.15783,0.16081,0.09034,3.76505
+"one number per year, May to September","release time grows from 2011 to 2021, storage grows",10.21280,0.31106,6.01667,2.44475,0.03222,0.11968,0.12053,0.07333,3.84564
+"one number per year, May to September","release time grows from 2004 to 2014, storage grows",17.26385,0.26395,9.21486,2.71822,0.02923,0.12335,0.12486,0.07358,2.78068
+"one number per year, May to September","release time grows from 2006 to 2016, storage grows",11.61745,0.24730,6.81210,2.27918,0.04329,0.13717,0.13626,0.08627,3.58526
+"one number per year, May to September","release time grows from 2008 to 2018, storage grows",9.83709,0.25853,5.72535,2.09508,0.03699,0.15109,0.15317,0.08779,4.06596

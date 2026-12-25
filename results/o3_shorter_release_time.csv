@@ -1,0 +1,35 @@
+input,release_time_months,change,change_from,change_to,factor_needed_for_the_lakes_with_a_release_time,rise_at_a_factor_of_1_49,share_of_the_observed_rise_at_1_49,rise_at_a_factor_of_2
+one number per month,4.20000,sudden,2010.50000,2010.50000,3.28596,0.05990,0.18464,0.12823
+one number per month,4.20000,sudden,2011.00000,2011.00000,3.03251,0.06990,0.21547,0.13505
+one number per month,4.20000,sudden,2011.50000,2011.50000,2.72408,0.06097,0.18792,0.16137
+one number per month,4.20000,sudden,2012.00000,2012.00000,2.41539,0.06815,0.21008,0.18830
+one number per month,4.20000,sudden,2012.50000,2012.50000,1.99733,0.12594,0.38820,0.32532
+one number per month,4.20000,sudden,2013.00000,2013.00000,,0.05890,0.18155,0.10297
+one number per month,4.20000,sudden,2013.50000,2013.50000,,0.05045,0.15551,0.09888
+one number per month,4.20000,over 3 years,2008.00000,2011.00000,9.34259,0.03246,0.10005,0.05016
+one number per month,4.20000,over 3 years,2009.00000,2012.00000,4.48188,0.05149,0.15871,0.09633
+one number per month,4.20000,over 3 years,2010.00000,2013.00000,2.71492,0.06757,0.20830,0.17641
+one number per month,4.20000,over 3 years,2011.00000,2014.00000,2.50002,0.07895,0.24337,0.20142
+one number per month,4.20000,over 3 years,2012.00000,2015.00000,2.59692,0.07275,0.22425,0.18670
+one number per month,4.20000,over 5 years,2008.00000,2013.00000,3.99721,0.05788,0.17843,0.11581
+one number per month,4.20000,over 5 years,2009.00000,2014.00000,3.12971,0.05406,0.16665,0.15873
+one number per month,4.20000,over 5 years,2010.00000,2015.00000,2.77487,0.06733,0.20755,0.16488
+one number per month,4.20000,over 5 years,2011.00000,2016.00000,2.94212,0.05846,0.18019,0.15398
+one number per month,4.20000,over 5 years,2012.00000,2017.00000,3.35882,0.04947,0.15248,0.14146
+"one number per year, May to September",4.20000,sudden,2010.50000,2010.50000,2.90448,0.07580,0.23364,0.16513
+"one number per year, May to September",4.20000,sudden,2011.00000,2011.00000,2.75478,0.07249,0.22346,0.16311
+"one number per year, May to September",4.20000,sudden,2011.50000,2011.50000,2.47134,0.07396,0.22799,0.18872
+"one number per year, May to September",4.20000,sudden,2012.00000,2012.00000,2.22422,0.09009,0.27769,0.24265
+"one number per year, May to September",4.20000,sudden,2012.50000,2012.50000,1.90606,0.14039,0.43273,0.36037
+"one number per year, May to September",4.20000,sudden,2013.00000,2013.00000,,0.07601,0.23431,0.12565
+"one number per year, May to September",4.20000,sudden,2013.50000,2013.50000,,0.04024,0.12404,0.08760
+"one number per year, May to September",4.20000,over 3 years,2008.00000,2011.00000,7.37224,0.05539,0.17074,0.07873
+"one number per year, May to September",4.20000,over 3 years,2009.00000,2012.00000,3.71474,0.06098,0.18798,0.11704
+"one number per year, May to September",4.20000,over 3 years,2010.00000,2013.00000,2.45930,0.08210,0.25306,0.20514
+"one number per year, May to September",4.20000,over 3 years,2011.00000,2014.00000,2.30021,0.09673,0.29818,0.24084
+"one number per year, May to September",4.20000,over 3 years,2012.00000,2015.00000,2.36035,0.07513,0.23160,0.23004
+"one number per year, May to September",4.20000,over 5 years,2008.00000,2013.00000,3.19470,0.06786,0.20917,0.14707
+"one number per year, May to September",4.20000,over 5 years,2009.00000,2014.00000,2.68368,0.08082,0.24914,0.18214
+"one number per year, May to September",4.20000,over 5 years,2010.00000,2015.00000,2.51218,0.08507,0.26224,0.20351
+"one number per year, May to September",4.20000,over 5 years,2011.00000,2016.00000,2.63050,0.07559,0.23300,0.18819
+"one number per year, May to September",4.20000,over 5 years,2012.00000,2017.00000,2.94350,0.07000,0.21576,0.14992

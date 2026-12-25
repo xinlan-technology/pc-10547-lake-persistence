@@ -1,0 +1,101 @@
+group,winter,id,name,fall_of_ln_flow_per_month_2003_2010,fall_of_ln_flow_per_month_2013_2020,falls_by_more_than_the_limit_in_both_periods,falls_in_both_periods
+permafrost,December to April,06HB002,THLEWIAZA RIVER ABOVE OUTLET SEALHOLE LAKE,0.12482,0.13786,yes,yes
+permafrost,December to April,06LA001,KAZAN RIVER AT OUTLET OF ENNADAI LAKE,0.08446,0.07811,yes,yes
+permafrost,December to April,06MA006,THELON RIVER BELOW OUTLET OF SCHULTZ LAKE,0.07641,0.07246,yes,yes
+permafrost,December to April,07LE002,FOND DU LAC RIVER AT OUTLET OF BLACK LAKE,0.06352,0.07314,yes,yes
+permafrost,December to April,07RD001,LOCKHART RIVER AT OUTLET OF ARTILLERY LAKE,0.09862,0.10111,yes,yes
+permafrost,December to April,07SB010,CAMERON RIVER BELOW REID LAKE,0.09938,0.18371,yes,yes
+permafrost,December to April,08AA008,SEKULMUN RIVER AT OUTLET OF SEKULMUN LAKE,0.23024,0.09944,yes,yes
+permafrost,December to April,10JA002,CAMSELL RIVER AT OUTLET OF CLUT LAKE,0.08118,0.08644,yes,yes
+permafrost,December to April,10JC003,GREAT BEAR RIVER AT OUTLET OF GREAT BEAR LAKE,0.01479,0.00348,no,yes
+permafrost,December to April,10PB001,COPPERMINE RIVER AT OUTLET OF POINT LAKE,0.19290,0.26737,yes,yes
+permafrost,December to April,10PC005,FAIRY LAKE RIVER NEAR OUTLET OF NAPAKTULIK LAKE,0.08491,0.13442,yes,yes
+permafrost,December to March,06HB002,THLEWIAZA RIVER ABOVE OUTLET SEALHOLE LAKE,0.12723,0.13601,yes,yes
+permafrost,December to March,06LA001,KAZAN RIVER AT OUTLET OF ENNADAI LAKE,0.09207,0.07521,yes,yes
+permafrost,December to March,06MA006,THELON RIVER BELOW OUTLET OF SCHULTZ LAKE,0.10037,0.10465,yes,yes
+permafrost,December to March,07LE002,FOND DU LAC RIVER AT OUTLET OF BLACK LAKE,0.10142,0.10195,yes,yes
+permafrost,December to March,07RD001,LOCKHART RIVER AT OUTLET OF ARTILLERY LAKE,0.09782,0.10015,yes,yes
+permafrost,December to March,07SB010,CAMERON RIVER BELOW REID LAKE,0.11037,0.19312,yes,yes
+permafrost,December to March,07TA001,LA MARTRE RIVER BELOW OUTLET OF LAC LA MARTRE,0.02585,0.02854,yes,yes
+permafrost,December to March,08AA008,SEKULMUN RIVER AT OUTLET OF SEKULMUN LAKE,0.34740,0.50816,yes,yes
+permafrost,December to March,10JA002,CAMSELL RIVER AT OUTLET OF CLUT LAKE,0.07896,0.08348,yes,yes
+permafrost,December to March,10JC003,GREAT BEAR RIVER AT OUTLET OF GREAT BEAR LAKE,0.01818,0.00936,yes,yes
+permafrost,December to March,10PB001,COPPERMINE RIVER AT OUTLET OF POINT LAKE,0.21236,0.28015,yes,yes
+permafrost,December to March,10PC005,FAIRY LAKE RIVER NEAR OUTLET OF NAPAKTULIK LAKE,0.09928,0.13919,yes,yes
+permafrost,January to April,06HB002,THLEWIAZA RIVER ABOVE OUTLET SEALHOLE LAKE,0.12576,0.14076,yes,yes
+permafrost,January to April,06LA001,KAZAN RIVER AT OUTLET OF ENNADAI LAKE,0.07544,0.07646,yes,yes
+permafrost,January to April,06MA006,THELON RIVER BELOW OUTLET OF SCHULTZ LAKE,0.05753,0.04539,yes,yes
+permafrost,January to April,07LE002,FOND DU LAC RIVER AT OUTLET OF BLACK LAKE,0.04181,0.05344,yes,yes
+permafrost,January to April,07RD001,LOCKHART RIVER AT OUTLET OF ARTILLERY LAKE,0.10280,0.10238,yes,yes
+permafrost,January to April,07SB010,CAMERON RIVER BELOW REID LAKE,0.10205,0.18065,yes,yes
+permafrost,January to April,08AA008,SEKULMUN RIVER AT OUTLET OF SEKULMUN LAKE,0.06483,-0.19054,no,no
+permafrost,January to April,10JA002,CAMSELL RIVER AT OUTLET OF CLUT LAKE,0.08519,0.09036,yes,yes
+permafrost,January to April,10JC003,GREAT BEAR RIVER AT OUTLET OF GREAT BEAR LAKE,0.01074,-0.00580,no,no
+permafrost,January to April,10PB001,COPPERMINE RIVER AT OUTLET OF POINT LAKE,0.17981,0.25347,yes,yes
+permafrost,January to April,10PC005,FAIRY LAKE RIVER NEAR OUTLET OF NAPAKTULIK LAKE,0.06971,0.12909,yes,yes
+permafrost,December to February,06HB002,THLEWIAZA RIVER ABOVE OUTLET SEALHOLE LAKE,0.12531,0.12993,yes,yes
+permafrost,December to February,06LA001,KAZAN RIVER AT OUTLET OF ENNADAI LAKE,0.10351,0.07954,yes,yes
+permafrost,December to February,06MA006,THELON RIVER BELOW OUTLET OF SCHULTZ LAKE,0.11447,0.12572,yes,yes
+permafrost,December to February,07LE002,FOND DU LAC RIVER AT OUTLET OF BLACK LAKE,0.11192,0.11812,yes,yes
+permafrost,December to February,07RD001,LOCKHART RIVER AT OUTLET OF ARTILLERY LAKE,0.09288,0.09708,yes,yes
+permafrost,December to February,07SB010,CAMERON RIVER BELOW REID LAKE,0.10523,0.18451,yes,yes
+permafrost,December to February,07TA001,LA MARTRE RIVER BELOW OUTLET OF LAC LA MARTRE,0.05900,0.04259,yes,yes
+permafrost,December to February,08AA008,SEKULMUN RIVER AT OUTLET OF SEKULMUN LAKE,0.61853,0.76638,yes,yes
+permafrost,December to February,10JA002,CAMSELL RIVER AT OUTLET OF CLUT LAKE,0.07378,0.07881,yes,yes
+permafrost,December to February,10JC003,GREAT BEAR RIVER AT OUTLET OF GREAT BEAR LAKE,0.02248,0.02176,yes,yes
+permafrost,December to February,10PB001,COPPERMINE RIVER AT OUTLET OF POINT LAKE,0.22718,0.28999,yes,yes
+permafrost,December to February,10PC005,FAIRY LAKE RIVER NEAR OUTLET OF NAPAKTULIK LAKE,0.11757,0.14914,yes,yes
+little or no permafrost,December to April,03NF001,UGJOKTOK RIVER BELOW HARP LAKE,0.23445,0.34228,yes,yes
+little or no permafrost,December to April,05QE008,CEDAR RIVER BELOW WABASKANG LAKE,0.01547,0.04005,yes,yes
+little or no permafrost,December to April,05QE012,LONG-LEGGED RIVER BELOW LONG-LEGGED LAKE,-0.00910,0.05593,no,no
+little or no permafrost,December to April,06DA005,WHEELER RIVER BELOW RUSSELL LAKE,-0.00673,0.02419,no,no
+little or no permafrost,December to April,06DC001,WATHAMAN RIVER BELOW WATHAMAN LAKE,0.12792,0.15026,yes,yes
+little or no permafrost,December to April,07LB002,WATERFOUND RIVER BELOW THERIAU LAKE,0.02474,0.03053,yes,yes
+little or no permafrost,December to April,07MB001,MACFARLANE RIVER AT OUTLET OF DAVY LAKE,0.00909,0.01843,yes,yes
+little or no permafrost,December to April,08ED001,NANIKA RIVER AT OUTLET OF KIDPRICE LAKE,0.11755,0.06745,yes,yes
+little or no permafrost,December to April,08FA002,WANNOCK RIVER AT OUTLET OF OWIKENO LAKE,0.05714,0.02475,yes,yes
+little or no permafrost,December to April,08MA002,CHILKO RIVER AT OUTLET OF CHILKO LAKE,0.20647,0.18913,yes,yes
+little or no permafrost,December to April,08MA003,TASEKO RIVER AT OUTLET OF TASEKO LAKES,0.10211,0.07282,yes,yes
+little or no permafrost,December to April,09AA013,TUTSHI RIVER AT OUTLET OF TUTSHI LAKE,0.18180,0.15804,yes,yes
+little or no permafrost,December to March,03NF001,UGJOKTOK RIVER BELOW HARP LAKE,0.31797,0.36422,yes,yes
+little or no permafrost,December to March,05QE008,CEDAR RIVER BELOW WABASKANG LAKE,0.08862,0.06259,yes,yes
+little or no permafrost,December to March,05QE009,STURGEON RIVER AT OUTLET OF SALVESEN LAKE,0.11309,0.11009,yes,yes
+little or no permafrost,December to March,05QE012,LONG-LEGGED RIVER BELOW LONG-LEGGED LAKE,0.10129,0.10007,yes,yes
+little or no permafrost,December to March,06AF001,COLD RIVER AT OUTLET OF COLD LAKE,0.01323,-0.02908,no,no
+little or no permafrost,December to March,06BA002,DILLON RIVER BELOW DILLON LAKE,0.38984,0.27591,yes,yes
+little or no permafrost,December to March,06DA005,WHEELER RIVER BELOW RUSSELL LAKE,0.05994,0.06160,yes,yes
+little or no permafrost,December to March,06DC001,WATHAMAN RIVER BELOW WATHAMAN LAKE,0.19727,0.18106,yes,yes
+little or no permafrost,December to March,07EE010,PACK RIVER AT OUTLET OF MCLEOD LAKE,0.02282,0.02841,yes,yes
+little or no permafrost,December to March,07LB002,WATERFOUND RIVER BELOW THERIAU LAKE,0.03320,0.03542,yes,yes
+little or no permafrost,December to March,07MB001,MACFARLANE RIVER AT OUTLET OF DAVY LAKE,0.07565,0.06637,yes,yes
+little or no permafrost,December to March,08EC013,BABINE RIVER AT OUTLET OF NILKITKWA LAKE,0.06945,0.05842,yes,yes
+little or no permafrost,December to March,08ED001,NANIKA RIVER AT OUTLET OF KIDPRICE LAKE,0.25422,0.22244,yes,yes
+little or no permafrost,December to March,08FA002,WANNOCK RIVER AT OUTLET OF OWIKENO LAKE,0.16467,0.14306,yes,yes
+little or no permafrost,December to March,08MA002,CHILKO RIVER AT OUTLET OF CHILKO LAKE,0.25140,0.27417,yes,yes
+little or no permafrost,December to March,08MA003,TASEKO RIVER AT OUTLET OF TASEKO LAKES,0.18745,0.18881,yes,yes
+little or no permafrost,December to March,09AA013,TUTSHI RIVER AT OUTLET OF TUTSHI LAKE,0.19670,0.19500,yes,yes
+little or no permafrost,January to April,03NF001,UGJOKTOK RIVER BELOW HARP LAKE,0.15460,0.33133,yes,yes
+little or no permafrost,January to April,05QE008,CEDAR RIVER BELOW WABASKANG LAKE,-0.02175,0.02342,no,no
+little or no permafrost,January to April,06DC001,WATHAMAN RIVER BELOW WATHAMAN LAKE,0.08457,0.12292,yes,yes
+little or no permafrost,January to April,07LB002,WATERFOUND RIVER BELOW THERIAU LAKE,0.01879,0.02686,yes,yes
+little or no permafrost,January to April,08ED001,NANIKA RIVER AT OUTLET OF KIDPRICE LAKE,0.03477,-0.02762,no,no
+little or no permafrost,January to April,08FA002,WANNOCK RIVER AT OUTLET OF OWIKENO LAKE,0.01358,-0.01031,no,no
+little or no permafrost,January to April,08MA002,CHILKO RIVER AT OUTLET OF CHILKO LAKE,0.17649,0.11166,yes,yes
+little or no permafrost,January to April,08MA003,TASEKO RIVER AT OUTLET OF TASEKO LAKES,0.05400,-0.00686,no,no
+little or no permafrost,January to April,09AA013,TUTSHI RIVER AT OUTLET OF TUTSHI LAKE,0.15845,0.12865,yes,yes
+little or no permafrost,December to February,03NF001,UGJOKTOK RIVER BELOW HARP LAKE,0.37633,0.36379,yes,yes
+little or no permafrost,December to February,05QE008,CEDAR RIVER BELOW WABASKANG LAKE,0.09183,0.06002,yes,yes
+little or no permafrost,December to February,05QE009,STURGEON RIVER AT OUTLET OF SALVESEN LAKE,0.12886,0.14104,yes,yes
+little or no permafrost,December to February,05QE012,LONG-LEGGED RIVER BELOW LONG-LEGGED LAKE,0.08324,0.08275,yes,yes
+little or no permafrost,December to February,06BA002,DILLON RIVER BELOW DILLON LAKE,0.47320,0.30048,yes,yes
+little or no permafrost,December to February,06DA005,WHEELER RIVER BELOW RUSSELL LAKE,0.07274,0.08335,yes,yes
+little or no permafrost,December to February,06DC001,WATHAMAN RIVER BELOW WATHAMAN LAKE,0.22059,0.19694,yes,yes
+little or no permafrost,December to February,07EE010,PACK RIVER AT OUTLET OF MCLEOD LAKE,0.07322,0.07630,yes,yes
+little or no permafrost,December to February,07LB002,WATERFOUND RIVER BELOW THERIAU LAKE,0.03561,0.03685,yes,yes
+little or no permafrost,December to February,07MB001,MACFARLANE RIVER AT OUTLET OF DAVY LAKE,0.10415,0.09319,yes,yes
+little or no permafrost,December to February,08EC013,BABINE RIVER AT OUTLET OF NILKITKWA LAKE,0.07862,0.07774,yes,yes
+little or no permafrost,December to February,08ED001,NANIKA RIVER AT OUTLET OF KIDPRICE LAKE,0.28164,0.21782,yes,yes
+little or no permafrost,December to February,08FA002,WANNOCK RIVER AT OUTLET OF OWIKENO LAKE,0.20843,0.07068,yes,yes
+little or no permafrost,December to February,08MA002,CHILKO RIVER AT OUTLET OF CHILKO LAKE,0.26772,0.34638,yes,yes
+little or no permafrost,December to February,08MA003,TASEKO RIVER AT OUTLET OF TASEKO LAKES,0.20004,0.22269,yes,yes
+little or no permafrost,December to February,09AA013,TUTSHI RIVER AT OUTLET OF TUTSHI LAKE,0.21111,0.21487,yes,yes

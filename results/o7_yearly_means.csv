@@ -1,0 +1,1037 @@
+source,cause,factor,year,mean_of_standardised_outflow,ac1_of_the_window_that_ends_here
+measured outflow,,1,1993,0.81418,
+measured outflow,,1,1994,-0.77854,
+measured outflow,,1,1995,-0.88154,
+measured outflow,,1,1996,-0.04225,
+measured outflow,,1,1997,0.10826,
+measured outflow,,1,1998,-0.81888,
+measured outflow,,1,1999,0.40677,
+measured outflow,,1,2000,0.38322,
+measured outflow,,1,2001,0.92438,0.14713
+measured outflow,,1,2002,0.38181,0.27344
+measured outflow,,1,2003,0.22832,0.25615
+measured outflow,,1,2004,-0.19819,0.09965
+measured outflow,,1,2005,0.71289,0.06337
+measured outflow,,1,2006,0.33641,-0.13668
+measured outflow,,1,2007,-0.20718,-0.12543
+measured outflow,,1,2008,-0.33873,-0.10373
+measured outflow,,1,2009,0.21382,-0.13185
+measured outflow,,1,2010,-0.25476,-0.13417
+measured outflow,,1,2011,-0.24288,-0.12710
+measured outflow,,1,2012,0.51249,-0.09463
+measured outflow,,1,2013,-0.63665,-0.09847
+measured outflow,,1,2014,-1.47735,0.08375
+measured outflow,,1,2015,-0.88718,0.11053
+measured outflow,,1,2016,0.14608,0.08857
+measured outflow,,1,2017,0.08185,0.16311
+measured outflow,,1,2018,-0.16984,0.19595
+measured outflow,,1,2019,0.29287,0.24391
+measured outflow,,1,2020,1.39064,0.27895
+GPCC V2022,outlet carries less,1,1993,0.23814,
+GPCC V2022,outlet carries less,1,1994,-0.69932,
+GPCC V2022,outlet carries less,1,1995,-0.54090,
+GPCC V2022,outlet carries less,1,1996,0.62464,
+GPCC V2022,outlet carries less,1,1997,-0.41394,
+GPCC V2022,outlet carries less,1,1998,0.16964,
+GPCC V2022,outlet carries less,1,1999,0.71112,
+GPCC V2022,outlet carries less,1,2000,-0.46596,
+GPCC V2022,outlet carries less,1,2001,0.20162,-0.03775
+GPCC V2022,outlet carries less,1,2002,1.14116,0.08906
+GPCC V2022,outlet carries less,1,2003,0.01536,-0.03868
+GPCC V2022,outlet carries less,1,2004,-0.73453,0.01223
+GPCC V2022,outlet carries less,1,2005,0.45084,0.01523
+GPCC V2022,outlet carries less,1,2006,0.52906,-0.00822
+GPCC V2022,outlet carries less,1,2007,-0.66561,-0.05892
+GPCC V2022,outlet carries less,1,2008,-0.42454,0.05806
+GPCC V2022,outlet carries less,1,2009,0.40294,0.04642
+GPCC V2022,outlet carries less,1,2010,-0.28377,0.15161
+GPCC V2022,outlet carries less,1,2011,-0.33196,0.20863
+GPCC V2022,outlet carries less,1,2012,0.08769,0.21980
+GPCC V2022,outlet carries less,1,2013,-0.20853,0.27097
+GPCC V2022,outlet carries less,1,2014,-0.52537,0.20335
+GPCC V2022,outlet carries less,1,2015,-0.49512,0.27005
+GPCC V2022,outlet carries less,1,2016,0.25244,0.40694
+GPCC V2022,outlet carries less,1,2017,0.37904,0.50849
+GPCC V2022,outlet carries less,1,2018,0.45991,0.43274
+GPCC V2022,outlet carries less,1,2019,-0.20612,0.20332
+GPCC V2022,outlet carries less,1,2020,0.33207,0.25929
+GPCC V2022,outlet carries less,2,1993,0.24087,
+GPCC V2022,outlet carries less,2,1994,-0.73909,
+GPCC V2022,outlet carries less,2,1995,-0.59366,
+GPCC V2022,outlet carries less,2,1996,0.59764,
+GPCC V2022,outlet carries less,2,1997,-0.42552,
+GPCC V2022,outlet carries less,2,1998,0.17815,
+GPCC V2022,outlet carries less,2,1999,0.72271,
+GPCC V2022,outlet carries less,2,2000,-0.49171,
+GPCC V2022,outlet carries less,2,2001,0.21056,-0.03840
+GPCC V2022,outlet carries less,2,2002,1.18797,0.08574
+GPCC V2022,outlet carries less,2,2003,0.03679,-0.04053
+GPCC V2022,outlet carries less,2,2004,-0.79674,0.00998
+GPCC V2022,outlet carries less,2,2005,0.46991,0.01337
+GPCC V2022,outlet carries less,2,2006,0.55942,-0.00902
+GPCC V2022,outlet carries less,2,2007,-0.71179,-0.05783
+GPCC V2022,outlet carries less,2,2008,-0.45994,0.05900
+GPCC V2022,outlet carries less,2,2009,0.45765,0.04690
+GPCC V2022,outlet carries less,2,2010,-0.29331,0.15544
+GPCC V2022,outlet carries less,2,2011,-0.16888,0.18507
+GPCC V2022,outlet carries less,2,2012,0.06183,0.24390
+GPCC V2022,outlet carries less,2,2013,-0.10415,0.30109
+GPCC V2022,outlet carries less,2,2014,-0.33699,0.23675
+GPCC V2022,outlet carries less,2,2015,-0.38277,0.35180
+GPCC V2022,outlet carries less,2,2016,0.05789,0.49971
+GPCC V2022,outlet carries less,2,2017,0.23886,0.60322
+GPCC V2022,outlet carries less,2,2018,0.31420,0.62737
+GPCC V2022,outlet carries less,2,2019,-0.07175,0.37334
+GPCC V2022,outlet carries less,2,2020,0.24183,0.41575
+GPCC V2022,storage grows,1,1993,0.23814,
+GPCC V2022,storage grows,1,1994,-0.69932,
+GPCC V2022,storage grows,1,1995,-0.54090,
+GPCC V2022,storage grows,1,1996,0.62464,
+GPCC V2022,storage grows,1,1997,-0.41394,
+GPCC V2022,storage grows,1,1998,0.16964,
+GPCC V2022,storage grows,1,1999,0.71112,
+GPCC V2022,storage grows,1,2000,-0.46596,
+GPCC V2022,storage grows,1,2001,0.20162,-0.03775
+GPCC V2022,storage grows,1,2002,1.14116,0.08906
+GPCC V2022,storage grows,1,2003,0.01536,-0.03868
+GPCC V2022,storage grows,1,2004,-0.73453,0.01223
+GPCC V2022,storage grows,1,2005,0.45084,0.01523
+GPCC V2022,storage grows,1,2006,0.52906,-0.00822
+GPCC V2022,storage grows,1,2007,-0.66561,-0.05892
+GPCC V2022,storage grows,1,2008,-0.42454,0.05806
+GPCC V2022,storage grows,1,2009,0.40294,0.04642
+GPCC V2022,storage grows,1,2010,-0.28377,0.15161
+GPCC V2022,storage grows,1,2011,-0.33196,0.20863
+GPCC V2022,storage grows,1,2012,0.08769,0.21980
+GPCC V2022,storage grows,1,2013,-0.20853,0.27097
+GPCC V2022,storage grows,1,2014,-0.52537,0.20335
+GPCC V2022,storage grows,1,2015,-0.49512,0.27005
+GPCC V2022,storage grows,1,2016,0.25244,0.40694
+GPCC V2022,storage grows,1,2017,0.37904,0.50849
+GPCC V2022,storage grows,1,2018,0.45991,0.43274
+GPCC V2022,storage grows,1,2019,-0.20612,0.20332
+GPCC V2022,storage grows,1,2020,0.33207,0.25929
+GPCC V2022,storage grows,2,1993,0.23856,
+GPCC V2022,storage grows,2,1994,-0.73770,
+GPCC V2022,storage grows,2,1995,-0.59068,
+GPCC V2022,storage grows,2,1996,0.59975,
+GPCC V2022,storage grows,2,1997,-0.41986,
+GPCC V2022,storage grows,2,1998,0.17795,
+GPCC V2022,storage grows,2,1999,0.72167,
+GPCC V2022,storage grows,2,2000,-0.48173,
+GPCC V2022,storage grows,2,2001,0.21357,-0.03868
+GPCC V2022,storage grows,2,2002,1.17355,0.08655
+GPCC V2022,storage grows,2,2003,0.03812,-0.03886
+GPCC V2022,storage grows,2,2004,-0.78003,0.01276
+GPCC V2022,storage grows,2,2005,0.47039,0.01548
+GPCC V2022,storage grows,2,2006,0.55406,-0.00765
+GPCC V2022,storage grows,2,2007,-0.69983,-0.05701
+GPCC V2022,storage grows,2,2008,-0.44449,0.05818
+GPCC V2022,storage grows,2,2009,0.47337,0.04457
+GPCC V2022,storage grows,2,2010,-0.27317,0.15308
+GPCC V2022,storage grows,2,2011,-0.25875,0.21462
+GPCC V2022,storage grows,2,2012,0.01922,0.26855
+GPCC V2022,storage grows,2,2013,-0.12123,0.31395
+GPCC V2022,storage grows,2,2014,-0.33675,0.25018
+GPCC V2022,storage grows,2,2015,-0.37732,0.34372
+GPCC V2022,storage grows,2,2016,0.06334,0.51947
+GPCC V2022,storage grows,2,2017,0.24816,0.63201
+GPCC V2022,storage grows,2,2018,0.32681,0.66586
+GPCC V2022,storage grows,2,2019,-0.05415,0.41439
+GPCC V2022,storage grows,2,2020,0.25718,0.42447
+PREC/L,outlet carries less,1,1993,0.24216,
+PREC/L,outlet carries less,1,1994,-0.19485,
+PREC/L,outlet carries less,1,1995,-0.70573,
+PREC/L,outlet carries less,1,1996,-1.28091,
+PREC/L,outlet carries less,1,1997,-1.60077,
+PREC/L,outlet carries less,1,1998,-0.99775,
+PREC/L,outlet carries less,1,1999,0.15035,
+PREC/L,outlet carries less,1,2000,0.87786,
+PREC/L,outlet carries less,1,2001,1.17091,0.64775
+PREC/L,outlet carries less,1,2002,2.16494,0.69430
+PREC/L,outlet carries less,1,2003,0.93200,0.61070
+PREC/L,outlet carries less,1,2004,-0.21779,0.59764
+PREC/L,outlet carries less,1,2005,0.39653,0.52300
+PREC/L,outlet carries less,1,2006,0.05344,0.33148
+PREC/L,outlet carries less,1,2007,-0.11291,0.31536
+PREC/L,outlet carries less,1,2008,-0.11654,0.37309
+PREC/L,outlet carries less,1,2009,0.31412,0.28062
+PREC/L,outlet carries less,1,2010,0.12473,0.34983
+PREC/L,outlet carries less,1,2011,-0.05614,0.02906
+PREC/L,outlet carries less,1,2012,0.12013,0.20572
+PREC/L,outlet carries less,1,2013,-0.05771,0.29471
+PREC/L,outlet carries less,1,2014,-0.02614,0.23112
+PREC/L,outlet carries less,1,2015,-0.01274,0.33496
+PREC/L,outlet carries less,1,2016,0.30311,0.29928
+PREC/L,outlet carries less,1,2017,-0.18094,0.30171
+PREC/L,outlet carries less,1,2018,-0.20454,0.37452
+PREC/L,outlet carries less,1,2019,-0.74558,0.42389
+PREC/L,outlet carries less,1,2020,-0.33925,0.40625
+PREC/L,outlet carries less,2,1993,0.22313,
+PREC/L,outlet carries less,2,1994,-0.22224,
+PREC/L,outlet carries less,2,1995,-0.73740,
+PREC/L,outlet carries less,2,1996,-1.31503,
+PREC/L,outlet carries less,2,1997,-1.63887,
+PREC/L,outlet carries less,2,1998,-1.02900,
+PREC/L,outlet carries less,2,1999,0.14510,
+PREC/L,outlet carries less,2,2000,0.89695,
+PREC/L,outlet carries less,2,2001,1.20315,0.64521
+PREC/L,outlet carries less,2,2002,2.20850,0.69415
+PREC/L,outlet carries less,2,2003,0.95988,0.60972
+PREC/L,outlet carries less,2,2004,-0.19657,0.59886
+PREC/L,outlet carries less,2,2005,0.43248,0.52459
+PREC/L,outlet carries less,2,2006,0.09551,0.33262
+PREC/L,outlet carries less,2,2007,-0.06937,0.30975
+PREC/L,outlet carries less,2,2008,-0.06198,0.35819
+PREC/L,outlet carries less,2,2009,0.38619,0.27004
+PREC/L,outlet carries less,2,2010,0.20453,0.34276
+PREC/L,outlet carries less,2,2011,-0.09219,-0.01045
+PREC/L,outlet carries less,2,2012,0.03621,0.17296
+PREC/L,outlet carries less,2,2013,-0.07561,0.27970
+PREC/L,outlet carries less,2,2014,-0.07583,0.19946
+PREC/L,outlet carries less,2,2015,-0.10151,0.35721
+PREC/L,outlet carries less,2,2016,0.12055,0.30206
+PREC/L,outlet carries less,2,2017,-0.11316,0.42304
+PREC/L,outlet carries less,2,2018,-0.20748,0.46966
+PREC/L,outlet carries less,2,2019,-0.57551,0.57236
+PREC/L,outlet carries less,2,2020,-0.40043,0.57537
+PREC/L,storage grows,1,1993,0.24216,
+PREC/L,storage grows,1,1994,-0.19485,
+PREC/L,storage grows,1,1995,-0.70573,
+PREC/L,storage grows,1,1996,-1.28091,
+PREC/L,storage grows,1,1997,-1.60077,
+PREC/L,storage grows,1,1998,-0.99775,
+PREC/L,storage grows,1,1999,0.15035,
+PREC/L,storage grows,1,2000,0.87786,
+PREC/L,storage grows,1,2001,1.17091,0.64775
+PREC/L,storage grows,1,2002,2.16494,0.69430
+PREC/L,storage grows,1,2003,0.93200,0.61070
+PREC/L,storage grows,1,2004,-0.21779,0.59764
+PREC/L,storage grows,1,2005,0.39653,0.52300
+PREC/L,storage grows,1,2006,0.05344,0.33148
+PREC/L,storage grows,1,2007,-0.11291,0.31536
+PREC/L,storage grows,1,2008,-0.11654,0.37309
+PREC/L,storage grows,1,2009,0.31412,0.28062
+PREC/L,storage grows,1,2010,0.12473,0.34983
+PREC/L,storage grows,1,2011,-0.05614,0.02906
+PREC/L,storage grows,1,2012,0.12013,0.20572
+PREC/L,storage grows,1,2013,-0.05771,0.29471
+PREC/L,storage grows,1,2014,-0.02614,0.23112
+PREC/L,storage grows,1,2015,-0.01274,0.33496
+PREC/L,storage grows,1,2016,0.30311,0.29928
+PREC/L,storage grows,1,2017,-0.18094,0.30171
+PREC/L,storage grows,1,2018,-0.20454,0.37452
+PREC/L,storage grows,1,2019,-0.74558,0.42389
+PREC/L,storage grows,1,2020,-0.33925,0.40625
+PREC/L,storage grows,2,1993,0.22333,
+PREC/L,storage grows,2,1994,-0.22120,
+PREC/L,storage grows,2,1995,-0.73836,
+PREC/L,storage grows,2,1996,-1.31796,
+PREC/L,storage grows,2,1997,-1.64144,
+PREC/L,storage grows,2,1998,-1.03145,
+PREC/L,storage grows,2,1999,0.14242,
+PREC/L,storage grows,2,2000,0.89429,
+PREC/L,storage grows,2,2001,1.20145,0.64500
+PREC/L,storage grows,2,2002,2.20694,0.69400
+PREC/L,storage grows,2,2003,0.95783,0.60967
+PREC/L,storage grows,2,2004,-0.19949,0.59876
+PREC/L,storage grows,2,2005,0.42929,0.52442
+PREC/L,storage grows,2,2006,0.09092,0.33244
+PREC/L,storage grows,2,2007,-0.07516,0.31037
+PREC/L,storage grows,2,2008,-0.06816,0.35898
+PREC/L,storage grows,2,2009,0.38118,0.27105
+PREC/L,storage grows,2,2010,0.19767,0.34361
+PREC/L,storage grows,2,2011,-0.03189,-0.00466
+PREC/L,storage grows,2,2012,0.06433,0.18097
+PREC/L,storage grows,2,2013,-0.06423,0.28469
+PREC/L,storage grows,2,2014,-0.07327,0.21528
+PREC/L,storage grows,2,2015,-0.10403,0.38369
+PREC/L,storage grows,2,2016,0.11489,0.32349
+PREC/L,storage grows,2,2017,-0.12131,0.44013
+PREC/L,storage grows,2,2018,-0.21752,0.49939
+PREC/L,storage grows,2,2019,-0.58665,0.57264
+PREC/L,storage grows,2,2020,-0.41243,0.57913
+GPCP v2.3,outlet carries less,1,1993,0.38505,
+GPCP v2.3,outlet carries less,1,1994,-1.45240,
+GPCP v2.3,outlet carries less,1,1995,-1.14677,
+GPCP v2.3,outlet carries less,1,1996,-0.23993,
+GPCP v2.3,outlet carries less,1,1997,-0.56081,
+GPCP v2.3,outlet carries less,1,1998,0.16144,
+GPCP v2.3,outlet carries less,1,1999,1.08533,
+GPCP v2.3,outlet carries less,1,2000,0.39093,
+GPCP v2.3,outlet carries less,1,2001,0.66195,0.26835
+GPCP v2.3,outlet carries less,1,2002,0.54338,0.39185
+GPCP v2.3,outlet carries less,1,2003,-0.12396,0.23974
+GPCP v2.3,outlet carries less,1,2004,-0.84893,0.23993
+GPCP v2.3,outlet carries less,1,2005,0.88639,0.01125
+GPCP v2.3,outlet carries less,1,2006,0.26645,-0.14080
+GPCP v2.3,outlet carries less,1,2007,-0.24272,-0.06597
+GPCP v2.3,outlet carries less,1,2008,0.38660,0.03020
+GPCP v2.3,outlet carries less,1,2009,1.46038,0.06607
+GPCP v2.3,outlet carries less,1,2010,0.35282,0.05036
+GPCP v2.3,outlet carries less,1,2011,-0.20076,0.07051
+GPCP v2.3,outlet carries less,1,2012,0.45621,0.00798
+GPCP v2.3,outlet carries less,1,2013,-0.83067,0.07106
+GPCP v2.3,outlet carries less,1,2014,-0.51461,0.16949
+GPCP v2.3,outlet carries less,1,2015,-0.00887,0.25985
+GPCP v2.3,outlet carries less,1,2016,0.50455,0.26967
+GPCP v2.3,outlet carries less,1,2017,0.05496,0.27407
+GPCP v2.3,outlet carries less,1,2018,-0.23829,0.18041
+GPCP v2.3,outlet carries less,1,2019,-1.11800,0.14245
+GPCP v2.3,outlet carries less,1,2020,-0.06971,0.08058
+GPCP v2.3,outlet carries less,2,1993,0.38183,
+GPCP v2.3,outlet carries less,2,1994,-1.59398,
+GPCP v2.3,outlet carries less,2,1995,-1.25921,
+GPCP v2.3,outlet carries less,2,1996,-0.29067,
+GPCP v2.3,outlet carries less,2,1997,-0.62661,
+GPCP v2.3,outlet carries less,2,1998,0.15739,
+GPCP v2.3,outlet carries less,2,1999,1.17180,
+GPCP v2.3,outlet carries less,2,2000,0.43319,
+GPCP v2.3,outlet carries less,2,2001,0.71339,0.26837
+GPCP v2.3,outlet carries less,2,2002,0.60850,0.40346
+GPCP v2.3,outlet carries less,2,2003,-0.10898,0.24327
+GPCP v2.3,outlet carries less,2,2004,-0.89435,0.22844
+GPCP v2.3,outlet carries less,2,2005,0.98421,-0.00364
+GPCP v2.3,outlet carries less,2,2006,0.30418,-0.15310
+GPCP v2.3,outlet carries less,2,2007,-0.24728,-0.06722
+GPCP v2.3,outlet carries less,2,2008,0.44305,0.04136
+GPCP v2.3,outlet carries less,2,2009,1.61748,0.07997
+GPCP v2.3,outlet carries less,2,2010,0.42751,0.05539
+GPCP v2.3,outlet carries less,2,2011,-0.19962,0.04751
+GPCP v2.3,outlet carries less,2,2012,0.26373,0.01831
+GPCP v2.3,outlet carries less,2,2013,-0.50588,0.14462
+GPCP v2.3,outlet carries less,2,2014,-0.41848,0.26167
+GPCP v2.3,outlet carries less,2,2015,-0.13478,0.34631
+GPCP v2.3,outlet carries less,2,2016,0.25776,0.39433
+GPCP v2.3,outlet carries less,2,2017,0.03925,0.41857
+GPCP v2.3,outlet carries less,2,2018,-0.26108,0.32056
+GPCP v2.3,outlet carries less,2,2019,-0.91121,0.27282
+GPCP v2.3,outlet carries less,2,2020,-0.35116,0.23884
+GPCP v2.3,storage grows,1,1993,0.38505,
+GPCP v2.3,storage grows,1,1994,-1.45240,
+GPCP v2.3,storage grows,1,1995,-1.14677,
+GPCP v2.3,storage grows,1,1996,-0.23993,
+GPCP v2.3,storage grows,1,1997,-0.56081,
+GPCP v2.3,storage grows,1,1998,0.16144,
+GPCP v2.3,storage grows,1,1999,1.08533,
+GPCP v2.3,storage grows,1,2000,0.39093,
+GPCP v2.3,storage grows,1,2001,0.66195,0.26835
+GPCP v2.3,storage grows,1,2002,0.54338,0.39185
+GPCP v2.3,storage grows,1,2003,-0.12396,0.23974
+GPCP v2.3,storage grows,1,2004,-0.84893,0.23993
+GPCP v2.3,storage grows,1,2005,0.88639,0.01125
+GPCP v2.3,storage grows,1,2006,0.26645,-0.14080
+GPCP v2.3,storage grows,1,2007,-0.24272,-0.06597
+GPCP v2.3,storage grows,1,2008,0.38660,0.03020
+GPCP v2.3,storage grows,1,2009,1.46038,0.06607
+GPCP v2.3,storage grows,1,2010,0.35282,0.05036
+GPCP v2.3,storage grows,1,2011,-0.20076,0.07051
+GPCP v2.3,storage grows,1,2012,0.45621,0.00798
+GPCP v2.3,storage grows,1,2013,-0.83067,0.07106
+GPCP v2.3,storage grows,1,2014,-0.51461,0.16949
+GPCP v2.3,storage grows,1,2015,-0.00887,0.25985
+GPCP v2.3,storage grows,1,2016,0.50455,0.26967
+GPCP v2.3,storage grows,1,2017,0.05496,0.27407
+GPCP v2.3,storage grows,1,2018,-0.23829,0.18041
+GPCP v2.3,storage grows,1,2019,-1.11800,0.14245
+GPCP v2.3,storage grows,1,2020,-0.06971,0.08058
+GPCP v2.3,storage grows,2,1993,0.39697,
+GPCP v2.3,storage grows,2,1994,-1.57517,
+GPCP v2.3,storage grows,2,1995,-1.23835,
+GPCP v2.3,storage grows,2,1996,-0.28082,
+GPCP v2.3,storage grows,2,1997,-0.62132,
+GPCP v2.3,storage grows,2,1998,0.15507,
+GPCP v2.3,storage grows,2,1999,1.16224,
+GPCP v2.3,storage grows,2,2000,0.42431,
+GPCP v2.3,storage grows,2,2001,0.69769,0.26679
+GPCP v2.3,storage grows,2,2002,0.59351,0.39399
+GPCP v2.3,storage grows,2,2003,-0.12652,0.23857
+GPCP v2.3,storage grows,2,2004,-0.91387,0.23026
+GPCP v2.3,storage grows,2,2005,0.95591,0.00035
+GPCP v2.3,storage grows,2,2006,0.26455,-0.14821
+GPCP v2.3,storage grows,2,2007,-0.28968,-0.06141
+GPCP v2.3,storage grows,2,2008,0.39162,0.03878
+GPCP v2.3,storage grows,2,2009,1.56341,0.07315
+GPCP v2.3,storage grows,2,2010,0.36714,0.05145
+GPCP v2.3,storage grows,2,2011,-0.04515,0.08029
+GPCP v2.3,storage grows,2,2012,0.37529,0.05479
+GPCP v2.3,storage grows,2,2013,-0.42866,0.15138
+GPCP v2.3,storage grows,2,2014,-0.37112,0.27607
+GPCP v2.3,storage grows,2,2015,-0.11234,0.36391
+GPCP v2.3,storage grows,2,2016,0.25931,0.41425
+GPCP v2.3,storage grows,2,2017,0.02674,0.45802
+GPCP v2.3,storage grows,2,2018,-0.28715,0.41169
+GPCP v2.3,storage grows,2,2019,-0.94680,0.31949
+GPCP v2.3,storage grows,2,2020,-0.39681,0.27279
+ERA5,outlet carries less,1,1993,0.60958,
+ERA5,outlet carries less,1,1994,-1.18507,
+ERA5,outlet carries less,1,1995,-0.25955,
+ERA5,outlet carries less,1,1996,0.00710,
+ERA5,outlet carries less,1,1997,-0.15262,
+ERA5,outlet carries less,1,1998,-0.21591,
+ERA5,outlet carries less,1,1999,0.77759,
+ERA5,outlet carries less,1,2000,0.11791,
+ERA5,outlet carries less,1,2001,0.89729,0.00193
+ERA5,outlet carries less,1,2002,0.54655,0.13341
+ERA5,outlet carries less,1,2003,0.16850,0.14283
+ERA5,outlet carries less,1,2004,-0.81408,0.11289
+ERA5,outlet carries less,1,2005,0.39183,0.05189
+ERA5,outlet carries less,1,2006,1.00526,-0.08136
+ERA5,outlet carries less,1,2007,-0.16569,-0.15775
+ERA5,outlet carries less,1,2008,0.32815,-0.13566
+ERA5,outlet carries less,1,2009,-0.38117,-0.18333
+ERA5,outlet carries less,1,2010,-0.59740,-0.11285
+ERA5,outlet carries less,1,2011,-0.67791,-0.09366
+ERA5,outlet carries less,1,2012,0.40409,-0.09717
+ERA5,outlet carries less,1,2013,-1.02212,-0.14379
+ERA5,outlet carries less,1,2014,-1.64025,0.07167
+ERA5,outlet carries less,1,2015,-0.69164,0.07138
+ERA5,outlet carries less,1,2016,0.24909,0.05594
+ERA5,outlet carries less,1,2017,0.36175,0.20603
+ERA5,outlet carries less,1,2018,0.51580,0.25771
+ERA5,outlet carries less,1,2019,0.32743,0.35286
+ERA5,outlet carries less,1,2020,1.09550,0.42248
+ERA5,outlet carries less,2,1993,0.62946,
+ERA5,outlet carries less,2,1994,-1.44322,
+ERA5,outlet carries less,2,1995,-0.40298,
+ERA5,outlet carries less,2,1996,-0.07903,
+ERA5,outlet carries less,2,1997,-0.24888,
+ERA5,outlet carries less,2,1998,-0.30052,
+ERA5,outlet carries less,2,1999,0.86189,
+ERA5,outlet carries less,2,2000,0.08871,
+ERA5,outlet carries less,2,2001,1.00309,0.00798
+ERA5,outlet carries less,2,2002,0.64639,0.15434
+ERA5,outlet carries less,2,2003,0.27364,0.16089
+ERA5,outlet carries less,2,2004,-0.90343,0.12640
+ERA5,outlet carries less,2,2005,0.50576,0.06363
+ERA5,outlet carries less,2,2006,1.21322,-0.06920
+ERA5,outlet carries less,2,2007,-0.13598,-0.15073
+ERA5,outlet carries less,2,2008,0.43005,-0.14388
+ERA5,outlet carries less,2,2009,-0.33612,-0.20669
+ERA5,outlet carries less,2,2010,-0.60051,-0.13817
+ERA5,outlet carries less,2,2011,-0.49927,-0.13657
+ERA5,outlet carries less,2,2012,0.24570,-0.12163
+ERA5,outlet carries less,2,2013,-0.61681,-0.04705
+ERA5,outlet carries less,2,2014,-1.20624,0.06766
+ERA5,outlet carries less,2,2015,-0.75439,0.10740
+ERA5,outlet carries less,2,2016,-0.01984,0.09090
+ERA5,outlet carries less,2,2017,0.22287,0.25030
+ERA5,outlet carries less,2,2018,0.34128,0.32427
+ERA5,outlet carries less,2,2019,0.26680,0.42109
+ERA5,outlet carries less,2,2020,0.81835,0.48549
+ERA5,storage grows,1,1993,0.60958,
+ERA5,storage grows,1,1994,-1.18507,
+ERA5,storage grows,1,1995,-0.25955,
+ERA5,storage grows,1,1996,0.00710,
+ERA5,storage grows,1,1997,-0.15262,
+ERA5,storage grows,1,1998,-0.21591,
+ERA5,storage grows,1,1999,0.77759,
+ERA5,storage grows,1,2000,0.11791,
+ERA5,storage grows,1,2001,0.89729,0.00193
+ERA5,storage grows,1,2002,0.54655,0.13341
+ERA5,storage grows,1,2003,0.16850,0.14283
+ERA5,storage grows,1,2004,-0.81408,0.11289
+ERA5,storage grows,1,2005,0.39183,0.05189
+ERA5,storage grows,1,2006,1.00526,-0.08136
+ERA5,storage grows,1,2007,-0.16569,-0.15775
+ERA5,storage grows,1,2008,0.32815,-0.13566
+ERA5,storage grows,1,2009,-0.38117,-0.18333
+ERA5,storage grows,1,2010,-0.59740,-0.11285
+ERA5,storage grows,1,2011,-0.67791,-0.09366
+ERA5,storage grows,1,2012,0.40409,-0.09717
+ERA5,storage grows,1,2013,-1.02212,-0.14379
+ERA5,storage grows,1,2014,-1.64025,0.07167
+ERA5,storage grows,1,2015,-0.69164,0.07138
+ERA5,storage grows,1,2016,0.24909,0.05594
+ERA5,storage grows,1,2017,0.36175,0.20603
+ERA5,storage grows,1,2018,0.51580,0.25771
+ERA5,storage grows,1,2019,0.32743,0.35286
+ERA5,storage grows,1,2020,1.09550,0.42248
+ERA5,storage grows,2,1993,0.62764,
+ERA5,storage grows,2,1994,-1.43517,
+ERA5,storage grows,2,1995,-0.40274,
+ERA5,storage grows,2,1996,-0.07675,
+ERA5,storage grows,2,1997,-0.24792,
+ERA5,storage grows,2,1998,-0.29588,
+ERA5,storage grows,2,1999,0.86231,
+ERA5,storage grows,2,2000,0.08942,
+ERA5,storage grows,2,2001,1.00359,0.00856
+ERA5,storage grows,2,2002,0.64375,0.15396
+ERA5,storage grows,2,2003,0.27037,0.16215
+ERA5,storage grows,2,2004,-0.89616,0.12850
+ERA5,storage grows,2,2005,0.50366,0.06529
+ERA5,storage grows,2,2006,1.21302,-0.06863
+ERA5,storage grows,2,2007,-0.13034,-0.15208
+ERA5,storage grows,2,2008,0.43731,-0.14560
+ERA5,storage grows,2,2009,-0.32907,-0.20825
+ERA5,storage grows,2,2010,-0.58439,-0.14015
+ERA5,storage grows,2,2011,-0.56806,-0.11062
+ERA5,storage grows,2,2012,0.21743,-0.10176
+ERA5,storage grows,2,2013,-0.62132,-0.03772
+ERA5,storage grows,2,2014,-1.20126,0.08731
+ERA5,storage grows,2,2015,-0.74471,0.12359
+ERA5,storage grows,2,2016,-0.01307,0.09641
+ERA5,storage grows,2,2017,0.22908,0.27595
+ERA5,storage grows,2,2018,0.34910,0.36290
+ERA5,storage grows,2,2019,0.27739,0.43012
+ERA5,storage grows,2,2020,0.82277,0.50027
+MERRA-2 not corrected,outlet carries less,1,1993,0.68218,
+MERRA-2 not corrected,outlet carries less,1,1994,-0.90757,
+MERRA-2 not corrected,outlet carries less,1,1995,-0.26947,
+MERRA-2 not corrected,outlet carries less,1,1996,0.33113,
+MERRA-2 not corrected,outlet carries less,1,1997,0.10390,
+MERRA-2 not corrected,outlet carries less,1,1998,-0.33079,
+MERRA-2 not corrected,outlet carries less,1,1999,0.27960,
+MERRA-2 not corrected,outlet carries less,1,2000,-0.26906,
+MERRA-2 not corrected,outlet carries less,1,2001,0.31658,0.10249
+MERRA-2 not corrected,outlet carries less,1,2002,0.09977,0.24244
+MERRA-2 not corrected,outlet carries less,1,2003,0.55067,0.17357
+MERRA-2 not corrected,outlet carries less,1,2004,-0.63708,0.12166
+MERRA-2 not corrected,outlet carries less,1,2005,0.77081,0.03569
+MERRA-2 not corrected,outlet carries less,1,2006,1.20379,0.04678
+MERRA-2 not corrected,outlet carries less,1,2007,0.22776,-0.01930
+MERRA-2 not corrected,outlet carries less,1,2008,0.22560,0.04356
+MERRA-2 not corrected,outlet carries less,1,2009,-0.00873,-0.01992
+MERRA-2 not corrected,outlet carries less,1,2010,-0.70596,0.00289
+MERRA-2 not corrected,outlet carries less,1,2011,-0.76510,0.20429
+MERRA-2 not corrected,outlet carries less,1,2012,0.02481,0.28271
+MERRA-2 not corrected,outlet carries less,1,2013,-0.99358,0.35251
+MERRA-2 not corrected,outlet carries less,1,2014,-1.84718,0.47726
+MERRA-2 not corrected,outlet carries less,1,2015,-1.04959,0.36124
+MERRA-2 not corrected,outlet carries less,1,2016,0.23020,0.20353
+MERRA-2 not corrected,outlet carries less,1,2017,0.55075,0.25430
+MERRA-2 not corrected,outlet carries less,1,2018,0.55068,0.40205
+MERRA-2 not corrected,outlet carries less,1,2019,0.39911,0.48558
+MERRA-2 not corrected,outlet carries less,1,2020,1.23676,0.47589
+MERRA-2 not corrected,outlet carries less,2,1993,0.75581,
+MERRA-2 not corrected,outlet carries less,2,1994,-1.11939,
+MERRA-2 not corrected,outlet carries less,2,1995,-0.37709,
+MERRA-2 not corrected,outlet carries less,2,1996,0.33303,
+MERRA-2 not corrected,outlet carries less,2,1997,0.08705,
+MERRA-2 not corrected,outlet carries less,2,1998,-0.44569,
+MERRA-2 not corrected,outlet carries less,2,1999,0.27785,
+MERRA-2 not corrected,outlet carries less,2,2000,-0.37757,
+MERRA-2 not corrected,outlet carries less,2,2001,0.30433,0.10131
+MERRA-2 not corrected,outlet carries less,2,2002,0.05281,0.24215
+MERRA-2 not corrected,outlet carries less,2,2003,0.66864,0.17223
+MERRA-2 not corrected,outlet carries less,2,2004,-0.73944,0.12201
+MERRA-2 not corrected,outlet carries less,2,2005,0.94675,0.04098
+MERRA-2 not corrected,outlet carries less,2,2006,1.41834,0.05613
+MERRA-2 not corrected,outlet carries less,2,2007,0.26991,-0.01224
+MERRA-2 not corrected,outlet carries less,2,2008,0.29030,0.04594
+MERRA-2 not corrected,outlet carries less,2,2009,0.02258,-0.02571
+MERRA-2 not corrected,outlet carries less,2,2010,-0.81533,-0.01309
+MERRA-2 not corrected,outlet carries less,2,2011,-0.49191,0.13528
+MERRA-2 not corrected,outlet carries less,2,2012,0.03408,0.21397
+MERRA-2 not corrected,outlet carries less,2,2013,-0.63767,0.34650
+MERRA-2 not corrected,outlet carries less,2,2014,-1.36415,0.46588
+MERRA-2 not corrected,outlet carries less,2,2015,-1.02453,0.39473
+MERRA-2 not corrected,outlet carries less,2,2016,-0.10375,0.23423
+MERRA-2 not corrected,outlet carries less,2,2017,0.32856,0.21991
+MERRA-2 not corrected,outlet carries less,2,2018,0.40280,0.45750
+MERRA-2 not corrected,outlet carries less,2,2019,0.34506,0.54139
+MERRA-2 not corrected,outlet carries less,2,2020,0.95862,0.54212
+MERRA-2 not corrected,storage grows,1,1993,0.68218,
+MERRA-2 not corrected,storage grows,1,1994,-0.90757,
+MERRA-2 not corrected,storage grows,1,1995,-0.26947,
+MERRA-2 not corrected,storage grows,1,1996,0.33113,
+MERRA-2 not corrected,storage grows,1,1997,0.10390,
+MERRA-2 not corrected,storage grows,1,1998,-0.33079,
+MERRA-2 not corrected,storage grows,1,1999,0.27960,
+MERRA-2 not corrected,storage grows,1,2000,-0.26906,
+MERRA-2 not corrected,storage grows,1,2001,0.31658,0.10249
+MERRA-2 not corrected,storage grows,1,2002,0.09977,0.24244
+MERRA-2 not corrected,storage grows,1,2003,0.55067,0.17357
+MERRA-2 not corrected,storage grows,1,2004,-0.63708,0.12166
+MERRA-2 not corrected,storage grows,1,2005,0.77081,0.03569
+MERRA-2 not corrected,storage grows,1,2006,1.20379,0.04678
+MERRA-2 not corrected,storage grows,1,2007,0.22776,-0.01930
+MERRA-2 not corrected,storage grows,1,2008,0.22560,0.04356
+MERRA-2 not corrected,storage grows,1,2009,-0.00873,-0.01992
+MERRA-2 not corrected,storage grows,1,2010,-0.70596,0.00289
+MERRA-2 not corrected,storage grows,1,2011,-0.76510,0.20429
+MERRA-2 not corrected,storage grows,1,2012,0.02481,0.28271
+MERRA-2 not corrected,storage grows,1,2013,-0.99358,0.35251
+MERRA-2 not corrected,storage grows,1,2014,-1.84718,0.47726
+MERRA-2 not corrected,storage grows,1,2015,-1.04959,0.36124
+MERRA-2 not corrected,storage grows,1,2016,0.23020,0.20353
+MERRA-2 not corrected,storage grows,1,2017,0.55075,0.25430
+MERRA-2 not corrected,storage grows,1,2018,0.55068,0.40205
+MERRA-2 not corrected,storage grows,1,2019,0.39911,0.48558
+MERRA-2 not corrected,storage grows,1,2020,1.23676,0.47589
+MERRA-2 not corrected,storage grows,2,1993,0.72491,
+MERRA-2 not corrected,storage grows,2,1994,-1.12866,
+MERRA-2 not corrected,storage grows,2,1995,-0.38174,
+MERRA-2 not corrected,storage grows,2,1996,0.32597,
+MERRA-2 not corrected,storage grows,2,1997,0.08158,
+MERRA-2 not corrected,storage grows,2,1998,-0.44489,
+MERRA-2 not corrected,storage grows,2,1999,0.28195,
+MERRA-2 not corrected,storage grows,2,2000,-0.35702,
+MERRA-2 not corrected,storage grows,2,2001,0.32419,0.09803
+MERRA-2 not corrected,storage grows,2,2002,0.07713,0.23784
+MERRA-2 not corrected,storage grows,2,2003,0.68091,0.16904
+MERRA-2 not corrected,storage grows,2,2004,-0.70936,0.11845
+MERRA-2 not corrected,storage grows,2,2005,0.96251,0.03828
+MERRA-2 not corrected,storage grows,2,2006,1.43310,0.05987
+MERRA-2 not corrected,storage grows,2,2007,0.30268,-0.00571
+MERRA-2 not corrected,storage grows,2,2008,0.32591,0.05141
+MERRA-2 not corrected,storage grows,2,2009,0.06267,-0.02105
+MERRA-2 not corrected,storage grows,2,2010,-0.75631,-0.01183
+MERRA-2 not corrected,storage grows,2,2011,-0.68886,0.16949
+MERRA-2 not corrected,storage grows,2,2012,-0.07600,0.25992
+MERRA-2 not corrected,storage grows,2,2013,-0.68746,0.40605
+MERRA-2 not corrected,storage grows,2,2014,-1.37471,0.52241
+MERRA-2 not corrected,storage grows,2,2015,-1.01596,0.43853
+MERRA-2 not corrected,storage grows,2,2016,-0.09314,0.27078
+MERRA-2 not corrected,storage grows,2,2017,0.34422,0.24070
+MERRA-2 not corrected,storage grows,2,2018,0.42350,0.48333
+MERRA-2 not corrected,storage grows,2,2019,0.37477,0.55370
+MERRA-2 not corrected,storage grows,2,2020,0.98812,0.55939
+MERRA-2 corrected,outlet carries less,1,1993,0.57551,
+MERRA-2 corrected,outlet carries less,1,1994,-0.99034,
+MERRA-2 corrected,outlet carries less,1,1995,-0.36662,
+MERRA-2 corrected,outlet carries less,1,1996,0.26402,
+MERRA-2 corrected,outlet carries less,1,1997,0.05554,
+MERRA-2 corrected,outlet carries less,1,1998,-0.34236,
+MERRA-2 corrected,outlet carries less,1,1999,0.27702,
+MERRA-2 corrected,outlet carries less,1,2000,-0.24593,
+MERRA-2 corrected,outlet carries less,1,2001,0.34879,0.07031
+MERRA-2 corrected,outlet carries less,1,2002,0.40919,0.22973
+MERRA-2 corrected,outlet carries less,1,2003,0.61057,0.23280
+MERRA-2 corrected,outlet carries less,1,2004,-0.61371,0.19386
+MERRA-2 corrected,outlet carries less,1,2005,0.81510,0.10897
+MERRA-2 corrected,outlet carries less,1,2006,1.24649,0.11051
+MERRA-2 corrected,outlet carries less,1,2007,0.19879,0.02577
+MERRA-2 corrected,outlet carries less,1,2008,0.19525,0.09765
+MERRA-2 corrected,outlet carries less,1,2009,0.04845,0.04277
+MERRA-2 corrected,outlet carries less,1,2010,-0.65411,0.08412
+MERRA-2 corrected,outlet carries less,1,2011,-0.74485,0.20827
+MERRA-2 corrected,outlet carries less,1,2012,-0.02956,0.30087
+MERRA-2 corrected,outlet carries less,1,2013,-1.00176,0.39498
+MERRA-2 corrected,outlet carries less,1,2014,-1.80158,0.49246
+MERRA-2 corrected,outlet carries less,1,2015,-1.03857,0.37976
+MERRA-2 corrected,outlet carries less,1,2016,0.22194,0.22767
+MERRA-2 corrected,outlet carries less,1,2017,0.51202,0.27759
+MERRA-2 corrected,outlet carries less,1,2018,0.55704,0.41093
+MERRA-2 corrected,outlet carries less,1,2019,0.36725,0.51499
+MERRA-2 corrected,outlet carries less,1,2020,1.12642,0.49365
+MERRA-2 corrected,outlet carries less,2,1993,0.62073,
+MERRA-2 corrected,outlet carries less,2,1994,-1.21092,
+MERRA-2 corrected,outlet carries less,2,1995,-0.50844,
+MERRA-2 corrected,outlet carries less,2,1996,0.24094,
+MERRA-2 corrected,outlet carries less,2,1997,0.02507,
+MERRA-2 corrected,outlet carries less,2,1998,-0.44414,
+MERRA-2 corrected,outlet carries less,2,1999,0.27788,
+MERRA-2 corrected,outlet carries less,2,2000,-0.34164,
+MERRA-2 corrected,outlet carries less,2,2001,0.34913,0.07021
+MERRA-2 corrected,outlet carries less,2,2002,0.43513,0.23109
+MERRA-2 corrected,outlet carries less,2,2003,0.72614,0.23470
+MERRA-2 corrected,outlet carries less,2,2004,-0.70807,0.19432
+MERRA-2 corrected,outlet carries less,2,2005,0.98165,0.11217
+MERRA-2 corrected,outlet carries less,2,2006,1.46799,0.11823
+MERRA-2 corrected,outlet carries less,2,2007,0.23970,0.03219
+MERRA-2 corrected,outlet carries less,2,2008,0.25384,0.09926
+MERRA-2 corrected,outlet carries less,2,2009,0.09437,0.03558
+MERRA-2 corrected,outlet carries less,2,2010,-0.74277,0.07135
+MERRA-2 corrected,outlet carries less,2,2011,-0.47700,0.14998
+MERRA-2 corrected,outlet carries less,2,2012,-0.00933,0.23614
+MERRA-2 corrected,outlet carries less,2,2013,-0.64477,0.39638
+MERRA-2 corrected,outlet carries less,2,2014,-1.32930,0.48946
+MERRA-2 corrected,outlet carries less,2,2015,-1.00508,0.42411
+MERRA-2 corrected,outlet carries less,2,2016,-0.11068,0.26123
+MERRA-2 corrected,outlet carries less,2,2017,0.28243,0.26650
+MERRA-2 corrected,outlet carries less,2,2018,0.38121,0.46809
+MERRA-2 corrected,outlet carries less,2,2019,0.30829,0.57068
+MERRA-2 corrected,outlet carries less,2,2020,0.84764,0.56489
+MERRA-2 corrected,storage grows,1,1993,0.57551,
+MERRA-2 corrected,storage grows,1,1994,-0.99034,
+MERRA-2 corrected,storage grows,1,1995,-0.36662,
+MERRA-2 corrected,storage grows,1,1996,0.26402,
+MERRA-2 corrected,storage grows,1,1997,0.05554,
+MERRA-2 corrected,storage grows,1,1998,-0.34236,
+MERRA-2 corrected,storage grows,1,1999,0.27702,
+MERRA-2 corrected,storage grows,1,2000,-0.24593,
+MERRA-2 corrected,storage grows,1,2001,0.34879,0.07031
+MERRA-2 corrected,storage grows,1,2002,0.40919,0.22973
+MERRA-2 corrected,storage grows,1,2003,0.61057,0.23280
+MERRA-2 corrected,storage grows,1,2004,-0.61371,0.19386
+MERRA-2 corrected,storage grows,1,2005,0.81510,0.10897
+MERRA-2 corrected,storage grows,1,2006,1.24649,0.11051
+MERRA-2 corrected,storage grows,1,2007,0.19879,0.02577
+MERRA-2 corrected,storage grows,1,2008,0.19525,0.09765
+MERRA-2 corrected,storage grows,1,2009,0.04845,0.04277
+MERRA-2 corrected,storage grows,1,2010,-0.65411,0.08412
+MERRA-2 corrected,storage grows,1,2011,-0.74485,0.20827
+MERRA-2 corrected,storage grows,1,2012,-0.02956,0.30087
+MERRA-2 corrected,storage grows,1,2013,-1.00176,0.39498
+MERRA-2 corrected,storage grows,1,2014,-1.80158,0.49246
+MERRA-2 corrected,storage grows,1,2015,-1.03857,0.37976
+MERRA-2 corrected,storage grows,1,2016,0.22194,0.22767
+MERRA-2 corrected,storage grows,1,2017,0.51202,0.27759
+MERRA-2 corrected,storage grows,1,2018,0.55704,0.41093
+MERRA-2 corrected,storage grows,1,2019,0.36725,0.51499
+MERRA-2 corrected,storage grows,1,2020,1.12642,0.49365
+MERRA-2 corrected,storage grows,2,1993,0.59234,
+MERRA-2 corrected,storage grows,2,1994,-1.21822,
+MERRA-2 corrected,storage grows,2,1995,-0.51078,
+MERRA-2 corrected,storage grows,2,1996,0.23538,
+MERRA-2 corrected,storage grows,2,1997,0.02140,
+MERRA-2 corrected,storage grows,2,1998,-0.44352,
+MERRA-2 corrected,storage grows,2,1999,0.28082,
+MERRA-2 corrected,storage grows,2,2000,-0.32365,
+MERRA-2 corrected,storage grows,2,2001,0.36604,0.06737
+MERRA-2 corrected,storage grows,2,2002,0.45331,0.22718
+MERRA-2 corrected,storage grows,2,2003,0.73793,0.23198
+MERRA-2 corrected,storage grows,2,2004,-0.67899,0.19096
+MERRA-2 corrected,storage grows,2,2005,0.99805,0.10923
+MERRA-2 corrected,storage grows,2,2006,1.48247,0.12160
+MERRA-2 corrected,storage grows,2,2007,0.27106,0.03857
+MERRA-2 corrected,storage grows,2,2008,0.28739,0.10454
+MERRA-2 corrected,storage grows,2,2009,0.13315,0.03991
+MERRA-2 corrected,storage grows,2,2010,-0.68750,0.07294
+MERRA-2 corrected,storage grows,2,2011,-0.66552,0.18114
+MERRA-2 corrected,storage grows,2,2012,-0.11386,0.27941
+MERRA-2 corrected,storage grows,2,2013,-0.69232,0.44881
+MERRA-2 corrected,storage grows,2,2014,-1.33980,0.53947
+MERRA-2 corrected,storage grows,2,2015,-0.99849,0.46280
+MERRA-2 corrected,storage grows,2,2016,-0.10126,0.29339
+MERRA-2 corrected,storage grows,2,2017,0.29776,0.28188
+MERRA-2 corrected,storage grows,2,2018,0.40178,0.48883
+MERRA-2 corrected,storage grows,2,2019,0.33698,0.58197
+MERRA-2 corrected,storage grows,2,2020,0.87805,0.58149
+NCEP/DOE,outlet carries less,1,1993,0.75505,
+NCEP/DOE,outlet carries less,1,1994,-0.54882,
+NCEP/DOE,outlet carries less,1,1995,-0.77090,
+NCEP/DOE,outlet carries less,1,1996,-0.12375,
+NCEP/DOE,outlet carries less,1,1997,-1.15982,
+NCEP/DOE,outlet carries less,1,1998,-0.39404,
+NCEP/DOE,outlet carries less,1,1999,-0.28194,
+NCEP/DOE,outlet carries less,1,2000,-0.34425,
+NCEP/DOE,outlet carries less,1,2001,0.13007,0.02690
+NCEP/DOE,outlet carries less,1,2002,1.08979,0.20550
+NCEP/DOE,outlet carries less,1,2003,1.09781,0.27195
+NCEP/DOE,outlet carries less,1,2004,-0.36059,0.21866
+NCEP/DOE,outlet carries less,1,2005,0.29379,0.31795
+NCEP/DOE,outlet carries less,1,2006,0.93386,0.18326
+NCEP/DOE,outlet carries less,1,2007,0.06954,0.13315
+NCEP/DOE,outlet carries less,1,2008,1.23019,0.04823
+NCEP/DOE,outlet carries less,1,2009,0.03177,-0.11338
+NCEP/DOE,outlet carries less,1,2010,-0.32649,0.00567
+NCEP/DOE,outlet carries less,1,2011,-0.82495,0.07532
+NCEP/DOE,outlet carries less,1,2012,0.46322,0.12703
+NCEP/DOE,outlet carries less,1,2013,-0.15634,0.03839
+NCEP/DOE,outlet carries less,1,2014,-0.18656,0.06831
+NCEP/DOE,outlet carries less,1,2015,-0.04167,0.06857
+NCEP/DOE,outlet carries less,1,2016,1.12293,0.01722
+NCEP/DOE,outlet carries less,1,2017,-0.01159,-0.06243
+NCEP/DOE,outlet carries less,1,2018,-0.22778,0.01398
+NCEP/DOE,outlet carries less,1,2019,-0.75643,0.02900
+NCEP/DOE,outlet carries less,1,2020,-0.70212,0.21387
+NCEP/DOE,outlet carries less,2,1993,0.78802,
+NCEP/DOE,outlet carries less,2,1994,-0.64862,
+NCEP/DOE,outlet carries less,2,1995,-0.91774,
+NCEP/DOE,outlet carries less,2,1996,-0.18844,
+NCEP/DOE,outlet carries less,2,1997,-1.31050,
+NCEP/DOE,outlet carries less,2,1998,-0.44870,
+NCEP/DOE,outlet carries less,2,1999,-0.34619,
+NCEP/DOE,outlet carries less,2,2000,-0.41070,
+NCEP/DOE,outlet carries less,2,2001,0.15384,0.03165
+NCEP/DOE,outlet carries less,2,2002,1.22723,0.21171
+NCEP/DOE,outlet carries less,2,2003,1.27818,0.27857
+NCEP/DOE,outlet carries less,2,2004,-0.31093,0.24101
+NCEP/DOE,outlet carries less,2,2005,0.39362,0.34074
+NCEP/DOE,outlet carries less,2,2006,1.09905,0.20234
+NCEP/DOE,outlet carries less,2,2007,0.18990,0.14689
+NCEP/DOE,outlet carries less,2,2008,1.45998,0.05120
+NCEP/DOE,outlet carries less,2,2009,0.18684,-0.13608
+NCEP/DOE,outlet carries less,2,2010,-0.19591,-0.03626
+NCEP/DOE,outlet carries less,2,2011,-0.77764,0.04156
+NCEP/DOE,outlet carries less,2,2012,0.09084,0.13297
+NCEP/DOE,outlet carries less,2,2013,-0.13589,0.09587
+NCEP/DOE,outlet carries less,2,2014,-0.18387,0.12573
+NCEP/DOE,outlet carries less,2,2015,-0.17193,0.16150
+NCEP/DOE,outlet carries less,2,2016,0.61904,0.16110
+NCEP/DOE,outlet carries less,2,2017,0.07321,0.02805
+NCEP/DOE,outlet carries less,2,2018,-0.18747,0.11669
+NCEP/DOE,outlet carries less,2,2019,-0.62459,0.14079
+NCEP/DOE,outlet carries less,2,2020,-0.70063,0.35458
+NCEP/DOE,storage grows,1,1993,0.75505,
+NCEP/DOE,storage grows,1,1994,-0.54882,
+NCEP/DOE,storage grows,1,1995,-0.77090,
+NCEP/DOE,storage grows,1,1996,-0.12375,
+NCEP/DOE,storage grows,1,1997,-1.15982,
+NCEP/DOE,storage grows,1,1998,-0.39404,
+NCEP/DOE,storage grows,1,1999,-0.28194,
+NCEP/DOE,storage grows,1,2000,-0.34425,
+NCEP/DOE,storage grows,1,2001,0.13007,0.02690
+NCEP/DOE,storage grows,1,2002,1.08979,0.20550
+NCEP/DOE,storage grows,1,2003,1.09781,0.27195
+NCEP/DOE,storage grows,1,2004,-0.36059,0.21866
+NCEP/DOE,storage grows,1,2005,0.29379,0.31795
+NCEP/DOE,storage grows,1,2006,0.93386,0.18326
+NCEP/DOE,storage grows,1,2007,0.06954,0.13315
+NCEP/DOE,storage grows,1,2008,1.23019,0.04823
+NCEP/DOE,storage grows,1,2009,0.03177,-0.11338
+NCEP/DOE,storage grows,1,2010,-0.32649,0.00567
+NCEP/DOE,storage grows,1,2011,-0.82495,0.07532
+NCEP/DOE,storage grows,1,2012,0.46322,0.12703
+NCEP/DOE,storage grows,1,2013,-0.15634,0.03839
+NCEP/DOE,storage grows,1,2014,-0.18656,0.06831
+NCEP/DOE,storage grows,1,2015,-0.04167,0.06857
+NCEP/DOE,storage grows,1,2016,1.12293,0.01722
+NCEP/DOE,storage grows,1,2017,-0.01159,-0.06243
+NCEP/DOE,storage grows,1,2018,-0.22778,0.01398
+NCEP/DOE,storage grows,1,2019,-0.75643,0.02900
+NCEP/DOE,storage grows,1,2020,-0.70212,0.21387
+NCEP/DOE,storage grows,2,1993,0.78119,
+NCEP/DOE,storage grows,2,1994,-0.64393,
+NCEP/DOE,storage grows,2,1995,-0.91178,
+NCEP/DOE,storage grows,2,1996,-0.18069,
+NCEP/DOE,storage grows,2,1997,-1.30053,
+NCEP/DOE,storage grows,2,1998,-0.44450,
+NCEP/DOE,storage grows,2,1999,-0.34162,
+NCEP/DOE,storage grows,2,2000,-0.40308,
+NCEP/DOE,storage grows,2,2001,0.15609,0.02964
+NCEP/DOE,storage grows,2,2002,1.22075,0.21287
+NCEP/DOE,storage grows,2,2003,1.26208,0.27882
+NCEP/DOE,storage grows,2,2004,-0.31363,0.24041
+NCEP/DOE,storage grows,2,2005,0.38395,0.34060
+NCEP/DOE,storage grows,2,2006,1.09251,0.20268
+NCEP/DOE,storage grows,2,2007,0.18329,0.14761
+NCEP/DOE,storage grows,2,2008,1.45372,0.05226
+NCEP/DOE,storage grows,2,2009,0.18387,-0.13559
+NCEP/DOE,storage grows,2,2010,-0.19287,-0.03636
+NCEP/DOE,storage grows,2,2011,-0.77191,0.05195
+NCEP/DOE,storage grows,2,2012,0.08775,0.15775
+NCEP/DOE,storage grows,2,2013,-0.13375,0.12095
+NCEP/DOE,storage grows,2,2014,-0.17755,0.15249
+NCEP/DOE,storage grows,2,2015,-0.16838,0.18218
+NCEP/DOE,storage grows,2,2016,0.61848,0.17932
+NCEP/DOE,storage grows,2,2017,0.07026,0.02927
+NCEP/DOE,storage grows,2,2018,-0.18902,0.12786
+NCEP/DOE,storage grows,2,2019,-0.62217,0.17881
+NCEP/DOE,storage grows,2,2020,-0.69853,0.37785
+GPCC V2025,outlet carries less,1,1993,0.25435,
+GPCC V2025,outlet carries less,1,1994,-0.69080,
+GPCC V2025,outlet carries less,1,1995,-0.48657,
+GPCC V2025,outlet carries less,1,1996,0.30137,
+GPCC V2025,outlet carries less,1,1997,-0.30612,
+GPCC V2025,outlet carries less,1,1998,0.21906,
+GPCC V2025,outlet carries less,1,1999,0.65072,
+GPCC V2025,outlet carries less,1,2000,-0.02040,
+GPCC V2025,outlet carries less,1,2001,0.23039,0.08345
+GPCC V2025,outlet carries less,1,2002,1.21988,0.18120
+GPCC V2025,outlet carries less,1,2003,0.04279,0.01911
+GPCC V2025,outlet carries less,1,2004,-0.84343,0.00359
+GPCC V2025,outlet carries less,1,2005,0.24142,-0.01979
+GPCC V2025,outlet carries less,1,2006,0.38786,-0.04612
+GPCC V2025,outlet carries less,1,2007,-0.25585,-0.06062
+GPCC V2025,outlet carries less,1,2008,-0.39636,0.11267
+GPCC V2025,outlet carries less,1,2009,0.19464,0.12257
+GPCC V2025,outlet carries less,1,2010,-0.77054,0.28354
+GPCC V2025,outlet carries less,1,2011,-0.38330,0.18688
+GPCC V2025,outlet carries less,1,2012,0.36452,0.24931
+GPCC V2025,outlet carries less,1,2013,-0.21244,0.30525
+GPCC V2025,outlet carries less,1,2014,-1.00943,0.24113
+GPCC V2025,outlet carries less,1,2015,-0.23471,0.26472
+GPCC V2025,outlet carries less,1,2016,0.25138,0.34507
+GPCC V2025,outlet carries less,1,2017,0.22490,0.42756
+GPCC V2025,outlet carries less,1,2018,0.29066,0.36933
+GPCC V2025,outlet carries less,1,2019,0.16893,0.24206
+GPCC V2025,outlet carries less,1,2020,0.56708,0.27654
+GPCC V2025,outlet carries less,2,1993,0.26560,
+GPCC V2025,outlet carries less,2,1994,-0.78442,
+GPCC V2025,outlet carries less,2,1995,-0.58285,
+GPCC V2025,outlet carries less,2,1996,0.31959,
+GPCC V2025,outlet carries less,2,1997,-0.33573,
+GPCC V2025,outlet carries less,2,1998,0.24080,
+GPCC V2025,outlet carries less,2,1999,0.70432,
+GPCC V2025,outlet carries less,2,2000,-0.04719,
+GPCC V2025,outlet carries less,2,2001,0.24313,0.08127
+GPCC V2025,outlet carries less,2,2002,1.27718,0.17712
+GPCC V2025,outlet carries less,2,2003,0.05400,0.01410
+GPCC V2025,outlet carries less,2,2004,-0.93254,-0.00181
+GPCC V2025,outlet carries less,2,2005,0.24960,-0.02336
+GPCC V2025,outlet carries less,2,2006,0.42152,-0.04952
+GPCC V2025,outlet carries less,2,2007,-0.28606,-0.06013
+GPCC V2025,outlet carries less,2,2008,-0.41155,0.11154
+GPCC V2025,outlet carries less,2,2009,0.26880,0.11690
+GPCC V2025,outlet carries less,2,2010,-0.80286,0.28564
+GPCC V2025,outlet carries less,2,2011,-0.22554,0.18267
+GPCC V2025,outlet carries less,2,2012,0.28356,0.25885
+GPCC V2025,outlet carries less,2,2013,-0.03342,0.33713
+GPCC V2025,outlet carries less,2,2014,-0.63058,0.29177
+GPCC V2025,outlet carries less,2,2015,-0.26691,0.42952
+GPCC V2025,outlet carries less,2,2016,0.11626,0.48726
+GPCC V2025,outlet carries less,2,2017,0.16336,0.58283
+GPCC V2025,outlet carries less,2,2018,0.19532,0.54348
+GPCC V2025,outlet carries less,2,2019,0.12202,0.41935
+GPCC V2025,outlet carries less,2,2020,0.41459,0.43316
+GPCC V2025,storage grows,1,1993,0.25435,
+GPCC V2025,storage grows,1,1994,-0.69080,
+GPCC V2025,storage grows,1,1995,-0.48657,
+GPCC V2025,storage grows,1,1996,0.30137,
+GPCC V2025,storage grows,1,1997,-0.30612,
+GPCC V2025,storage grows,1,1998,0.21906,
+GPCC V2025,storage grows,1,1999,0.65072,
+GPCC V2025,storage grows,1,2000,-0.02040,
+GPCC V2025,storage grows,1,2001,0.23039,0.08345
+GPCC V2025,storage grows,1,2002,1.21988,0.18120
+GPCC V2025,storage grows,1,2003,0.04279,0.01911
+GPCC V2025,storage grows,1,2004,-0.84343,0.00359
+GPCC V2025,storage grows,1,2005,0.24142,-0.01979
+GPCC V2025,storage grows,1,2006,0.38786,-0.04612
+GPCC V2025,storage grows,1,2007,-0.25585,-0.06062
+GPCC V2025,storage grows,1,2008,-0.39636,0.11267
+GPCC V2025,storage grows,1,2009,0.19464,0.12257
+GPCC V2025,storage grows,1,2010,-0.77054,0.28354
+GPCC V2025,storage grows,1,2011,-0.38330,0.18688
+GPCC V2025,storage grows,1,2012,0.36452,0.24931
+GPCC V2025,storage grows,1,2013,-0.21244,0.30525
+GPCC V2025,storage grows,1,2014,-1.00943,0.24113
+GPCC V2025,storage grows,1,2015,-0.23471,0.26472
+GPCC V2025,storage grows,1,2016,0.25138,0.34507
+GPCC V2025,storage grows,1,2017,0.22490,0.42756
+GPCC V2025,storage grows,1,2018,0.29066,0.36933
+GPCC V2025,storage grows,1,2019,0.16893,0.24206
+GPCC V2025,storage grows,1,2020,0.56708,0.27654
+GPCC V2025,storage grows,2,1993,0.25828,
+GPCC V2025,storage grows,2,1994,-0.78180,
+GPCC V2025,storage grows,2,1995,-0.58331,
+GPCC V2025,storage grows,2,1996,0.31764,
+GPCC V2025,storage grows,2,1997,-0.32744,
+GPCC V2025,storage grows,2,1998,0.24412,
+GPCC V2025,storage grows,2,1999,0.70651,
+GPCC V2025,storage grows,2,2000,-0.03903,
+GPCC V2025,storage grows,2,2001,0.24996,0.08178
+GPCC V2025,storage grows,2,2002,1.27334,0.17719
+GPCC V2025,storage grows,2,2003,0.06484,0.01470
+GPCC V2025,storage grows,2,2004,-0.91259,-0.00082
+GPCC V2025,storage grows,2,2005,0.26113,-0.02370
+GPCC V2025,storage grows,2,2006,0.43061,-0.05044
+GPCC V2025,storage grows,2,2007,-0.27041,-0.06009
+GPCC V2025,storage grows,2,2008,-0.38754,0.10897
+GPCC V2025,storage grows,2,2009,0.29910,0.11208
+GPCC V2025,storage grows,2,2010,-0.76822,0.28461
+GPCC V2025,storage grows,2,2011,-0.40128,0.21936
+GPCC V2025,storage grows,2,2012,0.20060,0.27963
+GPCC V2025,storage grows,2,2013,-0.07049,0.35479
+GPCC V2025,storage grows,2,2014,-0.64051,0.29135
+GPCC V2025,storage grows,2,2015,-0.26635,0.41564
+GPCC V2025,storage grows,2,2016,0.12765,0.49105
+GPCC V2025,storage grows,2,2017,0.18451,0.60665
+GPCC V2025,storage grows,2,2018,0.22459,0.58914
+GPCC V2025,storage grows,2,2019,0.15562,0.45615
+GPCC V2025,storage grows,2,2020,0.45046,0.45160
+CRU TS 4.10,outlet carries less,1,1993,1.66349,
+CRU TS 4.10,outlet carries less,1,1994,-0.53872,
+CRU TS 4.10,outlet carries less,1,1995,-0.80326,
+CRU TS 4.10,outlet carries less,1,1996,-0.58326,
+CRU TS 4.10,outlet carries less,1,1997,-0.19350,
+CRU TS 4.10,outlet carries less,1,1998,0.03631,
+CRU TS 4.10,outlet carries less,1,1999,0.37400,
+CRU TS 4.10,outlet carries less,1,2000,0.58131,
+CRU TS 4.10,outlet carries less,1,2001,0.63156,0.38655
+CRU TS 4.10,outlet carries less,1,2002,0.29862,0.59442
+CRU TS 4.10,outlet carries less,1,2003,-0.89704,0.56437
+CRU TS 4.10,outlet carries less,1,2004,-1.17276,0.54078
+CRU TS 4.10,outlet carries less,1,2005,0.42531,0.41062
+CRU TS 4.10,outlet carries less,1,2006,0.43961,0.35431
+CRU TS 4.10,outlet carries less,1,2007,-0.42639,0.30045
+CRU TS 4.10,outlet carries less,1,2008,0.15614,0.20712
+CRU TS 4.10,outlet carries less,1,2009,0.45704,0.12821
+CRU TS 4.10,outlet carries less,1,2010,-0.38058,0.05859
+CRU TS 4.10,outlet carries less,1,2011,-0.36952,0.17594
+CRU TS 4.10,outlet carries less,1,2012,-0.16602,0.07292
+CRU TS 4.10,outlet carries less,1,2013,-0.26575,0.29182
+CRU TS 4.10,outlet carries less,1,2014,-0.19274,0.30533
+CRU TS 4.10,outlet carries less,1,2015,-0.03760,0.42586
+CRU TS 4.10,outlet carries less,1,2016,0.20416,0.28602
+CRU TS 4.10,outlet carries less,1,2017,0.29634,0.42499
+CRU TS 4.10,outlet carries less,1,2018,0.15364,0.47335
+CRU TS 4.10,outlet carries less,1,2019,0.01345,0.50705
+CRU TS 4.10,outlet carries less,1,2020,0.29616,0.33114
+CRU TS 4.10,outlet carries less,2,1993,1.65617,
+CRU TS 4.10,outlet carries less,2,1994,-0.57890,
+CRU TS 4.10,outlet carries less,2,1995,-0.82373,
+CRU TS 4.10,outlet carries less,2,1996,-0.58396,
+CRU TS 4.10,outlet carries less,2,1997,-0.17852,
+CRU TS 4.10,outlet carries less,2,1998,0.02081,
+CRU TS 4.10,outlet carries less,2,1999,0.36530,
+CRU TS 4.10,outlet carries less,2,2000,0.58061,
+CRU TS 4.10,outlet carries less,2,2001,0.63089,0.38610
+CRU TS 4.10,outlet carries less,2,2002,0.28610,0.59450
+CRU TS 4.10,outlet carries less,2,2003,-0.91305,0.56364
+CRU TS 4.10,outlet carries less,2,2004,-1.20915,0.54077
+CRU TS 4.10,outlet carries less,2,2005,0.44800,0.40807
+CRU TS 4.10,outlet carries less,2,2006,0.51313,0.35375
+CRU TS 4.10,outlet carries less,2,2007,-0.39621,0.30326
+CRU TS 4.10,outlet carries less,2,2008,0.19351,0.20985
+CRU TS 4.10,outlet carries less,2,2009,0.48619,0.13100
+CRU TS 4.10,outlet carries less,2,2010,-0.44679,0.05930
+CRU TS 4.10,outlet carries less,2,2011,-0.20469,0.15629
+CRU TS 4.10,outlet carries less,2,2012,-0.13415,0.04660
+CRU TS 4.10,outlet carries less,2,2013,-0.24217,0.26121
+CRU TS 4.10,outlet carries less,2,2014,-0.18826,0.28417
+CRU TS 4.10,outlet carries less,2,2015,-0.09670,0.41255
+CRU TS 4.10,outlet carries less,2,2016,0.08473,0.28019
+CRU TS 4.10,outlet carries less,2,2017,0.21056,0.41359
+CRU TS 4.10,outlet carries less,2,2018,0.17860,0.61144
+CRU TS 4.10,outlet carries less,2,2019,0.09644,0.71573
+CRU TS 4.10,outlet carries less,2,2020,0.24526,0.59115
+CRU TS 4.10,storage grows,1,1993,1.66349,
+CRU TS 4.10,storage grows,1,1994,-0.53872,
+CRU TS 4.10,storage grows,1,1995,-0.80326,
+CRU TS 4.10,storage grows,1,1996,-0.58326,
+CRU TS 4.10,storage grows,1,1997,-0.19350,
+CRU TS 4.10,storage grows,1,1998,0.03631,
+CRU TS 4.10,storage grows,1,1999,0.37400,
+CRU TS 4.10,storage grows,1,2000,0.58131,
+CRU TS 4.10,storage grows,1,2001,0.63156,0.38655
+CRU TS 4.10,storage grows,1,2002,0.29862,0.59442
+CRU TS 4.10,storage grows,1,2003,-0.89704,0.56437
+CRU TS 4.10,storage grows,1,2004,-1.17276,0.54078
+CRU TS 4.10,storage grows,1,2005,0.42531,0.41062
+CRU TS 4.10,storage grows,1,2006,0.43961,0.35431
+CRU TS 4.10,storage grows,1,2007,-0.42639,0.30045
+CRU TS 4.10,storage grows,1,2008,0.15614,0.20712
+CRU TS 4.10,storage grows,1,2009,0.45704,0.12821
+CRU TS 4.10,storage grows,1,2010,-0.38058,0.05859
+CRU TS 4.10,storage grows,1,2011,-0.36952,0.17594
+CRU TS 4.10,storage grows,1,2012,-0.16602,0.07292
+CRU TS 4.10,storage grows,1,2013,-0.26575,0.29182
+CRU TS 4.10,storage grows,1,2014,-0.19274,0.30533
+CRU TS 4.10,storage grows,1,2015,-0.03760,0.42586
+CRU TS 4.10,storage grows,1,2016,0.20416,0.28602
+CRU TS 4.10,storage grows,1,2017,0.29634,0.42499
+CRU TS 4.10,storage grows,1,2018,0.15364,0.47335
+CRU TS 4.10,storage grows,1,2019,0.01345,0.50705
+CRU TS 4.10,storage grows,1,2020,0.29616,0.33114
+CRU TS 4.10,storage grows,2,1993,1.65899,
+CRU TS 4.10,storage grows,2,1994,-0.57529,
+CRU TS 4.10,storage grows,2,1995,-0.82871,
+CRU TS 4.10,storage grows,2,1996,-0.59183,
+CRU TS 4.10,storage grows,2,1997,-0.18564,
+CRU TS 4.10,storage grows,2,1998,0.01745,
+CRU TS 4.10,storage grows,2,1999,0.36530,
+CRU TS 4.10,storage grows,2,2000,0.58547,
+CRU TS 4.10,storage grows,2,2001,0.63944,0.38527
+CRU TS 4.10,storage grows,2,2002,0.29709,0.59528
+CRU TS 4.10,storage grows,2,2003,-0.90403,0.56488
+CRU TS 4.10,storage grows,2,2004,-1.19813,0.54228
+CRU TS 4.10,storage grows,2,2005,0.45796,0.40813
+CRU TS 4.10,storage grows,2,2006,0.51153,0.35395
+CRU TS 4.10,storage grows,2,2007,-0.39239,0.30261
+CRU TS 4.10,storage grows,2,2008,0.20493,0.20874
+CRU TS 4.10,storage grows,2,2009,0.50494,0.13037
+CRU TS 4.10,storage grows,2,2010,-0.40987,0.05958
+CRU TS 4.10,storage grows,2,2011,-0.30154,0.16654
+CRU TS 4.10,storage grows,2,2012,-0.18364,0.05655
+CRU TS 4.10,storage grows,2,2013,-0.26127,0.27185
+CRU TS 4.10,storage grows,2,2014,-0.19030,0.29648
+CRU TS 4.10,storage grows,2,2015,-0.08987,0.44154
+CRU TS 4.10,storage grows,2,2016,0.09139,0.25386
+CRU TS 4.10,storage grows,2,2017,0.21600,0.42931
+CRU TS 4.10,storage grows,2,2018,0.19016,0.67877
+CRU TS 4.10,storage grows,2,2019,0.11233,0.70964
+CRU TS 4.10,storage grows,2,2020,0.25954,0.58366

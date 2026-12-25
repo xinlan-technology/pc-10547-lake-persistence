@@ -1,0 +1,238 @@
+{
+ "o8_lakes_with_a_release_time_to_2020": {
+  "rise": 0.32442,
+  "p": 0.0515,
+  "p_if_the_decade_is_not_fixed": 0.24359
+ },
+ "o8_release_time_winters_2003_to_2010_against_2017_to_2024": {
+  "lakes": 11.0,
+  "change": -0.09583,
+  "low": -0.16539,
+  "high": -0.0201,
+  "low_lakes_and_winters": -0.24981,
+  "high_lakes_and_winters": 0.1512,
+  "lakes_slower": 3.0
+ },
+ "o9_same_lakes": {
+  "lakes": 7.0,
+  "mean_rise_satellite": 0.15241,
+  "mean_rise_outflow": 0.33838,
+  "correlation_of_the_rises": 0.80926,
+  "p_exact_permutation": 0.00952,
+  "correlation_without_one_lake_lowest": 0.73181,
+  "correlation_without_one_lake_highest": 0.90004
+ },
+ "o1_difference_permafrost_minus_other": {
+  "value": 0.14601,
+  "low": -0.10734,
+  "high": 0.39085
+ },
+ "o1_effective_number_of_independent_lakes": 4.47634,
+ "o1_whole_year_and_summer_in_the_same_lakes_with_25_years": {
+  "lakes": 5.0,
+  "rise_whole_year": 0.38839,
+  "rise_summer": 0.38922
+ },
+ "o1_whole_year_and_summer_in_the_same_lakes_with_23_years": {
+  "lakes": 7.0,
+  "rise_whole_year": 0.42072,
+  "rise_summer": 0.46939
+ },
+ "o1_whole_year_and_summer_in_the_same_lakes_with_21_years": {
+  "lakes": 9.0,
+  "rise_whole_year": 0.28534,
+  "rise_summer": 0.33784
+ },
+ "o1_satellite_lakes_near_the_gauges": {
+  "within 100 km of one of the outlets": {
+   "satellite_lakes": 31.0,
+   "r_of_the_mean_series_2012_to_2020": 0.82491,
+   "p_one_sided": 0.01725,
+   "r_without_2020": 0.66802,
+   "r_of_the_mean_series_2002_to_2010": 0.09628,
+   "rise": 0.17268,
+   "rise_with_2013_to_2015_set_to_the_mean": 0.15241,
+   "outlets_with_such_lakes": 11.0,
+   "r_of_the_rises_outlet_by_outlet": 0.69214
+  },
+  "within 200 km of one of the outlets": {
+   "satellite_lakes": 96.0,
+   "r_of_the_mean_series_2012_to_2020": 0.85851,
+   "p_one_sided": 0.0091,
+   "r_without_2020": 0.74183,
+   "r_of_the_mean_series_2002_to_2010": 0.1337,
+   "rise": 0.16674,
+   "rise_with_2013_to_2015_set_to_the_mean": 0.07354,
+   "outlets_with_such_lakes": 13.0,
+   "r_of_the_rises_outlet_by_outlet": 0.0455
+  },
+  "within 300 km of one of the outlets": {
+   "satellite_lakes": 112.0,
+   "r_of_the_mean_series_2012_to_2020": 0.82941,
+   "p_one_sided": 0.01435,
+   "r_without_2020": 0.69303,
+   "r_of_the_mean_series_2002_to_2010": 0.18612,
+   "rise": 0.19208,
+   "rise_with_2013_to_2015_set_to_the_mean": 0.10189,
+   "outlets_with_such_lakes": 13.0,
+   "r_of_the_rises_outlet_by_outlet": -0.10354
+  },
+  "within 500 km of one of the outlets": {
+   "satellite_lakes": 120.0,
+   "r_of_the_mean_series_2012_to_2020": 0.81678,
+   "p_one_sided": 0.01695,
+   "r_without_2020": 0.66346,
+   "r_of_the_mean_series_2002_to_2010": 0.22759,
+   "rise": 0.18901,
+   "rise_with_2013_to_2015_set_to_the_mean": 0.10708,
+   "outlets_with_such_lakes": 13.0,
+   "r_of_the_rises_outlet_by_outlet": -0.1113
+  }
+ },
+ "o2_winters_without_flow": {
+  "stations": 2.0,
+  "before": 4.0,
+  "after": 4.0
+ },
+ "o2_own_recovery_time": {
+  "lakes": 13.0,
+  "change": 0.01661,
+  "low": -0.00211,
+  "high": 0.03832,
+  "median_change": 0.01538,
+  "smallest": -0.03648,
+  "largest": 0.11356,
+  "lakes_with_area": 7.0,
+  "months_min": 0.16067,
+  "months_max": 36.2108,
+  "months_median": 1.28869,
+  "change_of_lake_area_min": -0.01072,
+  "change_of_lake_area_max": 0.00065
+ },
+ "o2_the_same_from_median_yearly_slopes": {
+  "lakes": 12.0,
+  "change": -0.00767,
+  "low": -0.04318,
+  "high": 0.03693,
+  "median_change": -0.02315,
+  "smallest": -0.08481,
+  "largest": 0.20461
+ },
+ "o2_change_of_own_recovery_time_at_the_flow_of_each_period": {
+  "lakes": 13.0,
+  "change": 0.06933,
+  "low": -0.022,
+  "high": 0.22467,
+  "median_change": 0.01795,
+  "smallest": -0.13547,
+  "largest": 1.18006
+ },
+ "o2_r_of_the_rise_with_the_change_of_the_release_time": 0.0996,
+ "o2_lakes_without_release_time": {
+  "lakes": 3.0,
+  "rise": 0.73835
+ },
+ "o2_release_time": {
+  "lakes_with_data": 12.0,
+  "lakes": 11.0,
+  "median_time_before": 12.3578,
+  "median_time_after": 10.07564,
+  "change": -0.09951,
+  "low": -0.19789,
+  "high": 0.01009,
+  "low_lakes_and_winters": -0.25909,
+  "high_lakes_and_winters": 0.18358,
+  "median_change": -0.06231,
+  "lakes_slower": 3.0,
+  "pooled_change": -0.11915,
+  "pooled_low": -0.24547,
+  "pooled_high": 0.02911,
+  "rise_in_these_lakes": 0.32442,
+  "p_rise_in_these_lakes": 0.0504,
+  "p_rise_in_these_lakes_two_sided": 0.0894,
+  "share_of_winter_days_with_ice_flag_before": 0.35744,
+  "share_of_winter_days_with_ice_flag_after": 0.47476
+ },
+ "o2_share_of_winters_with_a_rise_from_month_to_month": {
+  "before": 0.3038,
+  "after": 0.22892
+ },
+ "o2_power_of_the_winter_test": {
+  "slower by a factor of 1": 0.0,
+  "slower by a factor of 1.25": 0.365,
+  "slower by a factor of 1.5": 0.94,
+  "slower by a factor of 2": 1.0
+ },
+ "o2_mean_correlation_of_october_and_march_flow_1994_to_2020": 0.79728,
+ "o3_spread_with_measured_years_only": {
+  "spread_ratio": 1.51068,
+  "lakes_with_larger_spread": 13.0
+ },
+ "o3_outflow_against_1993_to_2010": {
+  "2010": -0.08289,
+  "2011": -0.0613,
+  "2012": 0.16119,
+  "2013": -0.14673,
+  "2014": -0.33035,
+  "2015": -0.29291,
+  "2016": -0.02537,
+  "2017": -0.02763,
+  "2018": -0.09279,
+  "2019": 0.06608,
+  "2020": 0.52633,
+  "spread of ln outflow over the years 1993 to 2010": 0.18685
+ },
+ "o3": {
+  "observed_spread_ratio_without_2013_to_2015": 1.17015,
+  "lakes_with_larger_spread_without_2013_to_2015": 9.0,
+  "observed_rise": 0.41312,
+  "observed_ac1_2010": -0.13417,
+  "observed_ac1_2020": 0.27895,
+  "observed_spread_ratio": 1.52488,
+  "lakes_with_larger_spread": 14.0,
+  "lakes": 14.0,
+  "median_release_months": 8.85604
+ },
+ "o6_line_at_118_W": {
+  "p_east": 0.0244,
+  "lines": 17.0,
+  "lines_with_p_east_below_0_05": 14.0,
+  "p_east_corrected_for_the_choice_of_the_line": 0.057,
+  "p_east_corrected_for_the_choice_of_line_and_side": 0.09195,
+  "east_minus_west": 0.45302,
+  "p_east_minus_west": 0.06615,
+  "p_east_minus_west_two_sided": 0.13919,
+  "different_divisions_by_these_lines": 6.0,
+  "all_divisions": 21.0,
+  "all_divisions_with_p_east_below_0_05": 11.0,
+  "all_divisions_p_east_corrected": 0.09685,
+  "all_divisions_p_east_corrected_for_the_side_too": 0.15864,
+  "divisions_with_3_or_more_rivers_on_each_side": 17.0,
+  "divisions_with_3_or_more_rivers_on_each_side_with_p_east_below_0_05": 11.0,
+  "divisions_with_3_or_more_rivers_on_each_side_p_east_corrected": 0.0792,
+  "divisions_with_3_or_more_rivers_on_each_side_p_east_corrected_for_the_side_too": 0.12484
+ },
+ "o6_rivers_at_the_outlet_of_a_lake": {
+  "rivers": 398.0,
+  "within_5_km": 17.0,
+  "within_10_km": 21.0
+ },
+ "o6_planned_test_with_the_logarithm_of_the_mean_flow": {
+  "lakes": 18.0,
+  "correlation": 0.21711,
+  "p": 0.19314
+ },
+ "o2_great_bear_lake": {
+  "complete_winters": 43.0,
+  "winters_with_rising_flow": 1.0,
+  "winter_with_rising_flow": 2007.0,
+  "flow_in_december": 474.4839,
+  "flow_in_april": 594.4,
+  "days_with_ice_flag": 133.0,
+  "days": 151.0,
+  "median_fall_2003_2010": 0.01508,
+  "median_fall_2013_2020": 0.01853,
+  "winters_2013_to_2020": 6.0,
+  "of_these_with_falling_flow": 6.0
+ }
+}

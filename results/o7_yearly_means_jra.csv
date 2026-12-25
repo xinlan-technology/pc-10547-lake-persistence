@@ -1,0 +1,141 @@
+source,cause,factor,year,mean_of_standardised_outflow,ac1_of_the_window_that_ends_here
+measured outflow,,1,1993,0.81418,
+measured outflow,,1,1994,-0.77854,
+measured outflow,,1,1995,-0.88154,
+measured outflow,,1,1996,-0.04225,
+measured outflow,,1,1997,0.10826,
+measured outflow,,1,1998,-0.81888,
+measured outflow,,1,1999,0.40677,
+measured outflow,,1,2000,0.38322,
+measured outflow,,1,2001,0.92438,0.14713
+measured outflow,,1,2002,0.38181,0.27344
+measured outflow,,1,2003,0.22832,0.25615
+measured outflow,,1,2004,-0.19819,0.09965
+measured outflow,,1,2005,0.71289,0.06337
+measured outflow,,1,2006,0.33641,-0.13668
+measured outflow,,1,2007,-0.20718,-0.12543
+measured outflow,,1,2008,-0.33873,-0.10373
+measured outflow,,1,2009,0.21382,-0.13185
+measured outflow,,1,2010,-0.25476,-0.13417
+measured outflow,,1,2011,-0.24288,-0.12710
+measured outflow,,1,2012,0.51249,-0.09463
+measured outflow,,1,2013,-0.63665,-0.09847
+measured outflow,,1,2014,-1.47735,0.08375
+measured outflow,,1,2015,-0.88718,0.11053
+measured outflow,,1,2016,0.14608,0.08857
+measured outflow,,1,2017,0.08185,0.16311
+measured outflow,,1,2018,-0.16984,0.19595
+measured outflow,,1,2019,0.29287,0.24391
+measured outflow,,1,2020,1.39064,0.27895
+JRA-3Q,outlet carries less,1,1993,0.26647,
+JRA-3Q,outlet carries less,1,1994,-1.08060,
+JRA-3Q,outlet carries less,1,1995,-0.52373,
+JRA-3Q,outlet carries less,1,1996,0.17784,
+JRA-3Q,outlet carries less,1,1997,-0.11790,
+JRA-3Q,outlet carries less,1,1998,-0.34519,
+JRA-3Q,outlet carries less,1,1999,0.63925,
+JRA-3Q,outlet carries less,1,2000,0.36530,
+JRA-3Q,outlet carries less,1,2001,1.07125,0.15614
+JRA-3Q,outlet carries less,1,2002,1.18140,0.40334
+JRA-3Q,outlet carries less,1,2003,0.27211,0.31344
+JRA-3Q,outlet carries less,1,2004,-0.72055,0.32866
+JRA-3Q,outlet carries less,1,2005,0.31122,0.33620
+JRA-3Q,outlet carries less,1,2006,0.76124,0.21750
+JRA-3Q,outlet carries less,1,2007,-0.44306,0.14743
+JRA-3Q,outlet carries less,1,2008,0.10235,0.18557
+JRA-3Q,outlet carries less,1,2009,-0.68122,0.16934
+JRA-3Q,outlet carries less,1,2010,-0.85800,0.10234
+JRA-3Q,outlet carries less,1,2011,-0.67998,0.06352
+JRA-3Q,outlet carries less,1,2012,0.55529,-0.02443
+JRA-3Q,outlet carries less,1,2013,-0.69369,-0.06295
+JRA-3Q,outlet carries less,1,2014,-1.07325,-0.06821
+JRA-3Q,outlet carries less,1,2015,-0.28540,-0.06115
+JRA-3Q,outlet carries less,1,2016,0.51023,0.04960
+JRA-3Q,outlet carries less,1,2017,0.44612,0.22745
+JRA-3Q,outlet carries less,1,2018,0.14736,0.26287
+JRA-3Q,outlet carries less,1,2019,-0.22539,0.23279
+JRA-3Q,outlet carries less,1,2020,0.92053,0.26901
+JRA-3Q,outlet carries less,2,1993,0.22062,
+JRA-3Q,outlet carries less,2,1994,-1.28669,
+JRA-3Q,outlet carries less,2,1995,-0.63725,
+JRA-3Q,outlet carries less,2,1996,0.15455,
+JRA-3Q,outlet carries less,2,1997,-0.16124,
+JRA-3Q,outlet carries less,2,1998,-0.42759,
+JRA-3Q,outlet carries less,2,1999,0.69956,
+JRA-3Q,outlet carries less,2,2000,0.40039,
+JRA-3Q,outlet carries less,2,2001,1.19739,0.17618
+JRA-3Q,outlet carries less,2,2002,1.34517,0.42064
+JRA-3Q,outlet carries less,2,2003,0.38902,0.32567
+JRA-3Q,outlet carries less,2,2004,-0.77526,0.33872
+JRA-3Q,outlet carries less,2,2005,0.41528,0.34250
+JRA-3Q,outlet carries less,2,2006,0.88207,0.21936
+JRA-3Q,outlet carries less,2,2007,-0.44931,0.14071
+JRA-3Q,outlet carries less,2,2008,0.14435,0.17326
+JRA-3Q,outlet carries less,2,2009,-0.71372,0.15566
+JRA-3Q,outlet carries less,2,2010,-0.92462,0.09055
+JRA-3Q,outlet carries less,2,2011,-0.55007,0.04259
+JRA-3Q,outlet carries less,2,2012,0.25643,0.02793
+JRA-3Q,outlet carries less,2,2013,-0.41898,0.06832
+JRA-3Q,outlet carries less,2,2014,-0.78022,-0.00451
+JRA-3Q,outlet carries less,2,2015,-0.35917,0.01383
+JRA-3Q,outlet carries less,2,2016,0.27598,0.10920
+JRA-3Q,outlet carries less,2,2017,0.37924,0.30671
+JRA-3Q,outlet carries less,2,2018,0.17873,0.39145
+JRA-3Q,outlet carries less,2,2019,-0.09842,0.33616
+JRA-3Q,outlet carries less,2,2020,0.64374,0.38038
+JRA-3Q,storage grows,1,1993,0.26647,
+JRA-3Q,storage grows,1,1994,-1.08060,
+JRA-3Q,storage grows,1,1995,-0.52373,
+JRA-3Q,storage grows,1,1996,0.17784,
+JRA-3Q,storage grows,1,1997,-0.11790,
+JRA-3Q,storage grows,1,1998,-0.34519,
+JRA-3Q,storage grows,1,1999,0.63925,
+JRA-3Q,storage grows,1,2000,0.36530,
+JRA-3Q,storage grows,1,2001,1.07125,0.15614
+JRA-3Q,storage grows,1,2002,1.18140,0.40334
+JRA-3Q,storage grows,1,2003,0.27211,0.31344
+JRA-3Q,storage grows,1,2004,-0.72055,0.32866
+JRA-3Q,storage grows,1,2005,0.31122,0.33620
+JRA-3Q,storage grows,1,2006,0.76124,0.21750
+JRA-3Q,storage grows,1,2007,-0.44306,0.14743
+JRA-3Q,storage grows,1,2008,0.10235,0.18557
+JRA-3Q,storage grows,1,2009,-0.68122,0.16934
+JRA-3Q,storage grows,1,2010,-0.85800,0.10234
+JRA-3Q,storage grows,1,2011,-0.67998,0.06352
+JRA-3Q,storage grows,1,2012,0.55529,-0.02443
+JRA-3Q,storage grows,1,2013,-0.69369,-0.06295
+JRA-3Q,storage grows,1,2014,-1.07325,-0.06821
+JRA-3Q,storage grows,1,2015,-0.28540,-0.06115
+JRA-3Q,storage grows,1,2016,0.51023,0.04960
+JRA-3Q,storage grows,1,2017,0.44612,0.22745
+JRA-3Q,storage grows,1,2018,0.14736,0.26287
+JRA-3Q,storage grows,1,2019,-0.22539,0.23279
+JRA-3Q,storage grows,1,2020,0.92053,0.26901
+JRA-3Q,storage grows,2,1993,0.21533,
+JRA-3Q,storage grows,2,1994,-1.28157,
+JRA-3Q,storage grows,2,1995,-0.63450,
+JRA-3Q,storage grows,2,1996,0.15498,
+JRA-3Q,storage grows,2,1997,-0.16089,
+JRA-3Q,storage grows,2,1998,-0.42362,
+JRA-3Q,storage grows,2,1999,0.70150,
+JRA-3Q,storage grows,2,2000,0.40489,
+JRA-3Q,storage grows,2,2001,1.19768,0.17963
+JRA-3Q,storage grows,2,2002,1.33888,0.42452
+JRA-3Q,storage grows,2,2003,0.38307,0.32821
+JRA-3Q,storage grows,2,2004,-0.76296,0.34241
+JRA-3Q,storage grows,2,2005,0.42045,0.34570
+JRA-3Q,storage grows,2,2006,0.88649,0.22187
+JRA-3Q,storage grows,2,2007,-0.42794,0.14159
+JRA-3Q,storage grows,2,2008,0.16760,0.17309
+JRA-3Q,storage grows,2,2009,-0.69306,0.15192
+JRA-3Q,storage grows,2,2010,-0.88178,0.08690
+JRA-3Q,storage grows,2,2011,-0.66576,0.07408
+JRA-3Q,storage grows,2,2012,0.19080,0.05431
+JRA-3Q,storage grows,2,2013,-0.44451,0.10195
+JRA-3Q,storage grows,2,2014,-0.78402,0.03046
+JRA-3Q,storage grows,2,2015,-0.35052,0.04513
+JRA-3Q,storage grows,2,2016,0.28595,0.14566
+JRA-3Q,storage grows,2,2017,0.38835,0.34511
+JRA-3Q,storage grows,2,2018,0.19046,0.42688
+JRA-3Q,storage grows,2,2019,-0.07575,0.35476
+JRA-3Q,storage grows,2,2020,0.66045,0.39369

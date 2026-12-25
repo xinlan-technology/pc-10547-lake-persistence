@@ -1,0 +1,33 @@
+lake,glws_id,gauge,source,zone,regulated,years,r_yearly,ac1_satellite,ac1_gauge,rise_satellite,rise_gauge
+Abitibi,202,04MA004,Landsat area,none,yes,26,0.21014,0.02758,0.07149,-0.97225,0.51840
+Adams,1284,08LD003,Landsat area,none,no,26,0.16088,0.13436,0.23035,-0.72169,0.47125
+Biche,749,07CA004,Landsat area,sporadic,no,28,0.71367,0.48332,0.29833,0.51542,-0.17804
+Calling,1206,07CB001,Landsat area,none,no,28,0.77901,0.23324,0.31450,-1.14038,-0.36899
+Candle,1265,05KE008,Landsat area,sporadic,yes,28,-0.11319,0.31134,0.27212,0.09283,-0.25519
+Champlain,155,02OH001,Landsat area,none,no,28,0.78799,-0.67294,-0.43857,-0.34215,-0.09788
+Cold,496,06AF002,Landsat area,sporadic,no,28,0.55358,0.48659,0.35468,0.13791,-0.26988
+Cormorant,513,05KK002,Landsat area,sporadic,yes,28,0.89562,0.53988,0.50657,-0.84723,-0.76872
+Cumberland,822,05KH002,Landsat area,sporadic,yes,28,0.81796,0.43544,0.30710,0.15960,0.18648
+Great Bear,8,10JE002,Landsat area,continuous,no,27,0.40975,-0.14407,0.45253,-0.06346,-0.51923
+Harrison,804,08MG012,Landsat area,none,no,28,0.58786,-0.10703,-0.18015,-0.57425,-0.23758
+Kiskitto,9910451,05UB013,Landsat area,sporadic,yes,26,0.66246,0.37095,0.01688,-0.81431,0.05708
+Kluane,462,09CA001,Landsat area,sporadic,no,25,-0.13172,-0.06674,0.55359,0.29581,0.90032
+La Ronge,138,06CB001,Landsat area,sporadic,yes,28,-0.08004,0.48119,-0.02235,-0.12566,-0.04534
+Last Mountain,815,05JH004,Landsat area,none,yes,28,0.88998,0.30240,0.30302,0.83733,0.28552
+Lesser Slave,159,07BJ006,Landsat area,sporadic,no,28,0.92185,0.47464,0.29508,-0.06402,0.07539
+Moose,303,05KK006,Landsat area,sporadic,yes,28,0.89177,0.49472,0.53540,-0.92230,-0.55571
+Nipissing,224,02DD006,Landsat area,none,yes,28,0.66920,0.04151,-0.13436,-0.34348,-0.00051
+Nonacho,235,07QD002,Landsat area,continuous,no,26,0.38528,0.28674,0.03438,0.34464,-0.84835
+Okanagan,508,08NM083,Landsat area,none,yes,28,0.08646,0.42627,0.05824,0.24812,0.29169
+Quesnel,657,08KH011,Landsat area,none,no,28,0.00174,0.12203,0.08493,-0.41259,0.42191
+Split,9910444,05UF003,Landsat area,sporadic,yes,27,0.86540,0.30206,0.29949,-0.04567,0.01185
+St. Martin,511,05LM005,Landsat area,sporadic,yes,26,0.92595,0.42471,0.43328,0.05809,-0.08974
+Teslin,488,09AE002,Landsat area,sporadic,no,27,0.69966,0.42724,0.24394,0.06533,-0.67171
+Wollaston,87,06DA001,Landsat area,discontinuous,no,28,0.07020,-0.26967,0.33572,0.12255,0.91315
+Athabasca,21,07MC003,altimeter,sporadic,yes,28,0.97556,0.34229,0.37850,0.27620,0.23794
+Great Slave,10,07SB001,altimeter,discontinuous,yes,28,0.97231,0.12505,0.15265,0.39440,0.49102
+Manitoba,34,05LK002,altimeter,none,yes,28,0.95397,0.58633,0.38073,0.07001,-0.07879
+Sipiwesk,9910007,05UD006,altimeter,sporadic,yes,28,0.98490,0.04066,-0.02794,-0.19020,-0.14160
+Superior,2,02AB018,altimeter,none,no,28,0.99618,0.80842,0.78357,0.73233,0.72152
+Winnipeg,11,05SA003,altimeter,sporadic,yes,28,0.98100,0.26151,0.22926,-0.37132,-0.29106
+Woods,56,05PD008,altimeter,none,yes,28,0.82042,0.14067,-0.08961,-0.42029,-0.36593

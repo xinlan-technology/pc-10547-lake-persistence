@@ -1,0 +1,37 @@
+source,kind,cause,measure,value_is,best_factor,low,high,at_the_end_of_the_range,value_at_best,value_at_factor_1,value_at_factor_2,share_of_draws_with_factor_below_1,share_of_draws_with_factor_2_or_more,lakes_with_positive_scale
+GPCC V2022,gauges,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.82034,0.50000,1.90339,no,0.86678,0.86809,0.89311,0.49275,0.01775,13
+GPCC V2022,gauges,outlet carries less,shape only,mean correlation in 2011 to 2020,2.43803,0.60951,5.00000,no,0.42844,0.39901,0.42691,0.07625,0.57875,13
+GPCC V2022,gauges,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.82034,0.50000,1.72395,no,0.86615,0.86809,0.89511,0.53000,0.01075,13
+GPCC V2022,gauges,storage grows,shape only,mean correlation in 2011 to 2020,1.41421,0.50000,3.12284,no,0.40465,0.39901,0.39773,0.24150,0.12325,13
+PREC/L,gauges,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.90339,0.50000,5.00000,no,0.99253,0.99587,0.99254,0.21275,0.57500,14
+PREC/L,gauges,outlet carries less,shape only,mean correlation in 2011 to 2020,0.50000,0.50000,5.00000,yes,0.02289,0.00655,-0.00819,0.66000,0.29650,14
+PREC/L,gauges,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.64067,0.50000,5.00000,no,0.99342,0.99587,0.99360,0.24350,0.51725,14
+PREC/L,gauges,storage grows,shape only,mean correlation in 2011 to 2020,0.50000,0.50000,5.00000,yes,0.02763,0.00655,-0.02569,0.78200,0.13525,14
+GPCP v2.3,satellite and gauges,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.70711,0.50000,2.32026,no,0.85198,0.86000,0.90376,0.65475,0.04425,13
+GPCP v2.3,satellite and gauges,outlet carries less,shape only,mean correlation in 2011 to 2020,0.50000,0.50000,3.62289,yes,0.43036,0.41138,0.35634,0.73650,0.11125,13
+GPCP v2.3,satellite and gauges,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.67295,0.50000,1.72395,no,0.84699,0.86000,0.91609,0.73750,0.01350,13
+GPCP v2.3,satellite and gauges,storage grows,shape only,mean correlation in 2011 to 2020,0.50000,0.50000,1.48599,yes,0.43885,0.41138,0.28055,0.82625,0.00375,13
+ERA5,reanalysis,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.05076,0.74300,1.72395,no,0.45062,0.45117,0.52641,0.24300,0.00600,14
+ERA5,reanalysis,outlet carries less,shape only,mean correlation in 2011 to 2020,1.64067,0.55204,5.00000,no,0.84067,0.83327,0.83986,0.10825,0.39000,14
+ERA5,reanalysis,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.05076,0.74300,1.72395,no,0.45049,0.45117,0.52512,0.23525,0.00450,14
+ERA5,reanalysis,storage grows,shape only,mean correlation in 2011 to 2020,1.34590,0.58006,2.69180,no,0.83785,0.83327,0.83019,0.14575,0.13600,14
+MERRA-2 not corrected,reanalysis,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.95170,0.67295,1.56142,no,0.42086,0.42159,0.52185,0.36450,0.00050,14
+MERRA-2 not corrected,reanalysis,outlet carries less,shape only,mean correlation in 2011 to 2020,1.34590,0.50000,5.00000,no,0.75189,0.75082,0.75006,0.39175,0.22100,14
+MERRA-2 not corrected,reanalysis,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.86197,0.60951,1.48599,no,0.41808,0.42159,0.52815,0.48900,0.00100,14
+MERRA-2 not corrected,reanalysis,storage grows,shape only,mean correlation in 2011 to 2020,0.74300,0.50000,1.41421,no,0.75225,0.75082,0.73447,0.75525,0.00725,14
+MERRA-2 corrected,reanalysis,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.90572,0.64044,1.48599,no,0.45021,0.45203,0.55439,0.43050,0.00025,14
+MERRA-2 corrected,reanalysis,outlet carries less,shape only,mean correlation in 2011 to 2020,1.34590,0.50000,5.00000,no,0.73210,0.73107,0.72932,0.40375,0.18975,14
+MERRA-2 corrected,reanalysis,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.86197,0.58006,1.41421,no,0.44663,0.45203,0.56147,0.57175,0.00025,14
+MERRA-2 corrected,reanalysis,storage grows,shape only,mean correlation in 2011 to 2020,0.74300,0.50000,1.41421,no,0.73230,0.73107,0.71445,0.75425,0.01025,14
+NCEP/DOE,reanalysis,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.86197,0.50000,5.00000,no,0.95589,0.95696,0.97232,0.39950,0.40600,14
+NCEP/DOE,reanalysis,outlet carries less,shape only,mean correlation in 2011 to 2020,0.60951,0.50000,5.00000,no,0.14502,0.13925,0.11417,0.65175,0.23125,14
+NCEP/DOE,reanalysis,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.86197,0.50000,5.00000,no,0.95617,0.95696,0.96940,0.38975,0.42225,14
+NCEP/DOE,reanalysis,storage grows,shape only,mean correlation in 2011 to 2020,0.64044,0.50000,5.00000,no,0.14488,0.13925,0.11364,0.59050,0.25825,14
+GPCC V2025,"gauges, not in the plan",outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.82034,0.50000,1.64067,no,0.79004,0.79293,0.84101,0.53350,0.00425,12
+GPCC V2025,"gauges, not in the plan",outlet carries less,shape only,mean correlation in 2011 to 2020,1.41421,0.50000,2.82843,no,0.56712,0.56420,0.56302,0.38350,0.18925,12
+GPCC V2025,"gauges, not in the plan",storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,0.82034,0.50000,1.56142,no,0.78968,0.79293,0.84141,0.55275,0.00400,12
+GPCC V2025,"gauges, not in the plan",storage grows,shape only,mean correlation in 2011 to 2020,0.78071,0.50000,2.43803,no,0.56670,0.56420,0.52938,0.66450,0.06000,12
+CRU TS 4.10,gauges,outlet carries less,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.64067,0.50000,5.00000,no,0.96529,0.97099,0.96588,0.16700,0.44550,12
+CRU TS 4.10,gauges,outlet carries less,shape only,mean correlation in 2011 to 2020,5.00000,0.50000,5.00000,yes,0.26610,0.17796,0.21810,0.32550,0.66175,12
+CRU TS 4.10,gauges,storage grows,shape and size,share of the outflow variance of 2011 to 2020 not explained,1.90339,0.50000,5.00000,no,0.96309,0.97099,0.96314,0.14875,0.52825,12
+CRU TS 4.10,gauges,storage grows,shape only,mean correlation in 2011 to 2020,5.00000,0.50000,5.00000,yes,0.23577,0.17796,0.19750,0.35850,0.61225,12

@@ -1,0 +1,141 @@
+series,lakes,year,value
+"satellite, permafrost N America",136,1993,0.45306
+"satellite, permafrost N America",136,1994,-0.00115
+"satellite, permafrost N America",136,1995,0.03698
+"satellite, permafrost N America",136,1996,0.09345
+"satellite, permafrost N America",136,1997,-0.18069
+"satellite, permafrost N America",136,1998,-0.01563
+"satellite, permafrost N America",136,1999,-0.19193
+"satellite, permafrost N America",136,2000,-0.43669
+"satellite, permafrost N America",136,2001,-0.38137
+"satellite, permafrost N America",136,2002,-0.23705
+"satellite, permafrost N America",136,2003,0.10234
+"satellite, permafrost N America",136,2004,0.25662
+"satellite, permafrost N America",136,2005,0.69107
+"satellite, permafrost N America",136,2006,-0.04664
+"satellite, permafrost N America",136,2007,0.03004
+"satellite, permafrost N America",136,2008,0.32173
+"satellite, permafrost N America",136,2009,0.49875
+"satellite, permafrost N America",136,2010,0.08773
+"satellite, permafrost N America",136,2011,-0.04913
+"satellite, permafrost N America",136,2012,-0.19594
+"satellite, permafrost N America",136,2013,-0.63325
+"satellite, permafrost N America",136,2014,-0.38063
+"satellite, permafrost N America",136,2015,-0.57062
+"satellite, permafrost N America",136,2016,-0.14581
+"satellite, permafrost N America",136,2017,0.01442
+"satellite, permafrost N America",136,2018,-0.18140
+"satellite, permafrost N America",136,2019,0.42113
+"satellite, permafrost N America",136,2020,0.64062
+"satellite, control N America 45N+",63,1993,0.27290
+"satellite, control N America 45N+",63,1994,0.44408
+"satellite, control N America 45N+",63,1995,0.25545
+"satellite, control N America 45N+",63,1996,0.47612
+"satellite, control N America 45N+",63,1997,0.02490
+"satellite, control N America 45N+",63,1998,-0.10161
+"satellite, control N America 45N+",63,1999,-0.04271
+"satellite, control N America 45N+",63,2000,-0.49208
+"satellite, control N America 45N+",63,2001,-0.46324
+"satellite, control N America 45N+",63,2002,-0.44721
+"satellite, control N America 45N+",63,2003,-0.28195
+"satellite, control N America 45N+",63,2004,0.10011
+"satellite, control N America 45N+",63,2005,-0.18824
+"satellite, control N America 45N+",63,2006,-0.25572
+"satellite, control N America 45N+",63,2007,-0.10292
+"satellite, control N America 45N+",63,2008,0.26431
+"satellite, control N America 45N+",63,2009,0.53159
+"satellite, control N America 45N+",63,2010,-0.29122
+"satellite, control N America 45N+",63,2011,0.12794
+"satellite, control N America 45N+",63,2012,-0.43841
+"satellite, control N America 45N+",63,2013,-0.04811
+"satellite, control N America 45N+",63,2014,0.36216
+"satellite, control N America 45N+",63,2015,0.04597
+"satellite, control N America 45N+",63,2016,-0.17046
+"satellite, control N America 45N+",63,2017,0.15499
+"satellite, control N America 45N+",63,2018,0.00018
+"satellite, control N America 45N+",63,2019,0.13141
+"satellite, control N America 45N+",63,2020,0.13178
+"gauge, natural, continuous or discontinuous permafrost",6,1993,0.32046
+"gauge, natural, continuous or discontinuous permafrost",6,1994,-0.37678
+"gauge, natural, continuous or discontinuous permafrost",6,1995,-0.76025
+"gauge, natural, continuous or discontinuous permafrost",6,1996,-0.13013
+"gauge, natural, continuous or discontinuous permafrost",6,1997,-0.05627
+"gauge, natural, continuous or discontinuous permafrost",6,1998,-0.73364
+"gauge, natural, continuous or discontinuous permafrost",6,1999,0.10821
+"gauge, natural, continuous or discontinuous permafrost",6,2000,0.34529
+"gauge, natural, continuous or discontinuous permafrost",6,2001,0.81853
+"gauge, natural, continuous or discontinuous permafrost",6,2002,0.16543
+"gauge, natural, continuous or discontinuous permafrost",6,2003,0.30141
+"gauge, natural, continuous or discontinuous permafrost",6,2004,0.09785
+"gauge, natural, continuous or discontinuous permafrost",6,2005,0.87982
+"gauge, natural, continuous or discontinuous permafrost",6,2006,0.31620
+"gauge, natural, continuous or discontinuous permafrost",6,2007,-0.09898
+"gauge, natural, continuous or discontinuous permafrost",6,2008,-0.32386
+"gauge, natural, continuous or discontinuous permafrost",6,2009,0.18719
+"gauge, natural, continuous or discontinuous permafrost",6,2010,-0.34847
+"gauge, natural, continuous or discontinuous permafrost",6,2011,-0.33408
+"gauge, natural, continuous or discontinuous permafrost",6,2012,0.33569
+"gauge, natural, continuous or discontinuous permafrost",6,2013,-0.32146
+"gauge, natural, continuous or discontinuous permafrost",6,2014,-1.25628
+"gauge, natural, continuous or discontinuous permafrost",6,2015,-1.20675
+"gauge, natural, continuous or discontinuous permafrost",6,2016,-0.19027
+"gauge, natural, continuous or discontinuous permafrost",6,2017,-0.07284
+"gauge, natural, continuous or discontinuous permafrost",6,2018,0.21874
+"gauge, natural, continuous or discontinuous permafrost",6,2019,0.31144
+"gauge, natural, continuous or discontinuous permafrost",6,2020,1.80383
+"gauge, natural, any permafrost",16,1993,-0.14941
+"gauge, natural, any permafrost",16,1994,-0.18774
+"gauge, natural, any permafrost",16,1995,-0.31963
+"gauge, natural, any permafrost",16,1996,0.33314
+"gauge, natural, any permafrost",16,1997,0.59571
+"gauge, natural, any permafrost",16,1998,-0.48380
+"gauge, natural, any permafrost",16,1999,-0.57941
+"gauge, natural, any permafrost",16,2000,-0.20363
+"gauge, natural, any permafrost",16,2001,0.12551
+"gauge, natural, any permafrost",16,2002,-0.18578
+"gauge, natural, any permafrost",16,2003,-0.53263
+"gauge, natural, any permafrost",16,2004,0.45343
+"gauge, natural, any permafrost",16,2005,0.93099
+"gauge, natural, any permafrost",16,2006,0.16903
+"gauge, natural, any permafrost",16,2007,0.62388
+"gauge, natural, any permafrost",16,2008,-0.03707
+"gauge, natural, any permafrost",16,2009,0.18354
+"gauge, natural, any permafrost",16,2010,0.13300
+"gauge, natural, any permafrost",16,2011,-0.02111
+"gauge, natural, any permafrost",16,2012,0.07798
+"gauge, natural, any permafrost",16,2013,-0.04260
+"gauge, natural, any permafrost",16,2014,-0.23211
+"gauge, natural, any permafrost",16,2015,-0.78225
+"gauge, natural, any permafrost",16,2016,-0.26907
+"gauge, natural, any permafrost",16,2017,-0.04550
+"gauge, natural, any permafrost",16,2018,-0.16593
+"gauge, natural, any permafrost",16,2019,-0.10815
+"gauge, natural, any permafrost",16,2020,0.71961
+"gauge, natural or regulated, any permafrost",58,1993,-0.24438
+"gauge, natural or regulated, any permafrost",58,1994,-0.15245
+"gauge, natural or regulated, any permafrost",58,1995,-0.36932
+"gauge, natural or regulated, any permafrost",58,1996,0.38173
+"gauge, natural or regulated, any permafrost",58,1997,0.64783
+"gauge, natural or regulated, any permafrost",58,1998,-0.01199
+"gauge, natural or regulated, any permafrost",58,1999,-0.18734
+"gauge, natural or regulated, any permafrost",58,2000,0.09466
+"gauge, natural or regulated, any permafrost",58,2001,0.02471
+"gauge, natural or regulated, any permafrost",58,2002,-0.58052
+"gauge, natural or regulated, any permafrost",58,2003,-1.00913
+"gauge, natural or regulated, any permafrost",58,2004,-0.13632
+"gauge, natural or regulated, any permafrost",58,2005,0.87186
+"gauge, natural or regulated, any permafrost",58,2006,0.34243
+"gauge, natural or regulated, any permafrost",58,2007,0.54848
+"gauge, natural or regulated, any permafrost",58,2008,-0.05876
+"gauge, natural or regulated, any permafrost",58,2009,0.13336
+"gauge, natural or regulated, any permafrost",58,2010,-0.06708
+"gauge, natural or regulated, any permafrost",58,2011,-0.00246
+"gauge, natural or regulated, any permafrost",58,2012,0.28651
+"gauge, natural or regulated, any permafrost",58,2013,0.23722
+"gauge, natural or regulated, any permafrost",58,2014,0.22649
+"gauge, natural or regulated, any permafrost",58,2015,-0.66039
+"gauge, natural or regulated, any permafrost",58,2016,-0.27720
+"gauge, natural or regulated, any permafrost",58,2017,-0.00835
+"gauge, natural or regulated, any permafrost",58,2018,-0.20699
+"gauge, natural or regulated, any permafrost",58,2019,-0.40002
+"gauge, natural or regulated, any permafrost",58,2020,0.57743

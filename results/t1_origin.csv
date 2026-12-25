@@ -1,0 +1,10 @@
+group,lakes,level_is_straight_line_of_area,altimeter_level,used,used_straight_line,used_altimeter
+all natural lakes,1012,893,136,723,618,121
+permafrost continuous,210,199,11,119,109,10
+permafrost discontinuous,32,31,1,25,24,1
+permafrost all,242,230,12,144,133,11
+permafrost N America,208,197,11,136,126,10
+control N America 45N+,81,77,4,63,59,4
+control Eurasia 45N+,115,105,10,91,84,7
+control 25N to 45N,117,94,29,109,86,29
+control south of 25N,175,141,45,119,93,36

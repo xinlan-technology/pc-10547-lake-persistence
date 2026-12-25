@@ -1,0 +1,203 @@
+months,yearly_value,group,stations,window,rise,stations_up,p_rise
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,8,0.14195,23.00000,0.15939
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,9,0.07951,19.00000,0.27629
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,10,0.02844,17.00000,0.40963
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,11,0.05843,18.00000,0.29824
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,12,0.11890,19.00000,0.09735
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,13,0.08207,17.00000,0.15669
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,14,0.08179,21.00000,0.13364
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,15,0.06479,20.00000,0.17534
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,8,0.19486,17.00000,0.12729
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,9,0.13872,15.00000,0.18844
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,10,0.08837,12.00000,0.26324
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,11,0.11691,13.00000,0.18739
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,12,0.16607,14.00000,0.07065
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,13,0.13094,12.00000,0.10409
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,14,0.10585,14.00000,0.13739
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,15,0.10050,13.00000,0.13619
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,8,0.46075,2.00000,0.07315
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,9,0.55980,2.00000,0.02635
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,10,0.33603,2.00000,0.10294
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,11,0.46338,2.00000,0.02520
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,12,0.52306,2.00000,0.00660
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,13,0.44178,2.00000,0.01055
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,14,0.32463,2.00000,0.03445
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,15,0.34353,2.00000,0.01960
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,8,0.26915,2.00000,0.17379
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,9,0.34519,2.00000,0.08790
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,10,0.24362,3.00000,0.15094
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,11,0.35762,3.00000,0.04345
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,12,0.41440,3.00000,0.01060
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,13,0.38125,3.00000,0.01085
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,14,0.30498,3.00000,0.02645
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,15,0.34676,3.00000,0.00835
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,8,0.48633,6.00000,0.02635
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,9,0.44599,6.00000,0.02835
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,10,0.43280,6.00000,0.02405
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,11,0.48728,6.00000,0.00970
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,12,0.48900,6.00000,0.00470
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,13,0.48648,6.00000,0.00295
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,14,0.42957,6.00000,0.00540
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,15,0.44798,6.00000,0.00230
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,8,0.55627,7.00000,0.01250
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,9,0.44760,7.00000,0.02550
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,10,0.51487,7.00000,0.00720
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,11,0.52331,7.00000,0.00305
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,12,0.47202,7.00000,0.00290
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,13,0.49568,7.00000,0.00115
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,14,0.41534,7.00000,0.00275
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,15,0.41181,7.00000,0.00195
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,8,0.57962,4.00000,0.01400
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,9,0.59223,4.00000,0.00740
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,10,0.55467,4.00000,0.00605
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,11,0.53463,4.00000,0.00535
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,12,0.46838,4.00000,0.00625
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,13,0.47575,4.00000,0.00315
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,14,0.36871,4.00000,0.01170
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,15,0.41024,4.00000,0.00295
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,8,0.02621,10.00000,0.45843
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,9,-0.00542,8.00000,0.51652
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,10,-0.11066,5.00000,0.72671
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,11,-0.07274,6.00000,0.66622
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,12,0.02329,7.00000,0.44558
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,13,-0.03927,5.00000,0.60887
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,14,-0.03858,7.00000,0.61162
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,15,-0.04478,6.00000,0.63517
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,8,0.05241,6.00000,0.38748
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,9,-0.02068,4.00000,0.55022
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,10,-0.07299,5.00000,0.68362
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,11,-0.04054,5.00000,0.60922
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,12,0.03909,5.00000,0.38678
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,13,-0.00063,5.00000,0.50282
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,14,0.04108,7.00000,0.35928
+July to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,15,0.00437,7.00000,0.48253
+July to September,mean of the logarithms of the monthly flows,"rivers, little or no permafrost",363,9,0.16321,238.00000,0.04985
+July to September,mean of the logarithms of the monthly flows,"rivers, little or no permafrost, not at the outlet of a lake",344,9,0.16307,227.00000,0.04770
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,8,0.61699,11.00000,0.00105
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,9,0.49325,11.00000,0.00525
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,10,0.49135,11.00000,0.00380
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,11,0.46204,11.00000,0.00510
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,12,0.39771,11.00000,0.00845
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,13,0.39702,11.00000,0.00495
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,14,0.32887,10.00000,0.01285
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,15,0.30965,9.00000,0.01150
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,8,-0.29383,0.00000,0.82616
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,-0.06771,1.00000,0.59197
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,10,0.05689,1.00000,0.41553
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,11,-0.10132,0.00000,0.66087
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,12,-0.12542,1.00000,0.71766
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,13,-0.23916,1.00000,0.88211
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,14,-0.22111,1.00000,0.87661
+July to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,15,-0.15838,1.00000,0.81106
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost",23,9,-0.03484,11.00000,0.57811
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",13,9,-0.07489,6.00000,0.64484
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",1,9,0.10404,1.00000,0.40340
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",1,9,0.10404,1.00000,0.43339
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",3,9,-0.04071,2.00000,0.56786
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",2,9,-0.11309,1.00000,0.62734
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",1,9,0.01474,1.00000,0.49113
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",11,9,-0.06794,5.00000,0.60660
+May to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",10,9,0.01721,5.00000,0.45764
+May to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",7,9,0.24497,6.00000,0.14871
+May to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",1,9,0.23783,1.00000,0.28993
+May to September,logarithm of the mean flow,"rivers, permafrost",23,9,-0.12347,8.00000,0.77381
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes",13,9,-0.18626,2.00000,0.80055
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, release time below 3 months",1,9,-0.22393,0.00000,0.65134
+May to September,logarithm of the mean flow,"rivers, permafrost, release time below 3 months",1,9,-0.22393,0.00000,0.66883
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, release time below 6 months",3,9,-0.09791,1.00000,0.64234
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, east of 118 W",2,9,-0.03490,1.00000,0.53662
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",1,9,0.13338,1.00000,0.36791
+May to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, west of 118 W",11,9,-0.21378,1.00000,0.78780
+May to September,logarithm of the mean flow,"rivers, permafrost, farther than 300 km",10,9,-0.04184,6.00000,0.61135
+May to September,logarithm of the mean flow,"lakes of the main test, east of 118 W",8,9,0.31956,7.00000,0.07448
+May to September,logarithm of the mean flow,"lakes of the main test, west of 118 W",1,9,0.06247,1.00000,0.43539
+July to September,logarithm of the mean flow,"rivers, permafrost",35,9,0.04028,19.00000,0.38165
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes",22,9,0.08053,14.00000,0.31067
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, release time below 3 months",2,9,0.57008,2.00000,0.02924
+July to September,logarithm of the mean flow,"rivers, permafrost, release time below 3 months",3,9,0.30388,2.00000,0.12072
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, release time below 6 months",6,9,0.41436,6.00000,0.04399
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, east of 118 W",7,9,0.44114,7.00000,0.02624
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,9,0.62162,4.00000,0.00425
+July to September,logarithm of the mean flow,"rivers, permafrost, near the lakes, west of 118 W",15,9,-0.08775,7.00000,0.66083
+July to September,logarithm of the mean flow,"rivers, permafrost, farther than 300 km",13,9,-0.02784,5.00000,0.58410
+July to September,logarithm of the mean flow,"rivers, little or no permafrost",363,9,0.19021,247.00000,0.03499
+July to September,logarithm of the mean flow,"rivers, little or no permafrost, not at the outlet of a lake",344,9,0.19115,235.00000,0.03249
+July to September,logarithm of the mean flow,"lakes of the main test, east of 118 W",12,9,0.49174,11.00000,0.00425
+July to September,logarithm of the mean flow,"lakes of the main test, west of 118 W",2,9,-0.09956,1.00000,0.63859
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost",29,9,-0.07438,12.00000,0.71032
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",17,9,-0.05872,7.00000,0.63309
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",1,9,0.60515,1.00000,0.09173
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",1,9,0.60515,1.00000,0.08998
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",3,9,0.26967,2.00000,0.13147
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",3,9,0.15380,2.00000,0.26793
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",1,9,0.40466,1.00000,0.16871
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",14,9,-0.10426,5.00000,0.68358
+June to September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",12,9,-0.09656,5.00000,0.73007
+June to September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",9,9,0.28837,7.00000,0.06623
+June to September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,-0.17490,1.00000,0.72757
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost",26,9,0.09442,14.00000,0.26093
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",14,9,0.18125,10.00000,0.17196
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",1,9,0.62489,1.00000,0.08423
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",1,9,0.62489,1.00000,0.08298
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",3,9,0.31154,2.00000,0.09998
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",3,9,0.19274,2.00000,0.19695
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",1,9,0.41798,1.00000,0.16996
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",11,9,0.17811,8.00000,0.21970
+June to October,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",12,9,-0.00688,4.00000,0.52687
+June to October,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",6,9,0.35595,5.00000,0.06673
+June to October,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,-0.06081,1.00000,0.58110
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost",35,9,-0.01580,17.00000,0.56086
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,9,0.05536,13.00000,0.35616
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,9,0.50440,2.00000,0.03974
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,9,0.28275,2.00000,0.11922
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,9,0.44486,5.00000,0.03574
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,9,0.46072,6.00000,0.03599
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,9,0.64176,4.00000,0.00650
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,9,-0.13381,7.00000,0.74381
+July and August,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,9,-0.13622,4.00000,0.80705
+July and August,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",12,9,0.42645,11.00000,0.02499
+July and August,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,-0.18433,1.00000,0.72607
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost",35,9,0.15458,19.00000,0.11172
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",22,9,0.19951,14.00000,0.08498
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,9,0.41365,2.00000,0.08998
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,9,0.27370,2.00000,0.15146
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,9,0.50732,6.00000,0.00925
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",7,9,0.48612,7.00000,0.01100
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",4,9,0.42867,4.00000,0.02349
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",15,9,0.06576,7.00000,0.38140
+August and September,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,9,0.07856,5.00000,0.33617
+August and September,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",13,9,0.58600,12.00000,0.00150
+August and September,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,0.04253,1.00000,0.44339
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost",29,9,0.20229,19.00000,0.08173
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",16,9,0.33730,13.00000,0.02324
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",1,9,0.58367,1.00000,0.09723
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",2,9,0.25769,1.00000,0.21720
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",5,9,0.49575,5.00000,0.02474
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",5,9,0.48842,5.00000,0.02474
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",2,9,0.61069,2.00000,0.03824
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",11,9,0.26861,8.00000,0.11322
+July to October,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,9,0.03613,6.00000,0.43264
+July to October,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",9,9,0.55401,8.00000,0.00325
+July to October,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,0.01791,1.00000,0.47338
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost",30,9,0.27703,23.00000,0.02099
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",17,9,0.40793,16.00000,0.00475
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",2,9,0.41688,2.00000,0.08948
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",3,9,0.23708,2.00000,0.19870
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",6,9,0.56286,6.00000,0.00600
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",6,9,0.56489,6.00000,0.00500
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",3,9,0.47208,3.00000,0.03149
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",11,9,0.32232,10.00000,0.05874
+August to October,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",13,9,0.10586,7.00000,0.28118
+August to October,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",10,9,0.63085,9.00000,0.00025
+August to October,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",2,9,0.12364,1.00000,0.32942
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost",20,9,0.12848,12.00000,0.22569
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes",11,9,0.25199,8.00000,0.11822
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 3 months",0,,,,
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, release time below 3 months",0,,,,
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, release time below 6 months",2,9,0.07242,1.00000,0.43789
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W",2,9,0.07242,1.00000,0.42714
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, east of 118 W, not at or below a lake",1,9,0.18910,1.00000,0.31492
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, near the lakes, west of 118 W",9,9,0.29189,7.00000,0.08848
+whole year,mean of the logarithms of the monthly flows,"rivers, permafrost, farther than 300 km",9,9,-0.02247,4.00000,0.55386
+whole year,mean of the logarithms of the monthly flows,"lakes of the main test, east of 118 W",5,9,0.38839,4.00000,0.07123
+whole year,mean of the logarithms of the monthly flows,"lakes of the main test, west of 118 W",0,,,,

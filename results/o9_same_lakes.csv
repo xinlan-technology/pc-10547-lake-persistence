@@ -1,0 +1,8 @@
+id,name,glws_id,glws_type,years_with_satellite_levels,rise_satellite,rise_outflow,correlation_of_the_yearly_values
+06LA001,Ennadai,247,SimpleLinear,28,0.08691,0.48366,0.79457
+06MA006,Schultz,4878,Poly,27,0.61402,0.73653,0.50949
+07LE002,Black,340,SimpleLinear,28,0.35992,0.60306,0.80958
+07RD001,Artillery,338,SimpleLinear,27,-0.38713,-0.24653,0.45993
+07TA001,Martre,112,ConstantArea,28,0.74242,0.83840,0.63718
+10JC003,Great Bear,8,SimpleLinear,28,-0.11557,-0.43337,0.31459
+10PC005,Takiyuak,181,SimpleLinear,28,-0.23368,0.38690,0.68042

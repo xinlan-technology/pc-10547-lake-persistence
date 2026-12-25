@@ -1,0 +1,3 @@
+source,coefficient,rise_of_the_rest,p_rise_of_the_rest,rise_of_the_rest_in_the_lakes_with_a_release_time,p_rise_of_the_rest_in_these_lakes,share_of_variance_explained,rise_of_the_simulated_outflow_alone,expected_rise,rise_5,rise_95,share_with_at_least_the_observed_rise,expected_rise_in_the_lakes_with_a_release_time,share_with_at_least_the_observed_rise_in_these_lakes,expected_spread_ratio,share_with_rise_and_spread
+JRA-3Q,one per lake,0.29643,0.04355,0.29050,0.04770,0.46009,0.16667,0.04826,-0.18013,0.32367,0.01310,0.03386,0.04665,0.97058,0.00045
+JRA-3Q,one for all lakes,0.36064,0.01845,0.30849,0.04265,0.45219,0.16667,0.05418,-0.17666,0.32581,0.01370,0.04048,0.04720,0.97157,0.00040

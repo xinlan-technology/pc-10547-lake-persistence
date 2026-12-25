@@ -1,0 +1,7 @@
+satellite,lakes_satellite,gauges,lakes_gauges,r_of_yearly_means,p_one_sided
+Landsat area levels,126,"natural, continuous or discontinuous permafrost",6,0.45197,0.03249
+Landsat area levels,126,"natural, any permafrost",16,0.50195,0.01975
+Landsat area levels,126,"natural or regulated, any permafrost",58,0.19499,0.24269
+altimeter levels,10,"natural, continuous or discontinuous permafrost",6,0.63718,0.00025
+altimeter levels,10,"natural, any permafrost",16,0.28420,0.12897
+altimeter levels,10,"natural or regulated, any permafrost",58,0.20513,0.17596
